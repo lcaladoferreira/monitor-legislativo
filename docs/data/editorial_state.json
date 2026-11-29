@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-11-28"
+    "atualizado_em": "2026-11-29"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -16853,27 +16853,49 @@
       "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
       "processed_at": "2026-11-28T07:31:10-03:00",
       "run_id": null
+    },
+    "chg_a835a5e2436c1bda": {
+      "change_id": "chg_a835a5e2436c1bda",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-3149-2024-altera-o-art-39-da-lei-no-8-078-de-11-de-setembro-de-1990-co",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-11-29T05:51:37-03:00",
+      "run_id": null
+    },
+    "chg_af9c638a2a975e6a": {
+      "change_id": "chg_af9c638a2a975e6a",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-5394-2023-altera-o-decreto-lei-no-2-848-de-7-de-dezembro-de-1940-codig",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-11-29T05:51:37-03:00",
+      "run_id": null
+    },
+    "chg_e594131672486728": {
+      "change_id": "chg_e594131672486728",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-5342-2023-tipifica-o-crime-de-porno-fake-e-acrescenta-o-artigo-218-d-a",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-11-29T05:51:37-03:00",
+      "run_id": null
+    },
+    "chg_688b0893bb0eb9be": {
+      "change_id": "chg_688b0893bb0eb9be",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-resolucao-cnj-no-706",
+      "editorial_topic_id": "ato-cnj-resolucao-cnj-no-706-fb369bf3",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-11-29T05:51:37-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
-    "chg_a835a5e2436c1bda": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-10-29",
-      "editorial_topic_id": "pl-3149-2024-altera-o-art-39-da-lei-no-8-078-de-11-de-setembro-de-1990-co",
-      "prioridade": 19
-    },
-    "chg_af9c638a2a975e6a": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-10-29",
-      "editorial_topic_id": "pl-5394-2023-altera-o-decreto-lei-no-2-848-de-7-de-dezembro-de-1940-codig",
-      "prioridade": 18
-    },
-    "chg_e594131672486728": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-10-29",
-      "editorial_topic_id": "pl-5342-2023-tipifica-o-crime-de-porno-fake-e-acrescenta-o-artigo-218-d-a",
-      "prioridade": 18
-    },
     "chg_3587f74d7605a9a5": {
       "reason": "sem_cota_no_dia",
       "since": "2026-11-03",
@@ -17036,12 +17058,6 @@
       "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-no-773-de-17-de-novembro-de-2026-661c44b9",
       "prioridade": 13
     },
-    "chg_688b0893bb0eb9be": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-24",
-      "editorial_topic_id": "ato-cnj-resolucao-cnj-no-706-fb369bf3",
-      "prioridade": 15
-    },
     "chg_0fcd4153939b5608": {
       "reason": "cota_diaria_atingida",
       "since": "2026-11-25",
@@ -17086,19 +17102,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-05T15:48:49-03:00",
-      "dia": "2026-11-05",
-      "mudancas_novas": 11,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 1,
-      "adiadas": 3,
-      "stale": 0,
-      "aguardando_curadoria": 173,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-05T18:21:50-03:00",
       "dia": "2026-11-05",
@@ -17732,6 +17735,19 @@
       "ignoradas": 0,
       "adiadas": 0,
       "stale": 1,
+      "aguardando_curadoria": 143,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-11-29T05:51:37-03:00",
+      "dia": "2026-11-29",
+      "mudancas_novas": 27,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 3,
       "aguardando_curadoria": 143,
       "run_id": null,
       "bootstrap": false
