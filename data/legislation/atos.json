@@ -3,19 +3,67 @@
     "descricao": "Atos, publicações e consultas dos órgãos monitorados (ANPD, CNJ, TSE, DOU, Planalto e MCTI), coletados automaticamente de fontes oficiais.",
     "chave_primaria": "id estável derivado da URL oficial",
     "nota": "Todo item traz URL oficial, órgão, fonte e as datas de detecção. Registros com relevância 'revisar' aguardam curadoria editorial. Nada é estimado.",
-    "total": 1399,
+    "total": 1401,
     "por_orgao": {
       "anpd": 169,
-      "cnj": 73,
+      "cnj": 75,
       "dou": 1053,
       "mcti": 88,
       "planalto": 14,
       "tse": 2
     },
-    "indice_total": 1399,
+    "indice_total": 1401,
     "execucao": "2026-11-30"
   },
   "atos": [
+    {
+      "id": "cnj_cnj_jus_br_conecta_disponibiliza_solucao_de_ia_para_apoiar_juizados_especiais",
+      "orgao": "cnj",
+      "tipo": "noticia",
+      "titulo": "Conecta disponibiliza solução de IA para apoiar juizados especiais",
+      "descricao": "A nacionalização da ferramenta Leitura Unificada e Zeladoria Inteligente de Atos (LuzIA) – Analisador de Projetos de Sentença foi anunciada nesta segunda-feira (30/11) pelo Conselho Nacional de Justiça (CNJ). A ferramenta utiliza inteligência artificial (IA) generativa para auxiliar a análise técnica de minutas de sentença elaboradas nos Juizados Especiais. O recurso está disponível para juízes […]",
+      "data": "2026-11-30",
+      "url_oficial": "https://www.cnj.jus.br/conecta-disponibiliza-solucao-de-ia-para-apoiar-juizados-especiais/",
+      "fonte": "CNJ — Conselho Nacional de Justiça — notícias oficiais",
+      "canais": [
+        "notícias oficiais"
+      ],
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "situacao": null,
+      "tipo_ato": "post",
+      "hierarquia": null,
+      "texto_hash": "sha1:fb3fdd622c39d45a",
+      "ultima_verificacao": "2026-11-30T19:31:38-03:00",
+      "ultima_execucao": "run_2026_11_30_1931",
+      "primeira_deteccao": "2026-11-30T19:31:38-03:00",
+      "id_execucao_primeira": "run_2026_11_30_1931",
+      "historico": []
+    },
+    {
+      "id": "cnj_cnj_jus_br_forum_de_memoria_da_justica_do_trabalho_completa_20_anos_com_projeto_de_preservacao_digital",
+      "orgao": "cnj",
+      "tipo": "noticia",
+      "titulo": "Fórum de memória da Justiça do Trabalho completa 20 anos com projeto de preservação digital",
+      "descricao": "O Fórum Nacional Permanente em Defesa da Memória da Justiça do Trabalho (Memojutra) completa 20 anos em 2026. Como forma de destacar o marco histórico, magistrados e servidores que atuam na conservação e na preservação da memória da Justiça do Trabalho nos TRTs participaram de uma série de palestras na terça-feira (24), no Auditório Ministro […]",
+      "data": "2026-11-27",
+      "url_oficial": "https://www.cnj.jus.br/forum-de-memoria-da-justica-do-trabalho-completa-20-anos-com-projeto-de-preservacao-digital/",
+      "fonte": "CNJ — Conselho Nacional de Justiça — notícias oficiais",
+      "canais": [
+        "notícias oficiais"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": "post",
+      "hierarquia": null,
+      "texto_hash": "sha1:e0ae0241153bfb5a",
+      "ultima_verificacao": "2026-11-30T19:31:38-03:00",
+      "ultima_execucao": "run_2026_11_30_1931",
+      "primeira_deteccao": "2026-11-30T19:31:38-03:00",
+      "id_execucao_primeira": "run_2026_11_30_1931",
+      "historico": []
+    },
     {
       "id": "cnj_cnj_jus_br_novembro_alerta_novas_publicacoes_ajudam_a_justica_a_se_proteger_de_golpes_digitais",
       "orgao": "cnj",
@@ -34,8 +82,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:63e5d31a6f62f05d",
-      "ultima_verificacao": "2026-11-30T05:19:54-03:00",
-      "ultima_execucao": "run_2026_11_30_0519",
+      "ultima_verificacao": "2026-11-30T19:31:38-03:00",
+      "ultima_execucao": "run_2026_11_30_1931",
       "primeira_deteccao": "2026-11-27T15:57:33-03:00",
       "id_execucao_primeira": "run_2026_11_27_1557",
       "historico": []
@@ -58,8 +106,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:0e512be68f05f274",
-      "ultima_verificacao": "2026-11-30T05:19:54-03:00",
-      "ultima_execucao": "run_2026_11_30_0519",
+      "ultima_verificacao": "2026-11-30T19:31:38-03:00",
+      "ultima_execucao": "run_2026_11_30_1931",
       "primeira_deteccao": "2026-11-27T15:57:33-03:00",
       "id_execucao_primeira": "run_2026_11_27_1557",
       "historico": []
@@ -82,8 +130,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:116c4ff369fc8975",
-      "ultima_verificacao": "2026-11-30T05:19:54-03:00",
-      "ultima_execucao": "run_2026_11_30_0519",
+      "ultima_verificacao": "2026-11-30T19:31:38-03:00",
+      "ultima_execucao": "run_2026_11_30_1931",
       "primeira_deteccao": "2026-11-26T20:51:23-03:00",
       "id_execucao_primeira": "run_2026_11_26_2051",
       "historico": [
@@ -114,8 +162,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:f082fb58b96d5d7e",
-      "ultima_verificacao": "2026-11-30T05:19:54-03:00",
-      "ultima_execucao": "run_2026_11_30_0519",
+      "ultima_verificacao": "2026-11-30T19:31:38-03:00",
+      "ultima_execucao": "run_2026_11_30_1931",
       "primeira_deteccao": "2026-11-25T19:30:59-03:00",
       "id_execucao_primeira": "run_2026_11_25_1930",
       "historico": []
@@ -138,8 +186,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:151652adc0d2c11b",
-      "ultima_verificacao": "2026-11-30T05:19:54-03:00",
-      "ultima_execucao": "run_2026_11_30_0519",
+      "ultima_verificacao": "2026-11-30T19:31:38-03:00",
+      "ultima_execucao": "run_2026_11_30_1931",
       "primeira_deteccao": "2026-11-25T19:30:59-03:00",
       "id_execucao_primeira": "run_2026_11_25_1930",
       "historico": []
@@ -2048,9 +2096,10 @@
       "descricao": "A tecnologia multiplicou a capacidade de processamento das ações judiciais, mas não atacou a raiz da litigiosidade. A afirmação foi feita pelo ouvidor nacional de justiça, conselheiro Marcello Terto, durante a 25ª Conferência Nacional da Advocacia Brasileira (CNAB), realizada nesta segunda-feira (23/11). Ele mostrou que, em 2025, houve uma redução de 3,4 milhões de processos […]",
       "data": "2026-11-23",
       "url_oficial": "https://www.cnj.jus.br/conselheiro-marcello-terto-defende-que-metas-do-judiciario-devem-medir-impacto-real-na-vida-do-cidadao/",
-      "fonte": "CNJ — Conselho Nacional de Justiça — notícias oficiais",
+      "fonte": "CNJ — Conselho Nacional de Justiça — notícias oficiais (página 2)",
       "canais": [
-        "notícias oficiais"
+        "notícias oficiais",
+        "notícias oficiais (página 2)"
       ],
       "relevancia": "revisar",
       "revisao_pendente": true,
@@ -2058,8 +2107,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:9fba29e3bd490e9f",
-      "ultima_verificacao": "2026-11-30T05:19:54-03:00",
-      "ultima_execucao": "run_2026_11_30_0519",
+      "ultima_verificacao": "2026-11-30T19:31:38-03:00",
+      "ultima_execucao": "run_2026_11_30_1931",
       "primeira_deteccao": "2026-11-23T18:21:43-03:00",
       "id_execucao_primeira": "run_2026_11_23_1821",
       "historico": []
@@ -2235,8 +2284,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:632301cca51e6f63",
-      "ultima_verificacao": "2026-11-30T05:19:54-03:00",
-      "ultima_execucao": "run_2026_11_30_0519",
+      "ultima_verificacao": "2026-11-30T19:31:38-03:00",
+      "ultima_execucao": "run_2026_11_30_1931",
       "primeira_deteccao": "2026-11-19T10:03:26-03:00",
       "id_execucao_primeira": "run_2026_11_19_1003",
       "historico": []
@@ -2809,9 +2858,10 @@
       "descricao": "Altera a Portaria Presidência nº 270/2025, que designa os integrantes do Comitê Nacional de Inteligência Artificial do Judiciário, instituído pela Resolução CNJ nº 615/2025. Situação: Vigente. SEI n. 14013/2025",
       "data": "2026-11-18",
       "url_oficial": "https://atos.cnj.jus.br/atos/detalhar/7207",
-      "fonte": "CNJ — Conselho Nacional de Justiça — atos normativos recentes",
+      "fonte": "CNJ — Conselho Nacional de Justiça — atos normativos recentes (página 2)",
       "canais": [
-        "atos normativos recentes"
+        "atos normativos recentes",
+        "atos normativos recentes (página 2)"
       ],
       "relevancia": "forte",
       "revisao_pendente": false,
@@ -2819,8 +2869,8 @@
       "tipo_ato": "Portaria",
       "hierarquia": null,
       "texto_hash": "sha1:723e85e59c09e491",
-      "ultima_verificacao": "2026-11-30T05:19:54-03:00",
-      "ultima_execucao": "run_2026_11_30_0519",
+      "ultima_verificacao": "2026-11-30T19:31:38-03:00",
+      "ultima_execucao": "run_2026_11_30_1931",
       "primeira_deteccao": "2026-11-26T12:13:27-03:00",
       "id_execucao_primeira": "run_2026_11_26_1213",
       "historico": []
@@ -3620,8 +3670,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:6753e6f17f9473c4",
-      "ultima_verificacao": "2026-11-30T05:19:54-03:00",
-      "ultima_execucao": "run_2026_11_30_0519",
+      "ultima_verificacao": "2026-11-30T19:31:38-03:00",
+      "ultima_execucao": "run_2026_11_30_1931",
       "primeira_deteccao": "2026-11-18T10:56:47-03:00",
       "id_execucao_primeira": "run_2026_11_18_1056",
       "historico": []
@@ -3669,8 +3719,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:cc936df65ae04007",
-      "ultima_verificacao": "2026-11-30T05:19:54-03:00",
-      "ultima_execucao": "run_2026_11_30_0519",
+      "ultima_verificacao": "2026-11-30T19:31:38-03:00",
+      "ultima_execucao": "run_2026_11_30_1931",
       "primeira_deteccao": "2026-11-17T19:21:51-03:00",
       "id_execucao_primeira": "run_2026_11_17_1921",
       "historico": []
@@ -3694,8 +3744,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:4ba59c19e0412c2b",
-      "ultima_verificacao": "2026-11-30T05:19:54-03:00",
-      "ultima_execucao": "run_2026_11_30_0519",
+      "ultima_verificacao": "2026-11-30T19:31:38-03:00",
+      "ultima_execucao": "run_2026_11_30_1931",
       "primeira_deteccao": "2026-11-17T19:21:51-03:00",
       "id_execucao_primeira": "run_2026_11_17_1921",
       "historico": []
@@ -35845,6 +35895,18 @@
         "h": "sha1:0e512be68f05f274",
         "s": null,
         "d": "2026-11-27T15:57:33-03:00",
+        "v": "2026-11-30"
+      },
+      "cnj_cnj_jus_br_conecta_disponibiliza_solucao_de_ia_para_apoiar_juizados_especiais": {
+        "h": "sha1:fb3fdd622c39d45a",
+        "s": null,
+        "d": "2026-11-30T19:31:38-03:00",
+        "v": "2026-11-30"
+      },
+      "cnj_cnj_jus_br_forum_de_memoria_da_justica_do_trabalho_completa_20_anos_com_projeto_de_preservacao_digital": {
+        "h": "sha1:e0ae0241153bfb5a",
+        "s": null,
+        "d": "2026-11-30T19:31:38-03:00",
         "v": "2026-11-30"
       }
     },

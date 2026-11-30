@@ -1,8 +1,8 @@
 {
   "meta": {
     "descricao": "Histórico arquivado de mudanças (auditoria; nada é descartado, apenas rotacionado de updates.json)",
-    "total": 1890,
-    "execucao": "2026-11-27"
+    "total": 1892,
+    "execucao": "2026-11-30"
   },
   "mudancas": [
     {
@@ -35213,6 +35213,38 @@
       "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2406508",
       "timestamp_execucao": "2026-11-26T20:51:23-03:00",
       "id_execucao": "run_2026_11_26_2051"
+    },
+    {
+      "data": "2026-10-26",
+      "titulo": "PL 3009/2025: regime tramitacao atualizado",
+      "descricao": "Regime tramitacao passou de “Ordinário (Art. 151, III, RICD)” para “Prioridade (Art. 151, II, RICD)”, conforme ficha oficial.",
+      "tipo": "atualização cadastral",
+      "proposicao": "camara_pl_3009_2025",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2527346",
+      "campo_alterado": "regime_tramitacao",
+      "valor_anterior": "Ordinário (Art. 151, III, RICD)",
+      "valor_novo": "Prioridade (Art. 151, II, RICD)",
+      "data_deteccao": "2026-11-13",
+      "fonte": "Câmara dos Deputados — API de Dados Abertos",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2527346",
+      "timestamp_execucao": "2026-11-13T19:36:34-03:00",
+      "id_execucao": "run_2026_11_13_1936"
+    },
+    {
+      "data": "2026-10-26",
+      "titulo": "PL 2338/2023: Notificação de Apensação (registro incorporado)",
+      "descricao": "Em 2026-10-26, MESA: Apensação da proposição PL 3615/2026 à proposição PL 6708/2025. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "apensação",
+      "proposicao": "camara_pl_2338_2023",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-09-02 — Apensação da proposição PL 1542/2026 à proposição PL 904/2026.",
+      "valor_novo": "2026-10-26 — Apensação da proposição PL 3615/2026 à proposição PL 6708/2025.",
+      "data_deteccao": "2026-10-26",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
+      "timestamp_execucao": "2026-10-26T20:52:11-03:00",
+      "id_execucao": "run_2026_10_26_2052"
     }
   ]
 }
