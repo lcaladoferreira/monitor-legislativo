@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-11-30"
+    "atualizado_em": "2026-12-01"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -16933,6 +16933,16 @@
       "selection_reason": "tipo=apensação peso=4 score_prop=44 → abaixo do limiar de atualização",
       "processed_at": "2026-11-30T19:40:26-03:00",
       "run_id": null
+    },
+    "chg_c420e627d98b2381": {
+      "change_id": "chg_c420e627d98b2381",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-altera-a-lei-no-12-965-de-23-de-abril-de-2014-marco-civil-da",
+      "editorial_topic_id": "pl-5988-2026-altera-a-lei-no-12-965-de-23-de-abril-de-2014-marco-civil-da",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-01T08:54:31-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -17128,12 +17138,6 @@
       "editorial_topic_id": "ato-cnj-portaria-cnj-no-563-afbdc1dd",
       "prioridade": 12
     },
-    "chg_c420e627d98b2381": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-26",
-      "editorial_topic_id": "pl-5988-2026-altera-a-lei-no-12-965-de-23-de-abril-de-2014-marco-civil-da",
-      "prioridade": 14
-    },
     "chg_cda72b61c4f27d57": {
       "reason": "sem_cota_no_dia",
       "since": "2026-11-30",
@@ -17142,19 +17146,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-06T12:06:12-03:00",
-      "dia": "2026-11-06",
-      "mudancas_novas": 13,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 1,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 170,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-06T17:57:32-03:00",
       "dia": "2026-11-06",
@@ -17787,6 +17778,19 @@
       "artigos_atualizados": 0,
       "ignoradas": 3,
       "adiadas": 1,
+      "stale": 0,
+      "aguardando_curadoria": 144,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-01T08:54:31-03:00",
+      "dia": "2026-12-01",
+      "mudancas_novas": 26,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 144,
       "run_id": null,
