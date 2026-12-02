@@ -3,25 +3,73 @@
     "descricao": "Atos, publicações e consultas dos órgãos monitorados (ANPD, CNJ, TSE, DOU, Planalto e MCTI), coletados automaticamente de fontes oficiais.",
     "chave_primaria": "id estável derivado da URL oficial",
     "nota": "Todo item traz URL oficial, órgão, fonte e as datas de detecção. Registros com relevância 'revisar' aguardam curadoria editorial. Nada é estimado.",
-    "total": 1401,
+    "total": 1406,
     "por_orgao": {
-      "anpd": 169,
-      "cnj": 75,
+      "anpd": 172,
+      "cnj": 77,
       "dou": 1053,
       "mcti": 88,
       "planalto": 14,
       "tse": 2
     },
-    "indice_total": 1401,
-    "execucao": "2026-12-01"
+    "indice_total": 1406,
+    "execucao": "2026-12-02"
   },
   "atos": [
+    {
+      "id": "cnj_cnj_jus_br_programas_do_cnj_e_do_pnud_levam_inovacao_e_direitos_humanos_ao_encontro_nacional_do_poder_judiciar",
+      "orgao": "cnj",
+      "tipo": "noticia",
+      "titulo": "Programas do CNJ e do Pnud levam inovação e direitos humanos ao Encontro Nacional do Poder Judiciário",
+      "descricao": "Participantes do 20º Encontro Nacional do Poder Judiciário, realizado em Fortaleza (CE), entre 30 de novembro e 1º de dezembro, tiveram a oportunidade de conhecer iniciativas desenvolvidas pelo Conselho Nacional de Justiça (CNJ) em parceria com o Programa das Nações Unidas para o Desenvolvimento (Pnud). Os programas Fazendo Justiça, Justiça 4.0, Justiça [+Segura] e Justiça […]",
+      "data": "2026-12-01",
+      "url_oficial": "https://www.cnj.jus.br/programas-do-cnj-e-do-pnud-levam-inovacao-e-direitos-humanos-ao-encontro-nacional-do-poder-judiciario/",
+      "fonte": "CNJ — Conselho Nacional de Justiça — notícias oficiais",
+      "canais": [
+        "notícias oficiais"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": "post",
+      "hierarquia": null,
+      "texto_hash": "sha1:13ba7cfb20b92c48",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
+      "primeira_deteccao": "2026-12-02T07:49:58-03:00",
+      "id_execucao_primeira": "run_2026_12_02_0749",
+      "historico": []
+    },
+    {
+      "id": "cnj_cnj_jus_br_em_dois_anos_ia_generativa_integra_rotina_de_trabalho_de_84_de_magistrados_consultados_pelo_cnj",
+      "orgao": "cnj",
+      "tipo": "noticia",
+      "titulo": "Em dois anos, IA generativa integra rotina de trabalho de 84% de magistrados consultados pelo CNJ",
+      "descricao": "Em dois anos, o uso de Inteligência Artificial Generativa (IAG) nas atividades profissionais do Poder Judiciário passou de 13,3% para 84% entre magistrados e magistradas consultados pelo Conselho Nacional de Justiça (CNJ). Entre servidores e servidoras, o percentual saltou de 15,5% para 80,6%. Os dados integram a segunda edição da pesquisa O Uso de Inteligência […]",
+      "data": "2026-12-01",
+      "url_oficial": "https://www.cnj.jus.br/em-dois-anos-ia-generativa-integra-rotina-de-trabalho-de-84-de-magistrados-consultados-pelo-cnj/",
+      "fonte": "CNJ — Conselho Nacional de Justiça — notícias oficiais",
+      "canais": [
+        "notícias oficiais"
+      ],
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "situacao": null,
+      "tipo_ato": "post",
+      "hierarquia": null,
+      "texto_hash": "sha1:c24637f37df3a99f",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
+      "primeira_deteccao": "2026-12-02T07:49:58-03:00",
+      "id_execucao_primeira": "run_2026_12_02_0749",
+      "historico": []
+    },
     {
       "id": "cnj_cnj_jus_br_conecta_disponibiliza_solucao_de_ia_para_apoiar_juizados_especiais",
       "orgao": "cnj",
       "tipo": "noticia",
       "titulo": "Conecta disponibiliza solução de IA para apoiar juizados especiais",
-      "descricao": "A nacionalização da ferramenta Leitura Unificada e Zeladoria Inteligente de Atos (LuzIA) – Analisador de Projetos de Sentença foi anunciada nesta segunda-feira (30/11) pelo Conselho Nacional de Justiça (CNJ). A ferramenta utiliza inteligência artificial (IA) generativa para auxiliar a análise técnica de minutas de sentença elaboradas nos Juizados Especiais. O recurso está disponível para juízes […]",
+      "descricao": "A nacionalização da ferramenta Leitura Unificada e Zeladoria Inteligente de Atos (LuzIA) — Analisador de Projetos de Sentença — foi anunciada nesta segunda-feira (30/11) pelo Conselho Nacional de Justiça (CNJ). A ferramenta utiliza inteligência artificial (IA) generativa para auxiliar a análise técnica de minutas de sentença elaboradas nos Juizados Especiais. O recurso está disponível para […]",
       "data": "2026-11-30",
       "url_oficial": "https://www.cnj.jus.br/conecta-disponibiliza-solucao-de-ia-para-apoiar-juizados-especiais/",
       "fonte": "CNJ — Conselho Nacional de Justiça — notícias oficiais",
@@ -33,12 +81,20 @@
       "situacao": null,
       "tipo_ato": "post",
       "hierarquia": null,
-      "texto_hash": "sha1:fb3fdd622c39d45a",
-      "ultima_verificacao": "2026-12-01T08:47:17-03:00",
-      "ultima_execucao": "run_2026_12_01_0847",
+      "texto_hash": "sha1:fade3727f5677a8f",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-30T19:31:38-03:00",
       "id_execucao_primeira": "run_2026_11_30_1931",
-      "historico": []
+      "historico": [
+        {
+          "data_deteccao": "2026-12-02T07:49:58-03:00",
+          "id_execucao": "run_2026_12_02_0749",
+          "campo": "texto",
+          "anterior": "sha1:fb3fdd622c39d45a",
+          "novo": "sha1:fade3727f5677a8f"
+        }
+      ]
     },
     {
       "id": "cnj_cnj_jus_br_forum_de_memoria_da_justica_do_trabalho_completa_20_anos_com_projeto_de_preservacao_digital",
@@ -58,8 +114,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:e0ae0241153bfb5a",
-      "ultima_verificacao": "2026-12-01T08:47:17-03:00",
-      "ultima_execucao": "run_2026_12_01_0847",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-30T19:31:38-03:00",
       "id_execucao_primeira": "run_2026_11_30_1931",
       "historico": []
@@ -82,8 +138,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:63e5d31a6f62f05d",
-      "ultima_verificacao": "2026-12-01T08:47:17-03:00",
-      "ultima_execucao": "run_2026_12_01_0847",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-27T15:57:33-03:00",
       "id_execucao_primeira": "run_2026_11_27_1557",
       "historico": []
@@ -106,10 +162,34 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:0e512be68f05f274",
-      "ultima_verificacao": "2026-12-01T08:47:17-03:00",
-      "ultima_execucao": "run_2026_12_01_0847",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-27T15:57:33-03:00",
       "id_execucao_primeira": "run_2026_11_27_1557",
+      "historico": []
+    },
+    {
+      "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_e_reguladores_de_outros_11_paises_firmam_compromisso_contra_abuso_sex",
+      "orgao": "anpd",
+      "tipo": "noticia",
+      "titulo": "ANPD e reguladores de outros 11 países firmam compromisso contra abuso sexual infantil e imagens íntimas geradas por IA",
+      "descricao": "Posicionamento conjunto aprovado pela Rede GOSRN defende maior responsabilização das empresas de tecnologia e ação coordenada entre autoridades",
+      "data": "2026-11-26",
+      "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-e-reguladores-de-outros-11-paises-firmam-compromisso-contra-abuso-sexual-infantil-e-imagens-intimas-geradas-por-ia",
+      "fonte": "ANPD — Autoridade Nacional de Proteção de Dados — notícias recentes",
+      "canais": [
+        "notícias recentes"
+      ],
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "situacao": null,
+      "tipo_ato": "News Item",
+      "hierarquia": null,
+      "texto_hash": "sha1:3d0a7ba3cb71a622",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
+      "primeira_deteccao": "2026-12-02T07:49:58-03:00",
+      "id_execucao_primeira": "run_2026_12_02_0749",
       "historico": []
     },
     {
@@ -130,8 +210,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:116c4ff369fc8975",
-      "ultima_verificacao": "2026-12-01T08:47:17-03:00",
-      "ultima_execucao": "run_2026_12_01_0847",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-26T20:51:23-03:00",
       "id_execucao_primeira": "run_2026_11_26_2051",
       "historico": [
@@ -143,6 +223,54 @@
           "novo": "sha1:116c4ff369fc8975"
         }
       ]
+    },
+    {
+      "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_e_cgu_lancam_guia_orientativo_sobre_a_lei_de_acesso_a_informacao_e_a_",
+      "orgao": "anpd",
+      "tipo": "noticia",
+      "titulo": "ANPD e CGU lançam guia orientativo sobre a Lei de Acesso à Informação e a Proteção de Dados Pessoais",
+      "descricao": "Documento orienta órgãos e entidades do poder executivo federal a aplicar, de forma conjunta, a LAI e a LGPD",
+      "data": "2026-11-25",
+      "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-e-cgu-lancam-guia-orientativo-sobre-a-lei-de-acesso-a-informacao-e-a-protecao-de-dados-pessoais",
+      "fonte": "ANPD — Autoridade Nacional de Proteção de Dados — notícias recentes",
+      "canais": [
+        "notícias recentes"
+      ],
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "situacao": null,
+      "tipo_ato": "News Item",
+      "hierarquia": null,
+      "texto_hash": "sha1:7e0b426928db8e72",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
+      "primeira_deteccao": "2026-12-02T07:49:58-03:00",
+      "id_execucao_primeira": "run_2026_12_02_0749",
+      "historico": []
+    },
+    {
+      "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_e_eleita_para_vice_presidencia_da_rede_global_de_reguladores_de_segur",
+      "orgao": "anpd",
+      "tipo": "noticia",
+      "titulo": "ANPD é eleita para vice-presidência da rede global de reguladores de segurança no ambiente digital",
+      "descricao": "Reunião anual da Global Online Safety Regulators Network (GOSRN) acontece em Sydney, na Austrália. Agência levará experiência do ECA Digital para membros da rede",
+      "data": "2026-11-25",
+      "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-e-eleita-para-vice-presidencia-da-rede-global-de-reguladores-de-seguranca-no-ambiente-digital",
+      "fonte": "ANPD — Autoridade Nacional de Proteção de Dados — notícias recentes",
+      "canais": [
+        "notícias recentes"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": "News Item",
+      "hierarquia": null,
+      "texto_hash": "sha1:415285a4aef83cee",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
+      "primeira_deteccao": "2026-12-02T07:49:58-03:00",
+      "id_execucao_primeira": "run_2026_12_02_0749",
+      "historico": []
     },
     {
       "id": "cnj_cnj_jus_br_corregedoria_do_tjrj_autoriza_a_coleta_de_biometria_em_recem_nascidos",
@@ -162,8 +290,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:f082fb58b96d5d7e",
-      "ultima_verificacao": "2026-12-01T08:47:17-03:00",
-      "ultima_execucao": "run_2026_12_01_0847",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-25T19:30:59-03:00",
       "id_execucao_primeira": "run_2026_11_25_1930",
       "historico": []
@@ -176,9 +304,10 @@
       "descricao": "Magistradas, magistrados, servidoras, servidores e integrantes da rede de assistência social de todo o Brasil podem acessar uma solução digital para garantir cidadania e prestar serviços à população em situação de rua. A Plataforma PopRuaJud está disponível na Plataforma Digital do Poder Judiciário Brasileiro (PDPJ-Br) por meio do Programa Conecta, iniciativa do Programa Justiça 4.0. […]",
       "data": "2026-11-25",
       "url_oficial": "https://www.cnj.jus.br/plataforma-digital-de-atendimento-a-populacao-em-situacao-de-rua-chega-a-pdpj-br/",
-      "fonte": "CNJ — Conselho Nacional de Justiça — notícias oficiais",
+      "fonte": "CNJ — Conselho Nacional de Justiça — notícias oficiais (página 2)",
       "canais": [
-        "notícias oficiais"
+        "notícias oficiais",
+        "notícias oficiais (página 2)"
       ],
       "relevancia": "revisar",
       "revisao_pendente": true,
@@ -186,8 +315,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:151652adc0d2c11b",
-      "ultima_verificacao": "2026-12-01T08:47:17-03:00",
-      "ultima_execucao": "run_2026_12_01_0847",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-25T19:30:59-03:00",
       "id_execucao_primeira": "run_2026_11_25_1930",
       "historico": []
@@ -882,8 +1011,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:0d0262da936f4a78",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-24T23:26:10-03:00",
       "id_execucao_primeira": "run_2026_11_24_2326",
       "historico": []
@@ -1386,8 +1515,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:843268a6741319b0",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-24T23:26:10-03:00",
       "id_execucao_primeira": "run_2026_11_24_2326",
       "historico": []
@@ -1410,8 +1539,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:fa4a893cfae31f77",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-24T23:26:10-03:00",
       "id_execucao_primeira": "run_2026_11_24_2326",
       "historico": []
@@ -2107,8 +2236,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:9fba29e3bd490e9f",
-      "ultima_verificacao": "2026-12-01T08:47:17-03:00",
-      "ultima_execucao": "run_2026_12_01_0847",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-23T18:21:43-03:00",
       "id_execucao_primeira": "run_2026_11_23_1821",
       "historico": []
@@ -2259,8 +2388,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:7cb915fb6e60126b",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-19T10:03:26-03:00",
       "id_execucao_primeira": "run_2026_11_19_1003",
       "historico": []
@@ -2284,8 +2413,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:632301cca51e6f63",
-      "ultima_verificacao": "2026-12-01T08:47:17-03:00",
-      "ultima_execucao": "run_2026_12_01_0847",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-19T10:03:26-03:00",
       "id_execucao_primeira": "run_2026_11_19_1003",
       "historico": []
@@ -2869,8 +2998,8 @@
       "tipo_ato": "Portaria",
       "hierarquia": null,
       "texto_hash": "sha1:723e85e59c09e491",
-      "ultima_verificacao": "2026-12-01T08:47:17-03:00",
-      "ultima_execucao": "run_2026_12_01_0847",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-26T12:13:27-03:00",
       "id_execucao_primeira": "run_2026_11_26_1213",
       "historico": []
@@ -2893,8 +3022,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:67f348255644e1b7",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-19T00:25:15-03:00",
       "id_execucao_primeira": "run_2026_11_19_0025",
       "historico": []
@@ -4008,8 +4137,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:9bdb61d642b95035",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-17T10:23:50-03:00",
       "id_execucao_primeira": "run_2026_11_17_1023",
       "historico": []
@@ -4032,8 +4161,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:838217ff7d9dad1e",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-17T10:23:50-03:00",
       "id_execucao_primeira": "run_2026_11_17_1023",
       "historico": []
@@ -4081,8 +4210,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:25365284e9517abb",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-17T00:52:05-03:00",
       "id_execucao_primeira": "run_2026_11_17_0052",
       "historico": []
@@ -4105,8 +4234,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:e49a9bf7c10207cc",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-17T00:52:05-03:00",
       "id_execucao_primeira": "run_2026_11_17_0052",
       "historico": []
@@ -7725,8 +7854,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:b93c5b0ea45ceef3",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-06T12:01:54-03:00",
       "id_execucao_primeira": "run_2026_11_06_1201",
       "historico": []
@@ -7749,8 +7878,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:3b76a14fdd335089",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-06T03:54:14-03:00",
       "id_execucao_primeira": "run_2026_11_06_0354",
       "historico": []
@@ -9336,8 +9465,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:708c5f23ff9934d3",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-11-03T15:26:09-03:00",
       "id_execucao_primeira": "run_2026_11_03_1526",
       "historico": []
@@ -9881,8 +10010,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:99d1aa2c0d521344",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-29T11:17:06-03:00",
       "id_execucao_primeira": "run_2026_10_29_1117",
       "historico": []
@@ -10626,8 +10755,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:794280a3a6686193",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-28T21:54:56-03:00",
       "id_execucao_primeira": "run_2026_10_28_2154",
       "historico": [
@@ -10682,8 +10811,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:6fb87a7103ba13d8",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-28T18:02:58-03:00",
       "id_execucao_primeira": "run_2026_10_28_1802",
       "historico": [
@@ -10714,8 +10843,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:9ad41a1f42b7590c",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-28T13:01:02-03:00",
       "id_execucao_primeira": "run_2026_10_28_1301",
       "historico": [
@@ -12528,8 +12657,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:aeb6f735762fedb5",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -14683,8 +14812,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:8de8825611b0abf4",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-16T19:50:44-03:00",
       "id_execucao_primeira": "run_2026_10_16_1950",
       "historico": []
@@ -15197,8 +15326,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:77dddf0ccc7563f3",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -15270,8 +15399,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:5d067ed3e95fa66a",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-15T15:17:30-03:00",
       "id_execucao_primeira": "run_2026_10_15_1517",
       "historico": []
@@ -17154,8 +17283,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:fdfee74a2ab6f4a3",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-09T17:53:31-03:00",
       "id_execucao_primeira": "run_2026_10_09_1753",
       "historico": []
@@ -17972,8 +18101,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:3936e0c5e0029121",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-08T12:35:59-03:00",
       "id_execucao_primeira": "run_2026_10_08_1235",
       "historico": []
@@ -19261,8 +19390,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:7691c2de91d3a7f4",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-06T17:19:00-03:00",
       "id_execucao_primeira": "run_2026_10_06_1719",
       "historico": []
@@ -19998,8 +20127,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:f237ac746ef1ec39",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-05T21:48:34-03:00",
       "id_execucao_primeira": "run_2026_10_05_2148",
       "historico": []
@@ -20046,8 +20175,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:226f50fbdec2c82b",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-05T15:26:50-03:00",
       "id_execucao_primeira": "run_2026_10_05_1526",
       "historico": []
@@ -24087,8 +24216,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:4b21ec3e560a336b",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -25802,8 +25931,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:b3a3798d056faa32",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -25876,8 +26005,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:8a8bf0427d772ba7",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-21T20:16:35-03:00",
       "id_execucao_primeira": "run_2026_09_21_2016",
       "historico": []
@@ -27448,8 +27577,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:ee57e9c7248c24c7",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-26T20:52:11-03:00",
       "id_execucao_primeira": "run_2026_10_26_2052",
       "historico": []
@@ -27472,8 +27601,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:94089c526fbd5d78",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -27496,8 +27625,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:62731b46e5584831",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -28520,8 +28649,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:e3ec5839ac2301a0",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -30182,8 +30311,9 @@
       "descricao": "As contribuições podem ser enviadas até 16/10 e ajudarão a orientar a atuação da Agência em temas como proteção de crianças e adolescentes, IA, biometria e direitos dos titulares de dados",
       "data": "2026-09-01",
       "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-abre-ts-agenda-regulatoria-e-avaliacao-de-resultado-regulatorio",
-      "fonte": "ANPD — Autoridade Nacional de Proteção de Dados — notícias recentes",
+      "fonte": "ANPD — Autoridade Nacional de Proteção de Dados — notícias por tema",
       "canais": [
+        "notícias por tema",
         "notícias recentes"
       ],
       "relevancia": "forte",
@@ -30192,8 +30322,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:7828d51144d2cccd",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -30465,13 +30595,14 @@
     {
       "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_avalia_como_plataformas_digitais_atuam_para_prevenir_conteudos_crimin",
       "orgao": "anpd",
-      "tipo": "noticia",
+      "tipo": "consulta_publica",
       "titulo": "ANPD avalia como plataformas digitais atuam para prevenir conteúdos criminosos e proteger crianças e mulheres na internet",
       "descricao": "Monitoramento faz parte do planejamento anunciado pela Agência em junho, para avaliar ações para efetivação da atualização do Marco Civil da Internet e do ECA Digital",
       "data": "2026-08-21",
       "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-avalia-como-plataformas-digitais-atuam-para-prevenir-conteudos-criminosos-e-proteger-criancas-e-mulheres-na-internet",
-      "fonte": "ANPD — Autoridade Nacional de Proteção de Dados — notícias recentes",
+      "fonte": "ANPD — Autoridade Nacional de Proteção de Dados — consultas públicas",
       "canais": [
+        "consultas públicas",
         "notícias recentes"
       ],
       "relevancia": "forte",
@@ -30480,8 +30611,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:d0bee3fa3794a9ac",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -30649,8 +30780,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:6f80e0b6aa15e818",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -30674,8 +30805,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:e48c0be615f2e929",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -30698,8 +30829,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:9c4674da3784164c",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -30794,8 +30925,8 @@
       "tipo_ato": "File",
       "hierarquia": null,
       "texto_hash": "sha1:7d220283884aa270",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -30818,26 +30949,12 @@
       "tipo_ato": "File",
       "hierarquia": null,
       "texto_hash": "sha1:f2ac7bab07f85cd6",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": [
         {
-          "data_deteccao": "2026-11-17T19:21:51-03:00",
-          "id_execucao": "run_2026_11_17_1921",
-          "campo": "texto",
-          "anterior": "sha1:f2ac7bab07f85cd6",
-          "novo": "sha1:814ff6683b8082fb"
-        },
-        {
-          "data_deteccao": "2026-11-17T19:21:51-03:00",
-          "id_execucao": "run_2026_11_17_1921",
-          "campo": "texto",
-          "anterior": "sha1:814ff6683b8082fb",
-          "novo": "sha1:f2ac7bab07f85cd6"
-        },
-        {
           "data_deteccao": "2026-11-18T01:19:07-03:00",
           "id_execucao": "run_2026_11_18_0119",
           "campo": "texto",
@@ -30959,6 +31076,20 @@
         {
           "data_deteccao": "2026-11-24T23:26:10-03:00",
           "id_execucao": "run_2026_11_24_2326",
+          "campo": "texto",
+          "anterior": "sha1:814ff6683b8082fb",
+          "novo": "sha1:f2ac7bab07f85cd6"
+        },
+        {
+          "data_deteccao": "2026-12-02T07:49:58-03:00",
+          "id_execucao": "run_2026_12_02_0749",
+          "campo": "texto",
+          "anterior": "sha1:f2ac7bab07f85cd6",
+          "novo": "sha1:814ff6683b8082fb"
+        },
+        {
+          "data_deteccao": "2026-12-02T07:49:58-03:00",
+          "id_execucao": "run_2026_12_02_0749",
           "campo": "texto",
           "anterior": "sha1:814ff6683b8082fb",
           "novo": "sha1:f2ac7bab07f85cd6"
@@ -30983,8 +31114,8 @@
       "tipo_ato": "File",
       "hierarquia": null,
       "texto_hash": "sha1:f1c212dc98bb4d46",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31007,8 +31138,8 @@
       "tipo_ato": "File",
       "hierarquia": null,
       "texto_hash": "sha1:f8bd6e78548ae0dc",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31031,8 +31162,8 @@
       "tipo_ato": "File",
       "hierarquia": null,
       "texto_hash": "sha1:a66811b3a2fdeffb",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31224,8 +31355,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:17b0cfe54a147dd4",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31345,8 +31476,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:78d087717d02780d",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -31370,8 +31501,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:f6a03779b0118cf5",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -31395,8 +31526,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:722461e93939c87b",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -31420,8 +31551,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:f6a03779b0118cf5",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31444,8 +31575,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:3b877d11a05c65d7",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31469,8 +31600,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:fa9fd282fe5302c1",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31541,8 +31672,8 @@
       "tipo_ato": "Document",
       "hierarquia": null,
       "texto_hash": "sha1:f78006bf01e609ee",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31686,8 +31817,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:24ec54c462f324ac",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-26T10:00:06-03:00",
       "id_execucao_primeira": "run_2026_10_26_1000",
       "historico": []
@@ -31735,8 +31866,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:86a6f1738143a28f",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31760,8 +31891,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:8a4936d5349ec274",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31784,8 +31915,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:d38be6ac6b4723bc",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -31856,8 +31987,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:83f29316decab7e1",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -31880,8 +32011,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:24937e6ecc7ec576",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -31904,8 +32035,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:588ebda4a6f6be0b",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -31976,8 +32107,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:db722787a5215ec6",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32000,8 +32131,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:4e42be4a331584e2",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32072,8 +32203,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:e2d9aa889a9220f3",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-26T10:00:06-03:00",
       "id_execucao_primeira": "run_2026_10_26_1000",
       "historico": []
@@ -32146,8 +32277,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:a9f32ab3ed1c5d09",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32195,8 +32326,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:5090f794737c428a",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32219,8 +32350,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:3c50e82d74705ec5",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32243,8 +32374,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:b2628e3e80a23a83",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32268,8 +32399,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:82e39068e5fea998",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -32292,8 +32423,8 @@
       "tipo_ato": "Document",
       "hierarquia": null,
       "texto_hash": "sha1:65c670aa98efa03d",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -32340,8 +32471,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:cac1d96a56edb4d8",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32364,8 +32495,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:6832d4ca21b7adf1",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32388,8 +32519,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:75e94a02acbce46b",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32412,8 +32543,8 @@
       "tipo_ato": "Link",
       "hierarquia": null,
       "texto_hash": "sha1:dba04867a45f76b4",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -32436,26 +32567,12 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:2c381978b8aa818a",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": [
         {
-          "data_deteccao": "2026-11-17T19:21:51-03:00",
-          "id_execucao": "run_2026_11_17_1921",
-          "campo": "texto",
-          "anterior": "sha1:2c381978b8aa818a",
-          "novo": "sha1:471dad230f8743b1"
-        },
-        {
-          "data_deteccao": "2026-11-17T19:21:51-03:00",
-          "id_execucao": "run_2026_11_17_1921",
-          "campo": "texto",
-          "anterior": "sha1:471dad230f8743b1",
-          "novo": "sha1:2c381978b8aa818a"
-        },
-        {
           "data_deteccao": "2026-11-18T01:19:07-03:00",
           "id_execucao": "run_2026_11_18_0119",
           "campo": "texto",
@@ -32577,6 +32694,20 @@
         {
           "data_deteccao": "2026-11-24T23:26:10-03:00",
           "id_execucao": "run_2026_11_24_2326",
+          "campo": "texto",
+          "anterior": "sha1:471dad230f8743b1",
+          "novo": "sha1:2c381978b8aa818a"
+        },
+        {
+          "data_deteccao": "2026-12-02T07:49:58-03:00",
+          "id_execucao": "run_2026_12_02_0749",
+          "campo": "texto",
+          "anterior": "sha1:2c381978b8aa818a",
+          "novo": "sha1:471dad230f8743b1"
+        },
+        {
+          "data_deteccao": "2026-12-02T07:49:58-03:00",
+          "id_execucao": "run_2026_12_02_0749",
           "campo": "texto",
           "anterior": "sha1:471dad230f8743b1",
           "novo": "sha1:2c381978b8aa818a"
@@ -32601,8 +32732,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:3b080a53bad5e15e",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32625,8 +32756,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:28d6d8d64e028700",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32649,8 +32780,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:36227713c1720281",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32673,8 +32804,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:0a3311db2ad50307",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32697,8 +32828,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:4bf9cf6aaa8a8d88",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32721,8 +32852,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:901972fc0719a3a6",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32745,8 +32876,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:919fc8747265d248",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32769,8 +32900,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:41546b6348613010",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32793,8 +32924,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:721a107bd5b8d4fe",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32889,8 +33020,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:8f0e20e673d3bb10",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32913,8 +33044,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:08074432fa5629a6",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32937,8 +33068,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:1b777d24d3dfc432",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33009,8 +33140,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:b9454d84d5fd2f77",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33033,8 +33164,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:f41fa49fef7ef521",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33057,8 +33188,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:b5727937d67b0fc6",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33081,8 +33212,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:1248d0ef0a21b438",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33105,8 +33236,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:eb0f9f61b18f8b4a",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33129,8 +33260,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:114695bc2eb67dd5",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33177,8 +33308,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:5838fc8ae3c00036",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33225,8 +33356,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:3d50d7004b633ba1",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33249,8 +33380,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:8065d677699417f3",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33297,8 +33428,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:20f420ab638d32db",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33345,8 +33476,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:07b1fb7801239d54",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33369,8 +33500,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:e41611519af92d6d",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33393,8 +33524,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:c99f4dd34d954ab9",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33417,8 +33548,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:6248479d8d798918",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33754,8 +33885,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:82b7b805f446d910",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-26T20:52:11-03:00",
       "id_execucao_primeira": "run_2026_10_26_2052",
       "historico": []
@@ -34066,8 +34197,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:97a6b29fb3ea5de6",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -34138,8 +34269,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:b99ba20e1a53b636",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-10-13T20:18:08-03:00",
       "id_execucao_primeira": "run_2026_10_13_2018",
       "historico": []
@@ -34162,8 +34293,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:999018efbf2bb88e",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -34186,8 +34317,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:f8774dad424f1808",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -34210,8 +34341,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:1a8930e106f4bf3b",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -34234,8 +34365,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:671823c462334c96",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": [
@@ -34266,8 +34397,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:e346d0d4c0564cb8",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -34290,8 +34421,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:a3e16149ae38013e",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -34314,8 +34445,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:ab125b0d9d737be0",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": [
@@ -34346,8 +34477,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:eab3249936053b85",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": [
@@ -34378,8 +34509,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:f5c28484f5093c04",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": [
@@ -34410,8 +34541,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:89e41f884c9b5c2d",
-      "ultima_verificacao": "2026-11-24T23:26:10-03:00",
-      "ultima_execucao": "run_2026_11_24_2326",
+      "ultima_verificacao": "2026-12-02T07:49:58-03:00",
+      "ultima_execucao": "run_2026_12_02_0749",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -34447,19 +34578,19 @@
         "h": "sha1:94089c526fbd5d78",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_projeto_sandbox_regulatorio_de_ia_da_anpd_e_finalista_de_premio_internacio": {
         "h": "sha1:62731b46e5584831",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_abre_ts_agenda_regulatoria_e_avaliacao_de_resultado_regulatorio": {
         "h": "sha1:7828d51144d2cccd",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_multa_tiktok_em_r_153_7_milhoes_por_falhas_na_protecao_de_dados_de_cr": {
         "h": "sha1:4a9f3eeb11b8c5ab",
@@ -34471,7 +34602,7 @@
         "h": "sha1:d0bee3fa3794a9ac",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_resultado_da_selecao_para_consultores_que_vao_elaborar_relato": {
         "h": "sha1:bab51f73f0467590",
@@ -34483,13 +34614,13 @@
         "h": "sha1:6f80e0b6aa15e818",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_relatorio_de_acompanhamento_e_execucao_da_agenda_regulatoria_": {
         "h": "sha1:e48c0be615f2e929",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_realiza_consulta_multissetorial_sobre_sandbox_regulatorio_de_intelige": {
         "h": "sha1:79e3b275d679da0b",
@@ -34519,7 +34650,7 @@
         "h": "sha1:17b0cfe54a147dd4",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_e_ana_assinam_acordo_de_cooperacao_tecnica_para_protecao_de_dados_pes": {
         "h": "sha1:7c75f2261eb70117",
@@ -34537,13 +34668,13 @@
         "h": "sha1:f6a03779b0118cf5",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_dia_nacional_da_protecao_de_dados_e_comemorado_nesta_sexta_feira_17": {
         "h": "sha1:fa9fd282fe5302c1",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_versao_em_ingles_do_glossario_de_protecao_de_dados_pessoais_e": {
         "h": "sha1:738764ad4919c30d",
@@ -34585,13 +34716,13 @@
         "h": "sha1:86a6f1738143a28f",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_sediara_encontros_lusofono_e_internacional_de_protecao_de_dados_em_ju": {
         "h": "sha1:8a4936d5349ec274",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_copy_of_primeiro_concurso_publico_para_carreira_propria_da_anpd_e_autoriza": {
         "h": "sha1:5bc96fccbdb49582",
@@ -34645,7 +34776,7 @@
         "h": "sha1:82e39068e5fea998",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_mapa_de_temas_prioritarios_para_o_bienio_2026_2027_e_atualiza": {
         "h": "sha1:9df6f550395db30c",
@@ -34663,7 +34794,7 @@
         "h": "sha1:65c670aa98efa03d",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_acesso_a_informacao_convenios_e_transferencias_repasses_e_transferencias_de_recursos_finance": {
         "h": "sha1:e328e1fe7c50d887",
@@ -34699,43 +34830,43 @@
         "h": "sha1:7d220283884aa270",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_acesso_a_informacao_participacao_social_backup_outras_acoes_documentos_despacho_cgn_tomada_d": {
         "h": "sha1:f2ac7bab07f85cd6",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_acesso_a_informacao_participacao_social_backup_outras_acoes_documentos_despacho_cgtp_prorrog": {
         "h": "sha1:f1c212dc98bb4d46",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_acesso_a_informacao_participacao_social_backup_outras_acoes_documentos_despacho_cgtp_tomada_": {
         "h": "sha1:f8bd6e78548ae0dc",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_acesso_a_informacao_participacao_social_backup_outras_acoes_documentos_despacho_tomada_de_su": {
         "h": "sha1:a66811b3a2fdeffb",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_marco_civil_da_internet": {
         "h": "sha1:f78006bf01e609ee",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_conteudo_externo_anpd_lanca_tomada_de_subsidios_para_esclarecer_conceitos_do_eca_di": {
         "h": "sha1:dba04867a45f76b4",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_anpd_apresenta_resultados_da_tomada_de_subsidios_sobre_tratamento_automatizado_de_dados_pess": {
         "h": "sha1:d7f47ba29ebe13fe",
@@ -34789,49 +34920,49 @@
         "h": "sha1:8a8bf0427d772ba7",
         "s": null,
         "d": "2026-09-21T20:16:35-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_lanca_pagina_especifica_para_denuncias_de_infracoes_aos_novos_decreto": {
         "h": "sha1:226f50fbdec2c82b",
         "s": null,
         "d": "2026-10-05T15:26:50-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_celebra_memorando_de_entendimento_com_a_autoridade_de_protecao_de_dad": {
         "h": "sha1:f237ac746ef1ec39",
         "s": null,
         "d": "2026-10-05T21:48:34-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_divulga_resultado_final_do_4o_premio_danilo_doneda": {
         "h": "sha1:7691c2de91d3a7f4",
         "s": null,
         "d": "2026-10-06T17:19:00-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_promove_webinario_sobre_o_eca_digital_para_marcar_o_mes_das_criancas": {
         "h": "sha1:3936e0c5e0029121",
         "s": null,
         "d": "2026-10-08T12:35:59-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_2o_relatorio_parcial_de_monitoramento_do_sandbox_regulatorio_": {
         "h": "sha1:fdfee74a2ab6f4a3",
         "s": null,
         "d": "2026-10-09T17:53:31-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_analise_contribuicoes_marco_civil_internet": {
         "h": "sha1:5d067ed3e95fa66a",
         "s": null,
         "d": "2026-10-15T15:17:30-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_3o_relatorio_parcial_de_monitoramento_do_sandbox_regulatorio_": {
         "h": "sha1:8de8825611b0abf4",
         "s": null,
         "d": "2026-10-16T19:50:44-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_raid_anpd_participa_de_forum_do_raid_regulation_of_artificilal_intelligenc": {
         "h": "sha1:6ae9403618e306f8",
@@ -34855,7 +34986,7 @@
         "h": "sha1:24ec54c462f324ac",
         "s": null,
         "d": "2026-10-26T10:00:06-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_primeiro_concurso_publico_para_carreira_propria_da_anpd_e_autorizado": {
         "h": "sha1:848fe16ee9ab1311",
@@ -34867,13 +34998,13 @@
         "h": "sha1:e2d9aa889a9220f3",
         "s": null,
         "d": "2026-10-26T10:00:06-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_2o_encontro_da_rede_lusofona_promove_troca_de_experiencias_sobre_desafios_": {
         "h": "sha1:78d087717d02780d",
         "s": null,
         "d": "2026-10-26T16:18:07-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_abre_o_3o_encontro_de_encarregados_com_o_debate_sobre_uso_da_ia_na_go": {
         "h": "sha1:4f9668fb5909231a",
@@ -34921,7 +35052,7 @@
         "h": "sha1:aeb6f735762fedb5",
         "s": null,
         "d": "2026-10-26T16:18:07-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_no_dia_nacional_da_protecao_de_dados_anpd_debate_as_perspectivas_para_a_se": {
         "h": "sha1:73894cf6b228a3d5",
@@ -34933,7 +35064,7 @@
         "h": "sha1:4b21ec3e560a336b",
         "s": null,
         "d": "2026-10-26T16:18:07-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_4o_premio_danilo_doneda_alcanca_recorde_historico_de_inscricoes_e_amplia_a": {
         "h": "sha1:1c1e44acedff5b42",
@@ -34945,19 +35076,19 @@
         "h": "sha1:f6a03779b0118cf5",
         "s": null,
         "d": "2026-10-26T16:18:07-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_2o_encontro_internacional_de_protecao_de_dados_reforca_o_dialogo_entre_pai": {
         "h": "sha1:722461e93939c87b",
         "s": null,
         "d": "2026-10-26T16:18:07-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_recebe_representantes_da_uniao_europeia_para_intercambio_de_praticas_": {
         "h": "sha1:e3ec5839ac2301a0",
         "s": null,
         "d": "2026-10-26T16:18:07-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_cpdp_latam_2026_encerra_com_eca_digital_e_transparencia_das_plataformas_co": {
         "h": "sha1:ea2226765f2f3e55",
@@ -34969,13 +35100,13 @@
         "h": "sha1:b3a3798d056faa32",
         "s": null,
         "d": "2026-10-26T16:18:07-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_debate_desafios_ecadigital_webinar": {
         "h": "sha1:77dddf0ccc7563f3",
         "s": null,
         "d": "2026-10-26T16:18:07-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_participa_de_audiencia_publica_em_comissao_da_camara_dos_deputados_pa": {
         "h": "sha1:f7ed7c1cbcac167c",
@@ -34987,7 +35118,7 @@
         "h": "sha1:97a6b29fb3ea5de6",
         "s": null,
         "d": "2026-10-26T16:18:07-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_reune_se_com_o_banco_de_desenvolvimento_da_america_latina_2013_caf_pa": {
         "h": "sha1:144ecce687391938",
@@ -35035,13 +35166,13 @@
         "h": "sha1:ee57e9c7248c24c7",
         "s": null,
         "d": "2026-10-26T20:52:11-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_diretor_presidente_da_anpd_defende_papel_da_autarquia_na_regulacao_e_na_go": {
         "h": "sha1:82b7b805f446d910",
         "s": null,
         "d": "2026-10-26T20:52:11-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_nota_tecnica_sobre_projeto_estadio_seguro": {
         "h": "sha1:48989104c9e5174f",
@@ -35107,193 +35238,193 @@
         "h": "sha1:0a3311db2ad50307",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_governo_federal_estrutura_anpd_para_assumir_competencias_do_eca_digital": {
         "h": "sha1:901972fc0719a3a6",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_201cneurotecnologias201d_sao_o_tema_do_4o_volume_da_serie_radar_tecnologic": {
         "h": "sha1:8f0e20e673d3bb10",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_abre_tomada_de_subsidios_sobre_tratamento_de_dados_biometricos": {
         "h": "sha1:08074432fa5629a6",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_fiscaliza_uso_de_sistema_de_reconhecimento_facial_na_venda_de_ingress": {
         "h": "sha1:f41fa49fef7ef521",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_ia_generativa_e_tema_do_3o_volume_da_serie_radar_tecnologico_da_anpd": {
         "h": "sha1:114695bc2eb67dd5",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_participa_de_seminario_sobre_privacidade_e_protecao_de_dados_do_cgi_b": {
         "h": "sha1:8065d677699417f3",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_marco_no_cenario_brasileiro_da_protecao_de_dados_lgpd_comemora_seis_anos": {
         "h": "sha1:20f420ab638d32db",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_biometria_e_tema_do_segundo_volume_da_serie_radar_tecnologico": {
         "h": "sha1:07b1fb7801239d54",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_diretor_presidente_da_anpd_da_palestra_em_evento_sobre_sistemas_de_transpo": {
         "h": "sha1:e41611519af92d6d",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_tratamento_de_dados_pessoais_e_tema_de_palestra_para_prefeitos": {
         "h": "sha1:c99f4dd34d954ab9",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_presidente_da_anpd_participa_de_webinario_sobre_protecao_de_dados": {
         "h": "sha1:6248479d8d798918",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_participa_de_encontro_na_colombia_para_atualizacao_de_padroes_ibero_a": {
         "h": "sha1:db722787a5215ec6",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_diretor_presidente_da_anpd_palestra_na_comissao_de_ciencia_e_tecnologia_da": {
         "h": "sha1:cac1d96a56edb4d8",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_webinario_anpd_reforca_a_necessidade_de_regulamentacao_robusta_de_dados_bi": {
         "h": "sha1:6832d4ca21b7adf1",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_5a_edicao_do_radar_tecnologico": {
         "h": "sha1:4bf9cf6aaa8a8d88",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_e_agencia_espanhola_de_protecao_de_dados_renovam_parceria_por_mais_qu": {
         "h": "sha1:919fc8747265d248",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_paises_de_lingua_portuguesa_estruturam_cooperacao_reciproca_definem_priori": {
         "h": "sha1:41546b6348613010",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_realiza_2o_encontro_de_encarregados_e_reforca_dialogo_sobre_protecao_": {
         "h": "sha1:721a107bd5b8d4fe",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_conclui_processo_de_fiscalizacao_de_redes_de_farmacias_e_determina_aj": {
         "h": "sha1:1248d0ef0a21b438",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_e_cgu_abrem_consulta_publica_para_o_guia_de_transparencia_e_protecao_": {
         "h": "sha1:588ebda4a6f6be0b",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_debate_guia_de_uso_etico_de_inteligencia_artificial_no_palacio_da_jus": {
         "h": "sha1:b2628e3e80a23a83",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_realiza_audiencia_publica_para_o_regulamento_sobre_uso_compartilhado_": {
         "h": "sha1:2c381978b8aa818a",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_abre_tomada_de_subsidios_para_revisao_da_agenda_regulatoria": {
         "h": "sha1:3b080a53bad5e15e",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_realiza_webinario_e_debate_interfaces_entre_lgpd_e_eca_digital": {
         "h": "sha1:28d6d8d64e028700",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_prestigia_evento_do_mjsp_sobre_protecao_digital_de_criancas_e_adolesc": {
         "h": "sha1:36227713c1720281",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_diretor_da_anpd_apresenta_experiencias_em_governanca_de_ia_em_painel_da_on": {
         "h": "sha1:1b777d24d3dfc432",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_encarregado_de_dados_apos_fiscalizacao_empresas_cumprem_obrigacoes_da_lgpd": {
         "h": "sha1:b9454d84d5fd2f77",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_forum_empresarial_lgpd_reune_representantes_da_anpd_e_da_fecomerciosp": {
         "h": "sha1:b5727937d67b0fc6",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_atualiza_edital_de_parceria_do_sandbox_regulatorio_e_prorroga_o_prazo": {
         "h": "sha1:eb0f9f61b18f8b4a",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_edital_para_parceria_em_projeto_de_sandbox_de_inteligencia_ar": {
         "h": "sha1:5838fc8ae3c00036",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_abre_tomada_de_subsidios_sobre_ia": {
         "h": "sha1:3d50d7004b633ba1",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_resolucao_normatiza_transferencia_internacional_de_dados": {
         "h": "sha1:b6b6e1e853a024e9",
@@ -35305,49 +35436,49 @@
         "h": "sha1:d38be6ac6b4723bc",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_workshop_verificaveis_afericao_de_idade": {
         "h": "sha1:83f29316decab7e1",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_guia_sobre_fornecedores_de_produtos_e_servicos_de_ti_recebe_sugestoes_ate_": {
         "h": "sha1:24937e6ecc7ec576",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_realizara_consulta_a_sociedade_sobre_sandbox_regulatorio_de_ia_e_prot": {
         "h": "sha1:4e42be4a331584e2",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_eca_digital_congresso_oab": {
         "h": "sha1:a9f32ab3ed1c5d09",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_abre_tomada_de_subsidios_sobre_o_guia_orientativo_fornecedores_de_pro": {
         "h": "sha1:5090f794737c428a",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_eca_digital_emerj": {
         "h": "sha1:3c50e82d74705ec5",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_lanca_tomada_de_subsidios_para_esclarecer_conceitos_do_eca_digital": {
         "h": "sha1:75e94a02acbce46b",
         "s": null,
         "d": "2026-10-27T13:37:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_participa_de_dialogo_de_alto_nivel_sobre_inteligencia_artificial": {
         "h": "sha1:a4ffdd33c0921244",
@@ -35365,97 +35496,115 @@
         "h": "sha1:9ad41a1f42b7590c",
         "s": null,
         "d": "2026-10-28T13:01:02-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_versoes_traduzidas_para_outros_idiomas_dos_decretos_no_12_975": {
         "h": "sha1:6fb87a7103ba13d8",
         "s": null,
         "d": "2026-10-28T18:02:58-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_debate_governanca_de_dados_durante_conferencia_internacional_que_acon": {
         "h": "sha1:794280a3a6686193",
         "s": null,
         "d": "2026-10-28T21:54:56-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_abre_tomada_de_subsidios_para_elaboracao_do_plano_de_dados_abertos_20": {
         "h": "sha1:99d1aa2c0d521344",
         "s": null,
         "d": "2026-10-29T11:17:06-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_os_tres_ultimos_relatorios_parciais_de_monitoramento_do_sandb": {
         "h": "sha1:708c5f23ff9934d3",
         "s": null,
         "d": "2026-11-03T15:26:09-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_conclui_1a_edicao_de_sandbox_de_ia_e_anuncia_2a_edicao_voltada_a_jogo": {
         "h": "sha1:3b76a14fdd335089",
         "s": null,
         "d": "2026-11-06T03:54:14-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_brasil_e_reino_unido_avancam_no_dialogo_sobre_arranjos_para_transferencias": {
         "h": "sha1:b93c5b0ea45ceef3",
         "s": null,
         "d": "2026-11-06T12:01:54-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_assina_memorando_de_entendimento_com_autoridade_de_protecao_de_dados_": {
         "h": "sha1:25365284e9517abb",
         "s": null,
         "d": "2026-11-17T00:52:05-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_seleciona_cebraspe_para_organizar_1o_concurso_publico_da_agencia": {
         "h": "sha1:e49a9bf7c10207cc",
         "s": null,
         "d": "2026-11-17T00:52:05-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_prorroga_tomada_de_subsidios_do_plano_de_dados_abertos_ate_esta_quint": {
         "h": "sha1:9bdb61d642b95035",
         "s": null,
         "d": "2026-11-17T10:23:50-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_sandbox_regulatorio_de_ia_da_anpd_conquista_premio_internacional_em_bruxel": {
         "h": "sha1:838217ff7d9dad1e",
         "s": null,
         "d": "2026-11-17T10:23:50-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_rede_ibero_americana_de_protecao_de_dados_presidida_pela_anpd_aprova_padro": {
         "h": "sha1:67f348255644e1b7",
         "s": null,
         "d": "2026-11-19T00:25:15-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_conselho_diretor_da_anpd_rejeita_recurso_do_discord_e_mantem_interrupcao_d": {
         "h": "sha1:7cb915fb6e60126b",
         "s": null,
         "d": "2026-11-19T10:03:26-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_traduz_para_o_ingles_guia_orientativo_e_radar_tecnologico": {
         "h": "sha1:0d0262da936f4a78",
         "s": null,
         "d": "2026-11-24T23:26:10-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_amplia_cooperacao_internacional_durante_a_48a_assembleia_global_de_pr": {
         "h": "sha1:843268a6741319b0",
         "s": null,
         "d": "2026-11-24T23:26:10-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_lanca_programa_para_intercambio_de_estudantes_na_agencia": {
         "h": "sha1:fa4a893cfae31f77",
         "s": null,
         "d": "2026-11-24T23:26:10-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
+      },
+      "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_e_reguladores_de_outros_11_paises_firmam_compromisso_contra_abuso_sex": {
+        "h": "sha1:3d0a7ba3cb71a622",
+        "s": null,
+        "d": "2026-12-02T07:49:58-03:00",
+        "v": "2026-12-02"
+      },
+      "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_e_cgu_lancam_guia_orientativo_sobre_a_lei_de_acesso_a_informacao_e_a_": {
+        "h": "sha1:7e0b426928db8e72",
+        "s": null,
+        "d": "2026-12-02T07:49:58-03:00",
+        "v": "2026-12-02"
+      },
+      "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_e_eleita_para_vice_presidencia_da_rede_global_de_reguladores_de_segur": {
+        "h": "sha1:415285a4aef83cee",
+        "s": null,
+        "d": "2026-12-02T07:49:58-03:00",
+        "v": "2026-12-02"
       }
     },
     "cnj": {
@@ -35847,13 +35996,13 @@
         "h": "sha1:632301cca51e6f63",
         "s": null,
         "d": "2026-11-19T10:03:26-03:00",
-        "v": "2026-12-01"
+        "v": "2026-12-02"
       },
       "cnj_cnj_jus_br_conselheiro_marcello_terto_defende_que_metas_do_judiciario_devem_medir_impacto_real_na_vida_do_cida": {
         "h": "sha1:9fba29e3bd490e9f",
         "s": null,
         "d": "2026-11-23T18:21:43-03:00",
-        "v": "2026-12-01"
+        "v": "2026-12-02"
       },
       "cnj_atos_cnj_jus_br_atos_detalhar_7200": {
         "h": "sha1:afab3b9f4ed9ef61",
@@ -35865,49 +36014,61 @@
         "h": "sha1:f082fb58b96d5d7e",
         "s": null,
         "d": "2026-11-25T19:30:59-03:00",
-        "v": "2026-12-01"
+        "v": "2026-12-02"
       },
       "cnj_cnj_jus_br_plataforma_digital_de_atendimento_a_populacao_em_situacao_de_rua_chega_a_pdpj_br": {
         "h": "sha1:151652adc0d2c11b",
         "s": null,
         "d": "2026-11-25T19:30:59-03:00",
-        "v": "2026-12-01"
+        "v": "2026-12-02"
       },
       "cnj_atos_cnj_jus_br_atos_detalhar_7207": {
         "h": "sha1:723e85e59c09e491",
         "s": "Vigente",
         "d": "2026-11-26T12:13:27-03:00",
-        "v": "2026-12-01"
+        "v": "2026-12-02"
       },
       "cnj_cnj_jus_br_inovacao_em_comunicacao_publica_iniciativas_do_cnj_e_do_pnud_sao_destaque_em_atlas_global": {
         "h": "sha1:116c4ff369fc8975",
         "s": null,
         "d": "2026-11-26T20:51:23-03:00",
-        "v": "2026-12-01"
+        "v": "2026-12-02"
       },
       "cnj_cnj_jus_br_novembro_alerta_novas_publicacoes_ajudam_a_justica_a_se_proteger_de_golpes_digitais": {
         "h": "sha1:63e5d31a6f62f05d",
         "s": null,
         "d": "2026-11-27T15:57:33-03:00",
-        "v": "2026-12-01"
+        "v": "2026-12-02"
       },
       "cnj_cnj_jus_br_monitor_da_violencia_contra_a_mulher_de_mato_grosso_do_sul_passa_a_integrar_as_boas_praticas_do_pod": {
         "h": "sha1:0e512be68f05f274",
         "s": null,
         "d": "2026-11-27T15:57:33-03:00",
-        "v": "2026-12-01"
+        "v": "2026-12-02"
       },
       "cnj_cnj_jus_br_conecta_disponibiliza_solucao_de_ia_para_apoiar_juizados_especiais": {
-        "h": "sha1:fb3fdd622c39d45a",
+        "h": "sha1:fade3727f5677a8f",
         "s": null,
         "d": "2026-11-30T19:31:38-03:00",
-        "v": "2026-12-01"
+        "v": "2026-12-02"
       },
       "cnj_cnj_jus_br_forum_de_memoria_da_justica_do_trabalho_completa_20_anos_com_projeto_de_preservacao_digital": {
         "h": "sha1:e0ae0241153bfb5a",
         "s": null,
         "d": "2026-11-30T19:31:38-03:00",
-        "v": "2026-12-01"
+        "v": "2026-12-02"
+      },
+      "cnj_cnj_jus_br_programas_do_cnj_e_do_pnud_levam_inovacao_e_direitos_humanos_ao_encontro_nacional_do_poder_judiciar": {
+        "h": "sha1:13ba7cfb20b92c48",
+        "s": null,
+        "d": "2026-12-02T07:49:58-03:00",
+        "v": "2026-12-02"
+      },
+      "cnj_cnj_jus_br_em_dois_anos_ia_generativa_integra_rotina_de_trabalho_de_84_de_magistrados_consultados_pelo_cnj": {
+        "h": "sha1:c24637f37df3a99f",
+        "s": null,
+        "d": "2026-12-02T07:49:58-03:00",
+        "v": "2026-12-02"
       }
     },
     "tse": {
@@ -42255,13 +42416,13 @@
         "h": "sha1:9c4674da3784164c",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "planalto_gov_br_planalto_pt_br_acompanhe_o_planalto_noticias_presidente_da_republica_participa_de_encontro_com_lideranc": {
         "h": "sha1:3b877d11a05c65d7",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "planalto_in_gov_br_web_dou_lei_n_15_504_de_15_de_setembro_de_2026_731892072": {
         "h": "sha1:91f731aeb48fde8a",
@@ -42383,61 +42544,61 @@
         "h": "sha1:999018efbf2bb88e",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_tecnologias_convergentes_e_habilitadoras_nanotecnologia": {
         "h": "sha1:f8774dad424f1808",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_transformacaodigital": {
         "h": "sha1:1a8930e106f4bf3b",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_transformacaodigital_estrategia_brasileira_de_inteligencia_artificial": {
         "h": "sha1:671823c462334c96",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_transformacaodigital_seguranca_cibernetica": {
         "h": "sha1:e346d0d4c0564cb8",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_transformacaodigital_internet_das_coisas_2": {
         "h": "sha1:a3e16149ae38013e",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_transformacaodigital_observatorio_de_tecnologias_digitais": {
         "h": "sha1:ab125b0d9d737be0",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_transformacaodigital_plano_brasileiro_de_inteligencia_artificial": {
         "h": "sha1:eab3249936053b85",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_transformacaodigital_internet_20das_20coisas": {
         "h": "sha1:f5c28484f5093c04",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_semicondutores": {
         "h": "sha1:89e41f884c9b5c2d",
         "s": null,
         "d": "2026-09-17T20:41:49-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_indicadores": {
         "h": "sha1:2514d6bfd2cffa4f",
@@ -42689,7 +42850,7 @@
         "h": "sha1:b99ba20e1a53b636",
         "s": null,
         "d": "2026-10-13T20:18:08-03:00",
-        "v": "2026-11-24"
+        "v": "2026-12-02"
       },
       "mcti_in_gov_br_web_dou_despacho_de_13_de_outubro_de_2026_738087538": {
         "h": "sha1:b16650cdf1feb11c",
