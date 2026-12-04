@@ -1,10 +1,493 @@
 {
   "meta": {
     "descricao": "Registro de mudanças recentes ('O que mudou na regulação de IA') e log de execuções do monitoramento",
-    "execucao": "2026-12-03",
+    "execucao": "2026-12-04",
     "mudancas_total": 800
   },
   "mudancas": [
+    {
+      "data": "2026-12-03",
+      "titulo": "REQ 47/2026: Arquivamento",
+      "descricao": "Em 2026-12-03, CCTI: Arquivada.",
+      "tipo": "arquivamento",
+      "proposicao": "camara_req_47_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649374",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-11-04 — Aprovado o Requerimento.",
+      "valor_novo": "2026-12-03 — Arquivada.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649374",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-03",
+      "titulo": "ANPD instaura processo sancionador contra Governo do Paraná por coleta de biometria dos estudantes",
+      "descricao": "Medida vem após a Agência suspender a coleta de biometria por reconhecimento facial dos alunos de todas as escolas da rede pública para registro de frequência escolar",
+      "tipo": "sanção",
+      "orgao": "anpd",
+      "item": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_instaura_processo_sancionador_contra_governo_do_parana_por_coleta_de_",
+      "fonte": "ANPD — Autoridade Nacional de Proteção de Dados — notícias recentes",
+      "fonte_url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-instaura-processo-sancionador-contra-governo-do-parana-por-coleta-de-biometria-dos-estudantes",
+      "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-instaura-processo-sancionador-contra-governo-do-parana-por-coleta-de-biometria-dos-estudantes",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "data_deteccao": "2026-12-04",
+      "timestamp_execucao": "2026-12-04T05:35:31-03:00",
+      "id_execucao": "run_2026_12_04_0535"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "REQ 95/2026: situação atualizada",
+      "descricao": "Situação passou de “Pronta para Pauta — Apresentação do REQ n. 95/2026 (Requerimento de Audiência Pública), pela Deputada Alice Portugal (PCdoB/BA -Fdr PT-PCdoB-PV), que \"Requer a realização de Audiência Pública para deb” para “Aprovação de Proposição Interna (CDHMIR): Aprovado o Requerimento.”.",
+      "tipo": "votação",
+      "proposicao": "camara_req_95_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655494",
+      "campo_alterado": "situacao",
+      "valor_anterior": "Pronta para Pauta — Apresentação do REQ n. 95/2026 (Requerimento de Audiência Pública), pela Deputada Alice Portugal (PCdoB/BA -Fdr PT-PCdoB-PV), que \"Requer a realização de Audiência Pública para debater a Regulação da ",
+      "valor_novo": "Aprovação de Proposição Interna (CDHMIR): Aprovado o Requerimento.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655494",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "REQ 95/2026: Aprovação de Proposição Interna (registro incorporado)",
+      "descricao": "Em 2026-12-02, CDHMIR: Aprovado o Requerimento. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "votação",
+      "proposicao": "camara_req_95_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655494",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-11-19 — Apresentação do REQ n. 95/2026 (Requerimento de Audiência Pública), pela Deputada Alice Portugal (PCdoB/BA -Fdr PT-PCdoB-PV), que \"Requer a realização de Audiência Pública para debater a Regulação da ",
+      "valor_novo": "2026-12-02 — Aprovado o Requerimento.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655494",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PLP 317/2026: situação atualizada",
+      "descricao": "Situação passou de “Apresentação de Requerimento — Apresentação do REQ n. 4517/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputados Adolfo Viana (PSDB/BA) e Sóstenes Cavalcante PL        , que \"Requer, nos” para “Aprovação de Urgência (154, 155 ou 64 CF) (PLEN): Aprovado o requerimento nº 4517/2026, Dos Srs. Adolfo Viana e Sóstenes Cavalcante, que solicita urgência (art. 155) para o PLP 317/2026.”.",
+      "tipo": "votação",
+      "proposicao": "camara_plp_317_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
+      "campo_alterado": "situacao",
+      "valor_anterior": "Apresentação de Requerimento — Apresentação do REQ n. 4517/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputados Adolfo Viana (PSDB/BA) e Sóstenes Cavalcante PL        , que \"Requer, nos termos do art. 155, do Regimen",
+      "valor_novo": "Aprovação de Urgência (154, 155 ou 64 CF) (PLEN): Aprovado o requerimento nº 4517/2026, Dos Srs. Adolfo Viana e Sóstenes Cavalcante, que solicita urgência (art. 155) para o PLP 317/2026.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PLP 317/2026: regime tramitacao atualizado",
+      "descricao": "Regime tramitacao passou de “.” para “Urgência (Art. 155, RICD)”, conforme ficha oficial.",
+      "tipo": "atualização cadastral",
+      "proposicao": "camara_plp_317_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
+      "campo_alterado": "regime_tramitacao",
+      "valor_anterior": ".",
+      "valor_novo": "Urgência (Art. 155, RICD)",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — API de Dados Abertos",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PLP 317/2026: forma apreciacao atualizado",
+      "descricao": "Forma apreciacao passou de “Indefinida” para “Proposição Sujeita à Apreciação do Plenário”, conforme ficha oficial.",
+      "tipo": "atualização cadastral",
+      "proposicao": "camara_plp_317_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
+      "campo_alterado": "forma_apreciacao",
+      "valor_anterior": "Indefinida",
+      "valor_novo": "Proposição Sujeita à Apreciação do Plenário",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — API de Dados Abertos",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PLP 317/2026: Aprovação de Urgência (154, 155 ou 64 CF) (registro incorporado)",
+      "descricao": "Em 2026-12-02, PLEN: Aprovado o requerimento nº 4517/2026, Dos Srs. Adolfo Viana e Sóstenes Cavalcante, que solicita urgência (art. 155) para o PLP 317/2026. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "votação",
+      "proposicao": "camara_plp_317_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-11-23 — Apresentação do REQ n. 4517/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputados Adolfo Viana (PSDB/BA) e Sóstenes Cavalcante PL        , que \"Requer, nos termos do art. 155, do Regimen",
+      "valor_novo": "2026-12-02 — Aprovado o requerimento nº 4517/2026, Dos Srs. Adolfo Viana e Sóstenes Cavalcante, que solicita urgência (art. 155) para o PLP 317/2026.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 750/2026: situação atualizada",
+      "descricao": "Situação passou de “Recebimento - Relator(a) (CCTI): Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Bebeto (PP/RJ).” para “Aprovação do Parecer (CCTI): Aprovado o Parecer.”.",
+      "tipo": "parecer",
+      "proposicao": "camara_pl_750_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609003",
+      "campo_alterado": "situacao",
+      "valor_anterior": "Recebimento - Relator(a) (CCTI): Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Bebeto (PP/RJ).",
+      "valor_novo": "Aprovação do Parecer (CCTI): Aprovado o Parecer.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609003",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 750/2026: Aprovação do Parecer (registro incorporado)",
+      "descricao": "Em 2026-12-02, CCTI: Aprovado o Parecer. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "parecer",
+      "proposicao": "camara_pl_750_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609003",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-12-01 — Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Bebeto (PP/RJ).",
+      "valor_novo": "2026-12-02 — Aprovado o Parecer.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609003",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 5394/2023: Notificacao para Publicação Intermediária (registro incorporado)",
+      "descricao": "Em 2026-12-02, CCJC: Designado Relator, Dep. Helder Salomão (PT-ES), para o PL 5342/2023, ao qual esta proposição está apensada. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "apensação",
+      "proposicao": "camara_pl_5394_2023",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2402162",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-11-06 — Apensação do PL 4010/2026 a esta proposição.",
+      "valor_novo": "2026-12-02 — Designado Relator, Dep. Helder Salomão (PT-ES), para o PL 5342/2023, ao qual esta proposição está apensada.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2402162",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 5342/2023: Designação de Relator(a) (registro incorporado)",
+      "descricao": "Em 2026-12-02, CCJC: Designado Relator, Dep. Helder Salomão (PT-ES). Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "relatoria",
+      "proposicao": "camara_pl_5342_2023",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401172",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-10-29 — Apensação da proposição PL 4010/2026 à proposição PL 5394/2023.",
+      "valor_novo": "2026-12-02 — Designado Relator, Dep. Helder Salomão (PT-ES).",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401172",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 5005/2025: situação atualizada",
+      "descricao": "Situação passou de “Recebimento - Relator(a) (CCTI): Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Dr. Zacharias Calil (MDB/GO).” para “Aprovação do Parecer (CCTI): Aprovado o Parecer.”.",
+      "tipo": "parecer",
+      "proposicao": "camara_pl_5005_2025",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2568007",
+      "campo_alterado": "situacao",
+      "valor_anterior": "Recebimento - Relator(a) (CCTI): Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Dr. Zacharias Calil (MDB/GO).",
+      "valor_novo": "Aprovação do Parecer (CCTI): Aprovado o Parecer.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2568007",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 5005/2025: Aprovação do Parecer (registro incorporado)",
+      "descricao": "Em 2026-12-02, CCTI: Aprovado o Parecer. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "parecer",
+      "proposicao": "camara_pl_5005_2025",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2568007",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-11-18 — Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Dr. Zacharias Calil (MDB/GO).",
+      "valor_novo": "2026-12-02 — Aprovado o Parecer.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2568007",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 4589/2024: situação atualizada",
+      "descricao": "Situação passou de “Parecer do(a) Relator(a) (CCTI): Parecer do Relator, Dep. Josenildo (PDT-AP), pela aprovação do PL 4589/24 e da Emenda 1 da Comissão de Integração Nacional e Desenvolvimento Regional.” para “Aprovação do Parecer (CCTI): Aprovado o Parecer.”.",
+      "tipo": "parecer",
+      "proposicao": "camara_pl_4589_2024",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473135",
+      "campo_alterado": "situacao",
+      "valor_anterior": "Parecer do(a) Relator(a) (CCTI): Parecer do Relator, Dep. Josenildo (PDT-AP), pela aprovação do PL 4589/24 e da Emenda 1 da Comissão de Integração Nacional e Desenvolvimento Regional.",
+      "valor_novo": "Aprovação do Parecer (CCTI): Aprovado o Parecer.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473135",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 4589/2024: Aprovação do Parecer (registro incorporado)",
+      "descricao": "Em 2026-12-02, CCTI: Aprovado o Parecer. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "parecer",
+      "proposicao": "camara_pl_4589_2024",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473135",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-11-23 — Parecer do Relator, Dep. Josenildo (PDT-AP), pela aprovação do PL 4589/24 e da Emenda 1 da Comissão de Integração Nacional e Desenvolvimento Regional.",
+      "valor_novo": "2026-12-02 — Aprovado o Parecer.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473135",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 4348/2025: situação atualizada",
+      "descricao": "Situação passou de “Pronta para Pauta — Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 18/06/2026 a 08/07/2026). Não foram apresentadas emendas ao substitutivo.” para “Aprovação do Parecer (CCOM): Aprovado o Parecer.”.",
+      "tipo": "parecer",
+      "proposicao": "camara_pl_4348_2025",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
+      "campo_alterado": "situacao",
+      "valor_anterior": "Pronta para Pauta — Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 18/06/2026 a 08/07/2026). Não foram apresentadas emendas ao substitutivo.",
+      "valor_novo": "Aprovação do Parecer (CCOM): Aprovado o Parecer.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 4348/2025: Aprovação do Parecer (registro incorporado)",
+      "descricao": "Em 2026-12-02, CCOM: Aprovado o Parecer. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "parecer",
+      "proposicao": "camara_pl_4348_2025",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-07-08 — Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 18/06/2026 a 08/07/2026). Não foram apresentadas emendas ao substitutivo.",
+      "valor_novo": "2026-12-02 — Aprovado o Parecer.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 323/2026: situação atualizada",
+      "descricao": "Situação passou de “Retirada de Pauta (CCOM): Retirado de pauta, de ofício, em razão da ausência do Relator, Deputado Jadyel Alencar.” para “Retirada de Pauta (CCOM): Retirado de pauta, de ofício, em razão da ausência do Relator, Deputado Jadyel Alencar, no momento da apreciação da matéria.”.",
+      "tipo": "pauta",
+      "proposicao": "camara_pl_323_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601059",
+      "campo_alterado": "situacao",
+      "valor_anterior": "Retirada de Pauta (CCOM): Retirado de pauta, de ofício, em razão da ausência do Relator, Deputado Jadyel Alencar.",
+      "valor_novo": "Retirada de Pauta (CCOM): Retirado de pauta, de ofício, em razão da ausência do Relator, Deputado Jadyel Alencar, no momento da apreciação da matéria.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601059",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 323/2026: Retirada de Pauta (registro incorporado)",
+      "descricao": "Em 2026-12-02, CCOM: Retirado de pauta, de ofício, em razão da ausência do Relator, Deputado Jadyel Alencar, no momento da apreciação da matéria. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "pauta",
+      "proposicao": "camara_pl_323_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601059",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-11-25 — Retirado de pauta, de ofício, em razão da ausência do Relator, Deputado Jadyel Alencar.",
+      "valor_novo": "2026-12-02 — Retirado de pauta, de ofício, em razão da ausência do Relator, Deputado Jadyel Alencar, no momento da apreciação da matéria.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601059",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 3003/2025: situação atualizada",
+      "descricao": "Situação passou de “Pronta para Pauta — Parecer do Relator, Dep. Tarcísio Motta (PSOL-RJ), pela aprovação.” para “Retirada de Pauta (CE): Retirado de pauta, por acordo.”.",
+      "tipo": "pauta",
+      "proposicao": "camara_pl_3003_2025",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2527320",
+      "campo_alterado": "situacao",
+      "valor_anterior": "Pronta para Pauta — Parecer do Relator, Dep. Tarcísio Motta (PSOL-RJ), pela aprovação.",
+      "valor_novo": "Retirada de Pauta (CE): Retirado de pauta, por acordo.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2527320",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 3003/2025: Retirada de Pauta (registro incorporado)",
+      "descricao": "Em 2026-12-02, CE: Retirado de pauta, por acordo. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "pauta",
+      "proposicao": "camara_pl_3003_2025",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2527320",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-11-13 — Parecer do Relator, Dep. Tarcísio Motta (PSOL-RJ), pela aprovação.",
+      "valor_novo": "2026-12-02 — Retirado de pauta, por acordo.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2527320",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 240/2026: situação atualizada",
+      "descricao": "Situação passou de “Pronta para Pauta — Parecer do Relator, Dep. Albuquerque (REPUBLIC-RR), pela aprovação, com emenda.” para “Aprovação do Parecer (CAPADR): Aprovado o Parecer.”.",
+      "tipo": "parecer",
+      "proposicao": "camara_pl_240_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600713",
+      "campo_alterado": "situacao",
+      "valor_anterior": "Pronta para Pauta — Parecer do Relator, Dep. Albuquerque (REPUBLIC-RR), pela aprovação, com emenda.",
+      "valor_novo": "Aprovação do Parecer (CAPADR): Aprovado o Parecer.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600713",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 240/2026: Aprovação do Parecer (registro incorporado)",
+      "descricao": "Em 2026-12-02, CAPADR: Aprovado o Parecer. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "parecer",
+      "proposicao": "camara_pl_240_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600713",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-06-16 — Parecer do Relator, Dep. Albuquerque (REPUBLIC-RR), pela aprovação, com emenda.",
+      "valor_novo": "2026-12-02 — Aprovado o Parecer.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600713",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 212/2026: Recebimento (registro incorporado)",
+      "descricao": "Em 2026-12-02, CCJC: Recebimento pelo(a) CCJC. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "tramitação",
+      "proposicao": "camara_pl_212_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600618",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-12-01 — Parecer recebido para publicação.",
+      "valor_novo": "2026-12-02 — Recebimento pelo(a) CCJC.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600618",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 19/2026: situação atualizada",
+      "descricao": "Situação passou de “Recebimento - Relator(a) (CCTI): Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Reimont (PT/RJ -Fdr PT-PCdoB-PV).” para “Parecer do(a) Relator(a) (CCTI): Parecer com Complementação de Voto, Dep. Reimont (PT-RJ), pela aprovação do PL 19/26 e pela aprovação parcial da Emenda 1 da Comissão de Viação e Transporte, com subst”.",
+      "tipo": "parecer",
+      "proposicao": "camara_pl_19_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600015",
+      "campo_alterado": "situacao",
+      "valor_anterior": "Recebimento - Relator(a) (CCTI): Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Reimont (PT/RJ -Fdr PT-PCdoB-PV).",
+      "valor_novo": "Parecer do(a) Relator(a) (CCTI): Parecer com Complementação de Voto, Dep. Reimont (PT-RJ), pela aprovação do PL 19/26 e pela aprovação parcial da Emenda 1 da Comissão de Viação e Transporte, com substitutivo.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600015",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 19/2026: Parecer do(a) Relator(a) (registro incorporado)",
+      "descricao": "Em 2026-12-02, CCTI: Parecer com Complementação de Voto, Dep. Reimont (PT-RJ), pela aprovação do PL 19/26 e pela aprovação parcial da Emenda 1 da Comissão de Viação e Transporte, com substitutivo. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "parecer",
+      "proposicao": "camara_pl_19_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600015",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-12-01 — Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Reimont (PT/RJ -Fdr PT-PCdoB-PV).",
+      "valor_novo": "2026-12-02 — Parecer com Complementação de Voto, Dep. Reimont (PT-RJ), pela aprovação do PL 19/26 e pela aprovação parcial da Emenda 1 da Comissão de Viação e Transporte, com substitutivo.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600015",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 1465/2024: Retirada de Pauta (registro incorporado)",
+      "descricao": "Em 2026-12-02, CE: Retirado de pauta, por acordo. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "pauta",
+      "proposicao": "camara_pl_1465_2024",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430325",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-11-04 — Retirado de pauta, por acordo.",
+      "valor_novo": "2026-12-02 — Retirado de pauta, por acordo.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430325",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "PL 1225/2026: Encerramento de Prazo (registro incorporado)",
+      "descricao": "Em 2026-12-02, CCTI: Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 19/11/2026 a 02/12/2026). Não foram apresentadas emendas ao substitutivo. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "tramitação",
+      "proposicao": "camara_pl_1225_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609587",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-11-19 — Prazo para Emendas ao Substitutivo (5 sessões a partir de 20/11/2026)",
+      "valor_novo": "2026-12-02 — Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 19/11/2026 a 02/12/2026). Não foram apresentadas emendas ao substitutivo.",
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609587",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "Nova proposição: PL 6070/2026",
+      "descricao": "Dispõe sobre a transparência na oferta eletrônica de passagens aéreas, veda a discriminação algorítmica de preços baseada no histórico individual de pesquisa e a utilização de padrões enganosos de interface, disciplina o consentimento para rastreamento digital e dá outras providências. (Registro automático a partir da API oficial; aguardando curadoria.)",
+      "tipo": "nova proposição",
+      "proposicao": "camara_pl_6070_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661632",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "data_deteccao": "2026-12-03",
+      "fonte": "Câmara dos Deputados — API de Dados Abertos",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661632",
+      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
+      "id_execucao": "run_2026_12_03_1022"
+    },
     {
       "data": "2026-12-02",
       "titulo": "Jus.br completa dois anos com mais de 2,3 milhões de usuários",
@@ -13835,996 +14318,1101 @@
       "id_execucao": "run_2026_10_27_1818"
     },
     {
-      "data": "2026-10-27",
-      "titulo": "PL 3966/2026: forma apreciacao atualizado",
-      "descricao": "Forma apreciacao passou de “Indefinida” para “Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II”, conforme ficha oficial.",
-      "tipo": "atualização cadastral",
-      "proposicao": "camara_pl_3966_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640641",
-      "campo_alterado": "forma_apreciacao",
-      "valor_anterior": "Indefinida",
-      "valor_novo": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
-      "data_deteccao": "2026-10-27",
-      "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640641",
-      "timestamp_execucao": "2026-10-27T18:18:09-03:00",
-      "id_execucao": "run_2026_10_27_1818"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PL 3966/2026: Distribuição (registro incorporado)",
-      "descricao": "Em 2026-10-27, MESA: Às Comissões deComunicação;Cultura;Finanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD). Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "data": "2026-12-03",
+      "titulo": "PL 5729/2026: Recebimento (registro incorporado)",
+      "descricao": "Em 2026-12-03, CCOM: Recebimento pelo(a) CCOM. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
       "tipo": "tramitação",
-      "proposicao": "camara_pl_3966_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640641",
+      "proposicao": "camara_pl_5729_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649761",
       "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-07-17 — Apresentação do PL n. 3966/2026 (Projeto de Lei), pelo Deputado Amom Mandel (REPUBLIC/AM -Fdr PSDB-CIDADANIA), que \"Altera a Medida Provisória nº 2.228-1, de 6 de setembro de 2001, para regular as con",
-      "valor_novo": "2026-10-27 — Às Comissões deComunicação;Cultura;Finanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Ar",
-      "data_deteccao": "2026-10-27",
+      "valor_anterior": "2026-11-25 — Às Comissões deComunicação;Segurança Pública e Combate ao Crime Organizado;Finanças e Tributação (Mérito e Art. 54, RICD) eConstituição e Justiça e de Cidadania (Mérito e Art. 54, RICD).Proposição Suj",
+      "valor_novo": "2026-12-03 — Recebimento pelo(a) CCOM.",
+      "data_deteccao": "2026-12-04",
       "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2640641",
-      "timestamp_execucao": "2026-10-27T18:18:09-03:00",
-      "id_execucao": "run_2026_10_27_1818"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PL 3743/2026: regime tramitacao atualizado",
-      "descricao": "Regime tramitacao passou de “.” para “Ordinário (Art. 151, III, RICD)”, conforme ficha oficial.",
-      "tipo": "atualização cadastral",
-      "proposicao": "camara_pl_3743_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639860",
-      "campo_alterado": "regime_tramitacao",
-      "valor_anterior": ".",
-      "valor_novo": "Ordinário (Art. 151, III, RICD)",
-      "data_deteccao": "2026-10-27",
-      "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639860",
-      "timestamp_execucao": "2026-10-27T18:18:09-03:00",
-      "id_execucao": "run_2026_10_27_1818"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PL 3743/2026: forma apreciacao atualizado",
-      "descricao": "Forma apreciacao passou de “Indefinida” para “Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II”, conforme ficha oficial.",
-      "tipo": "atualização cadastral",
-      "proposicao": "camara_pl_3743_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639860",
-      "campo_alterado": "forma_apreciacao",
-      "valor_anterior": "Indefinida",
-      "valor_novo": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
-      "data_deteccao": "2026-10-27",
-      "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639860",
-      "timestamp_execucao": "2026-10-27T18:18:09-03:00",
-      "id_execucao": "run_2026_10_27_1818"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PL 3743/2026: Recebimento (registro incorporado)",
-      "descricao": "Em 2026-10-27, CCTI: Recebimento pelo(a) CCTI. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "tramitação",
-      "proposicao": "camara_pl_3743_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639860",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-07-15 — Apresentação do PL n. 3743/2026 (Projeto de Lei), pelo Deputado José Medeiros (PL/MT), que \"Institui o Marco Legal da Transparência Algorítmica na Administração Tributária, estabelece normas de govern",
-      "valor_novo": "2026-10-27 — Recebimento pelo(a) CCTI.",
-      "data_deteccao": "2026-10-27",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2639860",
-      "timestamp_execucao": "2026-10-27T18:18:09-03:00",
-      "id_execucao": "run_2026_10_27_1818"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PL 3615/2026: regime tramitacao atualizado",
-      "descricao": "Regime tramitacao passou de “Prioridade (Art. 151, II, RICD)” para “Ordinário (Art. 151, III, RICD)”, conforme ficha oficial.",
-      "tipo": "atualização cadastral",
-      "proposicao": "camara_pl_3615_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638506",
-      "campo_alterado": "regime_tramitacao",
-      "valor_anterior": "Prioridade (Art. 151, II, RICD)",
-      "valor_novo": "Ordinário (Art. 151, III, RICD)",
-      "data_deteccao": "2026-11-12",
-      "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638506",
-      "timestamp_execucao": "2026-11-12T15:54:28-03:00",
-      "id_execucao": "run_2026_11_12_1554"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PL 3615/2026: regime tramitacao atualizado",
-      "descricao": "Regime tramitacao passou de “Ordinário (Art. 151, III, RICD)” para “Prioridade (Art. 151, II, RICD)”, conforme ficha oficial.",
-      "tipo": "atualização cadastral",
-      "proposicao": "camara_pl_3615_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638506",
-      "campo_alterado": "regime_tramitacao",
-      "valor_anterior": "Ordinário (Art. 151, III, RICD)",
-      "valor_novo": "Prioridade (Art. 151, II, RICD)",
-      "data_deteccao": "2026-11-13",
-      "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638506",
-      "timestamp_execucao": "2026-11-13T19:36:34-03:00",
-      "id_execucao": "run_2026_11_13_1936"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PL 3615/2026: Publicação de Proposição (registro incorporado)",
-      "descricao": "Em 2026-10-27, CCP: Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 28/10/2026. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "publicação",
-      "proposicao": "camara_pl_3615_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638506",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-10-26 — Apense-se à(ao) PL 6708/2025.Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Prioridade (Art. 151, II, RICD).",
-      "valor_novo": "2026-10-27 — Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 28/10/2026.",
-      "data_deteccao": "2026-10-27",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638506",
-      "timestamp_execucao": "2026-10-27T18:18:09-03:00",
-      "id_execucao": "run_2026_10_27_1818"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PL 3560/2026: regime tramitacao atualizado",
-      "descricao": "Regime tramitacao passou de “.” para “Prioridade (Art. 151, II, RICD)”, conforme ficha oficial.",
-      "tipo": "atualização cadastral",
-      "proposicao": "camara_pl_3560_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638224",
-      "campo_alterado": "regime_tramitacao",
-      "valor_anterior": ".",
-      "valor_novo": "Prioridade (Art. 151, II, RICD)",
-      "data_deteccao": "2026-10-27",
-      "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638224",
-      "timestamp_execucao": "2026-10-27T18:18:09-03:00",
-      "id_execucao": "run_2026_10_27_1818"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PL 3560/2026: forma apreciacao atualizado",
-      "descricao": "Forma apreciacao passou de “Indefinida” para “Proposição Sujeita à Apreciação do Plenário”, conforme ficha oficial.",
-      "tipo": "atualização cadastral",
-      "proposicao": "camara_pl_3560_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638224",
-      "campo_alterado": "forma_apreciacao",
-      "valor_anterior": "Indefinida",
-      "valor_novo": "Proposição Sujeita à Apreciação do Plenário",
-      "data_deteccao": "2026-10-27",
-      "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638224",
-      "timestamp_execucao": "2026-10-27T18:18:09-03:00",
-      "id_execucao": "run_2026_10_27_1818"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PL 3560/2026: Despacho de Apensação (registro incorporado)",
-      "descricao": "Em 2026-10-27, MESA: Apense-se ao PL 728/2026.Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Prioridade (Art. 151, II, RICD). Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "apensação",
-      "proposicao": "camara_pl_3560_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638224",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-07-08 — Apresentação do PL n. 3560/2026 (Projeto de Lei), pelo Deputado José Medeiros (PL/MT), que \"Institui a Auditoria Obrigatória de Transparência Algorítmica na Administração Pública Federal, estabelece n",
-      "valor_novo": "2026-10-27 — Apense-se ao PL 728/2026.Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Prioridade (Art. 151, II, RICD).",
-      "data_deteccao": "2026-10-27",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2638224",
-      "timestamp_execucao": "2026-10-27T18:18:09-03:00",
-      "id_execucao": "run_2026_10_27_1818"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PL 3382/2026: regime tramitacao atualizado",
-      "descricao": "Regime tramitacao passou de “.” para “Prioridade (Art. 151, II, RICD)”, conforme ficha oficial.",
-      "tipo": "atualização cadastral",
-      "proposicao": "camara_pl_3382_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636044",
-      "campo_alterado": "regime_tramitacao",
-      "valor_anterior": ".",
-      "valor_novo": "Prioridade (Art. 151, II, RICD)",
-      "data_deteccao": "2026-10-27",
-      "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636044",
-      "timestamp_execucao": "2026-10-27T18:18:09-03:00",
-      "id_execucao": "run_2026_10_27_1818"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PL 3382/2026: forma apreciacao atualizado",
-      "descricao": "Forma apreciacao passou de “Indefinida” para “Proposição Sujeita à Apreciação do Plenário”, conforme ficha oficial.",
-      "tipo": "atualização cadastral",
-      "proposicao": "camara_pl_3382_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636044",
-      "campo_alterado": "forma_apreciacao",
-      "valor_anterior": "Indefinida",
-      "valor_novo": "Proposição Sujeita à Apreciação do Plenário",
-      "data_deteccao": "2026-10-27",
-      "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636044",
-      "timestamp_execucao": "2026-10-27T18:18:09-03:00",
-      "id_execucao": "run_2026_10_27_1818"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PL 3382/2026: Despacho de Apensação (registro incorporado)",
-      "descricao": "Em 2026-10-27, MESA: Apense-se ao PL 904/2026.Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Prioridade (Art. 151, II, RICD). Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "apensação",
-      "proposicao": "camara_pl_3382_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636044",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-07-01 — Apresentação do PL n. 3382/2026 (Projeto de Lei), pelo Deputado Rubens Pereira Júnior (PT/MA -Fdr PT-PCdoB-PV), que \"Regulamenta o uso de automação, algoritmos e inteligência artificial em processos d",
-      "valor_novo": "2026-10-27 — Apense-se ao PL 904/2026.Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Prioridade (Art. 151, II, RICD).",
-      "data_deteccao": "2026-10-27",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2636044",
-      "timestamp_execucao": "2026-10-27T18:18:09-03:00",
-      "id_execucao": "run_2026_10_27_1818"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PL 2338/2023: Notificação de Apensação (registro incorporado)",
-      "descricao": "Em 2026-10-27, MESA: Apensação da proposição PL 3560/2026 à proposição PL 728/2026. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "apensação",
-      "proposicao": "camara_pl_2338_2023",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-10-26 — Apensação da proposição PL 3615/2026 à proposição PL 6708/2025.",
-      "valor_novo": "2026-10-27 — Apensação da proposição PL 3560/2026 à proposição PL 728/2026.",
-      "data_deteccao": "2026-10-27",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2487262",
-      "timestamp_execucao": "2026-10-27T18:18:09-03:00",
-      "id_execucao": "run_2026_10_27_1818"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "Edital Nº 5, DE 26 de outubro de 2026",
-      "descricao": "FE 23854.008974/2026-33 1 5 40H/DE Física Computacional, Métodos Numéricos e de Inteligência Artificial ... ANEXO V NORMAS COMPLEMENTARES - Área: Física Computacional, Métodos Numéricos e de Inteligência Artificial ... ANEXO VII NORMAS COMPLEMENTARES - Área: Processamento de Dados em Inteligência Artificial O Conselho ... Computação de alto desempenho aplicada à inteligência artificial 5. Aprendizado de máquina 6. ... Computação de alto desempenho aplicada à inteligência artificial 5. Aprendizado de máquina 6. (Edital de Concurso Público — Ministério da Educação/Universidade Federal de Jataí)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_edital_n_5_de_26_de_outubro_de_2026_740591643",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/edital-n-5-de-26-de-outubro-de-2026-740591643",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/edital-n-5-de-26-de-outubro-de-2026-740591643",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T07:32:30-03:00",
-      "id_execucao": "run_2026_10_27_0732"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "EXTRATO DE TERMO DE ENTREGA E RECEBIMENTO Nº 126/2026",
-      "descricao": "Realização de pesquisas, desenvolvimento e inovação em geotecnologias, incluindo modelagem agroclimática, inteligência ... artificial , aquisição e processamento de dados, com o objetivo de apoiar o monitoramento de contratospécie: Termo de Entrega e Recebimento (126/2026): Empresa Brasil... (Extrato de Termo de Entrega — Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Informática Agropecuária)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_extrato_de_termo_de_entrega_e_recebimento_n_126_2026_740552064",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/extrato-de-termo-de-entrega-e-recebimento-n-126/2026-740552064",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/extrato-de-termo-de-entrega-e-recebimento-n-126/2026-740552064",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "revisar",
-      "revisao_pendente": true,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T07:32:30-03:00",
-      "id_execucao": "run_2026_10_27_0732"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "EXTRATO DE TERMO DE ENTREGA E RECEBIMENTO Nº 107/2026",
-      "descricao": "Realização de pesquisas, desenvolvimento e inovação em geotecnologias, incluindo modelagem agroclimática, inteligência ... artificial , aquisição e processamento de dados, com o objetivo de apoiar o monitoramento de contratospécie: Termo de Entrega e Recebimento (107/2026): Empresa Brasil... (Extrato de Termo de Entrega — Ministério da Agricultura e Pecuária/Empresa Brasileira de Pesquisa Agropecuária/Embrapa Informática Agropecuária)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_extrato_de_termo_de_entrega_e_recebimento_n_107_2026_740638478",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/extrato-de-termo-de-entrega-e-recebimento-n-107/2026-740638478",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/extrato-de-termo-de-entrega-e-recebimento-n-107/2026-740638478",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "revisar",
-      "revisao_pendente": true,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T07:32:30-03:00",
-      "id_execucao": "run_2026_10_27_0732"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "EXTRATO DE CONTRATO Nº 6/2026 - UASG 302122",
-      "descricao": "Contratante: AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS .EXTRATO DE CONTRATO Nº 6/2026 - UASG 302122 Nº Processo: 00261.001300/2026-82. Pregão Nº 40/2026. Contratante: AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS. Contratado: 09.162.855/0005-17 - PTLS SERVICOS DE TECNOLOGIA E ASSESSORIA TECNICA... (Extrato de Contrato — Ministério da Justiça e Segurança Pública/Agência Nacional de Proteção de Dados)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_extrato_de_contrato_n_6_2026_uasg_302122_740582945",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/extrato-de-contrato-n-6/2026-uasg-302122-740582945",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/extrato-de-contrato-n-6/2026-uasg-302122-740582945",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T07:32:30-03:00",
-      "id_execucao": "run_2026_10_27_0732"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "EXTRATO DE CONTRATO Nº 6/2026 - UASG 302122",
-      "descricao": "Contratante: AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS .EXTRATO DE CONTRATO Nº 6/2026 - UASG 302122 Nº Processo: 00261.001300/2026-82. Pregão Nº 40/2026. Contratante: AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS. Contratado: 09.162.855/0005-17 - PTLS SERVICOS DE TECNOLOGIA E ASSESSORIA TECNICA... (Extrato de Contrato — Ministério da Justiça e Segurança Pública/Agência Nacional de Proteção de Dados)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_extrato_de_contrato_n_6_2026_uasg_302122_740524189",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/extrato-de-contrato-n-6/2026-uasg-302122-740524189",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/extrato-de-contrato-n-6/2026-uasg-302122-740524189",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T07:32:30-03:00",
-      "id_execucao": "run_2026_10_27_0732"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "EXTRATO DE CONTRATO",
-      "descricao": "jurisprudência, diários oficiais e literatura jurídica; serviço de gestão de processos; e serviço de inteligência ... artificial jurídica.901370/2026-10. Inexigibilidade n. IN.EPE.117/2026. Contrato n. CT-EPE-063/2026. Contratado: GOSHME SOLUÇÕES PARA INTERNET LTDA - 07.112.529/0001-46. ... (Extrato de Contrato — Ministério de Minas e Energia/Empresa de Pesquisa Energética)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_extrato_de_contrato_740534260",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/extrato-de-contrato-740534260",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/extrato-de-contrato-740534260",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "revisar",
-      "revisao_pendente": true,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T07:32:30-03:00",
-      "id_execucao": "run_2026_10_27_0732"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "EXTRATO DE CONTRATO",
-      "descricao": "EMISSÃO DE DOCUMENTOS DE IDENTIFICAÇÃO, POR MEIO DO FORTALECIMENTO DA PRESTAÇÃO DOS SERVIÇOS DE CAPTURA BIOMÉTRICA -GO, CNPJ 01.409.606/0001-48, junto à União Federal por intermédio do MGI - MINISTÉRIO DA GESTÃO E DA INOVAÇÃO EM SERVIÇOS PÚBLICOS, representada pela Caixa Econômica Federal, CNPJ 00.360.305/0001-04; Objeto AUMENTO DA CAPACIDADE ... (Extrato de Contrato — Ministério da Fazenda/Caixa Econômica Federal/Gerência Executiva Governo Goiânia - GO)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_extrato_de_contrato_740530701",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/extrato-de-contrato-740530701",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/extrato-de-contrato-740530701",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "revisar",
-      "revisao_pendente": true,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T07:32:30-03:00",
-      "id_execucao": "run_2026_10_27_0732"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 302122",
-      "descricao": "Contratante: AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS .EXTRATO DE APOSTILAMENTO Nº 2/2026 - UASG 302122 Número do Contrato: 6/2024. Nº Processo: 00261.001383/2023-67. Contratante: AUTORIDADE NACIONAL DE PROTEÇÃO DE DADOS. Contratado: 07.432.517/0001-07 - SIMPRESS COMERCIO LOCACAO E SERVIC... (Extrato de Apostilamento — Ministério da Justiça e Segurança Pública/Agência Nacional de Proteção de Dados)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_extrato_de_apostilamento_n_2_2026_uasg_302122_740623240",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/extrato-de-apostilamento-n-2/2026-uasg-302122-740623240",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/extrato-de-apostilamento-n-2/2026-uasg-302122-740623240",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T07:32:30-03:00",
-      "id_execucao": "run_2026_10_27_0732"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "DESPACHO Nº 3.970, DE 13 DE OUTUBRO DE 2026",
-      "descricao": "Interessado: BEP Data Center Salto I Ltda., CNPJ 56.137.371/0001-74.DESPACHO Nº 3.970, DE 13 DE OUTUBRO DE 2026 Processo nº: 48500.024645/2026-71. Interessado: BEP Data Center Salto I Ltda., CNPJ 56.137.371/0001-74. Decisão: (i) declarar de utilidade pública, para instituição de servidão administrativa, a área de terra necessária à passagem d... (Despacho — Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica)",
-      "tipo": "nova decisão",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_despacho_n_3_970_de_13_de_outubro_de_2026_740443135",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/despacho-n-3.970-de-13-de-outubro-de-2026-740443135",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/despacho-n-3.970-de-13-de-outubro-de-2026-740443135",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T02:02:43-03:00",
-      "id_execucao": "run_2026_10_27_0202"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "CNJ lança mês de conscientização em segurança cibernética no Judiciário",
-      "descricao": "O presidente do Conselho Nacional de Justiça (CNJ) e do Supremo Tribunal Federal (STF), ministro Edson Fachin, lançou nesta terça-feira (27/10) a campanha Novembro Alerta, que dedicará o próximo mês à conscientização sobre segurança cibernética no Poder Judiciário. A iniciativa integra as ações do Programa Justiça [+Segura] e busca fortalecer a proteção dos sistemas judiciais, […]",
-      "tipo": "nova notícia oficial",
-      "orgao": "cnj",
-      "item": "cnj_cnj_jus_br_cnj_lanca_mes_de_conscientizacao_em_seguranca_cibernetica_no_judiciario",
-      "fonte": "CNJ — Conselho Nacional de Justiça — notícias oficiais",
-      "fonte_url": "https://www.cnj.jus.br/cnj-lanca-mes-de-conscientizacao-em-seguranca-cibernetica-no-judiciario/",
-      "url_oficial": "https://www.cnj.jus.br/cnj-lanca-mes-de-conscientizacao-em-seguranca-cibernetica-no-judiciario/",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T13:37:08-03:00",
-      "id_execucao": "run_2026_10_27_1337"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "AVISO DE RETIFICAÇÃO Nº 5",
-      "descricao": "Artificial , Sistemas de Informação, Arquitetura de Computadores e Áreas Correlatas. ... Computadores; Arquitetura e Manutenção de Computadores; Microcontroladores; Internet das Coisas (IoT); Inteligência ... Artificial , Inteligência Computacional e Visão Computacional; Sistemas de Informação, Governança e Gestão ... Artificial , Sistemas de Informação, Arquitetura de Computadores e Áreas Correlatas. ... Artificial , Inteligência Computacional e Visão Computacional; Sistemas de Informação, Governança e Gestão (Retificação (de Edital) — Ministério da Educação/Instituto Federal de Educação, Ciê",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_aviso_de_retificacao_n_5_740631375",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/aviso-de-retificacao-n-5-740631375",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/aviso-de-retificacao-n-5-740631375",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T07:32:30-03:00",
-      "id_execucao": "run_2026_10_27_0732"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "AVISO DE LICITAÇÃO",
-      "descricao": "prestação de serviços técnicos de consultoria, assessoria e implementação de adequação à Lei Geral de Proteção ... de Dados Pessoais (LGPD - Lei Federal nº 13.709/2018), abrangendo todas as Secretarias, Órgãos e SetoresAVISO DE LICITAÇÃO PREGÃO ELETRÔNICO Nº 18/2026 Aviso de Licitação. P... (Aviso de Licitação — Ineditoriais/Consórcio Intermunicipal Multifinalitário do Alto Rio Grande)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_aviso_de_licitacao_740619312",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/aviso-de-licitacao-740619312",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/aviso-de-licitacao-740619312",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T07:32:30-03:00",
-      "id_execucao": "run_2026_10_27_0732"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "AVISO DE LICITAÇÃO",
-      "descricao": "Pregão 250/2026 / Número do processo: 60550.015244/2026-30 / Objeto: Aquisição de ar de precisão para data ... center e instalação.AVISO DE LICITAÇÃO Modalidade: Pregão 250/2026 / Número do processo: 60550.015244/2026-30 / Objeto: Aquisição de ar de precisão para data center e instalação... (Aviso de Licitação-Pregão — Ministério da Defesa/Hospital das Forças Armadas)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_aviso_de_licitacao_740637959",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/aviso-de-licitacao-740637959",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/aviso-de-licitacao-740637959",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T07:32:30-03:00",
-      "id_execucao": "run_2026_10_27_0732"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "AVISO DE ALTERAÇÃO DE EDITAL",
-      "descricao": "fornecimento de subscrição de licenças de uso de softwares do tipo suíte de escritório, serviços de computação ... em nuvem Microsoft Azure e de aplicações diversas, sob o modelo de licenciamento Enterprise AgreementAVISO DE ALTERAÇÃO DE EDITAL Modalidade: Pregão 72/2026 Número do proces... (Aviso de Alteração — Ministério da Cultura/Agência Nacional do Cinema)",
-      "tipo": "alteração normativa",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_aviso_de_alteracao_de_edital_740625541",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/aviso-de-alteracao-de-edital-740625541",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/aviso-de-alteracao-de-edital-740625541",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "revisar",
-      "revisao_pendente": true,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T07:32:30-03:00",
-      "id_execucao": "run_2026_10_27_0732"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO",
-      "descricao": "licenciamento) de uso de uma Solução de sistemas de informática para gestão municipal, na modalidade de Computação ... em Nuvem , pelo período de 60 (sessenta) meses, prorrogáveis até o limite da Lei. Encontrarse-ão englobadas na atividade de licenciamento dos softwares, a partir da data ... (Aviso de Homologação e Adjudicação — Prefeituras/Estado de São Paulo/Prefeitura Municipal de Itapecerica da Serra)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_aviso_de_adjudicacao_e_homologacao_740536660",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/aviso-de-adjudicacao-e-homologacao-740536660",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/aviso-de-adjudicacao-e-homologacao-740536660",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "revisar",
-      "revisao_pendente": true,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T07:32:30-03:00",
-      "id_execucao": "run_2026_10_27_0732"
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649761",
+      "timestamp_execucao": "2026-12-04T05:35:31-03:00",
+      "id_execucao": "run_2026_12_04_0535"
     },
     {
       "data": "2026-12-03",
-      "titulo": "REQ 47/2026: Arquivamento",
-      "descricao": "Em 2026-12-03, CCTI: Arquivada.",
-      "tipo": "arquivamento",
-      "proposicao": "camara_req_47_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649374",
+      "titulo": "PL 5725/2026: Publicação de Proposição (registro incorporado)",
+      "descricao": "Em 2026-12-03, CCP: Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 04/12/2026. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "publicação",
+      "proposicao": "camara_pl_5725_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649670",
       "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-11-04 — Aprovado o Requerimento.",
-      "valor_novo": "2026-12-03 — Arquivada.",
-      "data_deteccao": "2026-12-03",
+      "valor_anterior": "2026-11-25 — À Comissão deConstituição e Justiça e de Cidadania (Mérito e Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Prioridade (Art. 151, II, RICD).",
+      "valor_novo": "2026-12-03 — Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 04/12/2026.",
+      "data_deteccao": "2026-12-04",
       "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649374",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649670",
+      "timestamp_execucao": "2026-12-04T05:35:31-03:00",
+      "id_execucao": "run_2026_12_04_0535"
     },
     {
-      "data": "2026-12-02",
-      "titulo": "REQ 95/2026: situação atualizada",
-      "descricao": "Situação passou de “Pronta para Pauta — Apresentação do REQ n. 95/2026 (Requerimento de Audiência Pública), pela Deputada Alice Portugal (PCdoB/BA -Fdr PT-PCdoB-PV), que \"Requer a realização de Audiência Pública para deb” para “Aprovação de Proposição Interna (CDHMIR): Aprovado o Requerimento.”.",
-      "tipo": "votação",
-      "proposicao": "camara_req_95_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655494",
-      "campo_alterado": "situacao",
-      "valor_anterior": "Pronta para Pauta — Apresentação do REQ n. 95/2026 (Requerimento de Audiência Pública), pela Deputada Alice Portugal (PCdoB/BA -Fdr PT-PCdoB-PV), que \"Requer a realização de Audiência Pública para debater a Regulação da ",
-      "valor_novo": "Aprovação de Proposição Interna (CDHMIR): Aprovado o Requerimento.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655494",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "REQ 95/2026: Aprovação de Proposição Interna (registro incorporado)",
-      "descricao": "Em 2026-12-02, CDHMIR: Aprovado o Requerimento. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "votação",
-      "proposicao": "camara_req_95_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655494",
+      "data": "2026-12-03",
+      "titulo": "PL 5715/2026: Publicação de Proposição (registro incorporado)",
+      "descricao": "Em 2026-12-03, CCP: Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 04/12/2026. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "publicação",
+      "proposicao": "camara_pl_5715_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649656",
       "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-11-19 — Apresentação do REQ n. 95/2026 (Requerimento de Audiência Pública), pela Deputada Alice Portugal (PCdoB/BA -Fdr PT-PCdoB-PV), que \"Requer a realização de Audiência Pública para debater a Regulação da ",
-      "valor_novo": "2026-12-02 — Aprovado o Requerimento.",
-      "data_deteccao": "2026-12-03",
+      "valor_anterior": "2026-11-25 — Às Comissões deAdministração e Serviço Público eConstituição e Justiça e de Cidadania (Mérito e Art. 54, RICD).Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Ordinário (Art. 151, II",
+      "valor_novo": "2026-12-03 — Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 04/12/2026.",
+      "data_deteccao": "2026-12-04",
       "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2655494",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649656",
+      "timestamp_execucao": "2026-12-04T05:35:31-03:00",
+      "id_execucao": "run_2026_12_04_0535"
     },
     {
-      "data": "2026-12-02",
-      "titulo": "PLP 317/2026: situação atualizada",
-      "descricao": "Situação passou de “Apresentação de Requerimento — Apresentação do REQ n. 4517/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputados Adolfo Viana (PSDB/BA) e Sóstenes Cavalcante PL        , que \"Requer, nos” para “Aprovação de Urgência (154, 155 ou 64 CF) (PLEN): Aprovado o requerimento nº 4517/2026, Dos Srs. Adolfo Viana e Sóstenes Cavalcante, que solicita urgência (art. 155) para o PLP 317/2026.”.",
-      "tipo": "votação",
-      "proposicao": "camara_plp_317_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
-      "campo_alterado": "situacao",
-      "valor_anterior": "Apresentação de Requerimento — Apresentação do REQ n. 4517/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputados Adolfo Viana (PSDB/BA) e Sóstenes Cavalcante PL        , que \"Requer, nos termos do art. 155, do Regimen",
-      "valor_novo": "Aprovação de Urgência (154, 155 ou 64 CF) (PLEN): Aprovado o requerimento nº 4517/2026, Dos Srs. Adolfo Viana e Sóstenes Cavalcante, que solicita urgência (art. 155) para o PLP 317/2026.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PLP 317/2026: regime tramitacao atualizado",
-      "descricao": "Regime tramitacao passou de “.” para “Urgência (Art. 155, RICD)”, conforme ficha oficial.",
-      "tipo": "atualização cadastral",
-      "proposicao": "camara_plp_317_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
-      "campo_alterado": "regime_tramitacao",
-      "valor_anterior": ".",
-      "valor_novo": "Urgência (Art. 155, RICD)",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PLP 317/2026: forma apreciacao atualizado",
-      "descricao": "Forma apreciacao passou de “Indefinida” para “Proposição Sujeita à Apreciação do Plenário”, conforme ficha oficial.",
-      "tipo": "atualização cadastral",
-      "proposicao": "camara_plp_317_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
-      "campo_alterado": "forma_apreciacao",
-      "valor_anterior": "Indefinida",
-      "valor_novo": "Proposição Sujeita à Apreciação do Plenário",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PLP 317/2026: Aprovação de Urgência (154, 155 ou 64 CF) (registro incorporado)",
-      "descricao": "Em 2026-12-02, PLEN: Aprovado o requerimento nº 4517/2026, Dos Srs. Adolfo Viana e Sóstenes Cavalcante, que solicita urgência (art. 155) para o PLP 317/2026. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "votação",
-      "proposicao": "camara_plp_317_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-11-23 — Apresentação do REQ n. 4517/2026 (Requerimento de Urgência (Art. 155 do RICD)), pelos Deputados Adolfo Viana (PSDB/BA) e Sóstenes Cavalcante PL        , que \"Requer, nos termos do art. 155, do Regimen",
-      "valor_novo": "2026-12-02 — Aprovado o requerimento nº 4517/2026, Dos Srs. Adolfo Viana e Sóstenes Cavalcante, que solicita urgência (art. 155) para o PLP 317/2026.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2659011",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 750/2026: situação atualizada",
-      "descricao": "Situação passou de “Recebimento - Relator(a) (CCTI): Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Bebeto (PP/RJ).” para “Aprovação do Parecer (CCTI): Aprovado o Parecer.”.",
-      "tipo": "parecer",
-      "proposicao": "camara_pl_750_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609003",
-      "campo_alterado": "situacao",
-      "valor_anterior": "Recebimento - Relator(a) (CCTI): Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Bebeto (PP/RJ).",
-      "valor_novo": "Aprovação do Parecer (CCTI): Aprovado o Parecer.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609003",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 750/2026: Aprovação do Parecer (registro incorporado)",
-      "descricao": "Em 2026-12-02, CCTI: Aprovado o Parecer. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "parecer",
-      "proposicao": "camara_pl_750_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609003",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-12-01 — Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Bebeto (PP/RJ).",
-      "valor_novo": "2026-12-02 — Aprovado o Parecer.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609003",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 5394/2023: Notificacao para Publicação Intermediária (registro incorporado)",
-      "descricao": "Em 2026-12-02, CCJC: Designado Relator, Dep. Helder Salomão (PT-ES), para o PL 5342/2023, ao qual esta proposição está apensada. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "data": "2026-12-03",
+      "titulo": "PL 4348/2025: Recebimento (registro incorporado)",
+      "descricao": "Em 2026-12-03, CSAUDE: Recebimento pelo(a) CSAUDE, com as proposições PL-4416/2025, PL-4522/2025 apensadas. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
       "tipo": "apensação",
-      "proposicao": "camara_pl_5394_2023",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2402162",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-11-06 — Apensação do PL 4010/2026 a esta proposição.",
-      "valor_novo": "2026-12-02 — Designado Relator, Dep. Helder Salomão (PT-ES), para o PL 5342/2023, ao qual esta proposição está apensada.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2402162",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 5342/2023: Designação de Relator(a) (registro incorporado)",
-      "descricao": "Em 2026-12-02, CCJC: Designado Relator, Dep. Helder Salomão (PT-ES). Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "relatoria",
-      "proposicao": "camara_pl_5342_2023",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401172",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-10-29 — Apensação da proposição PL 4010/2026 à proposição PL 5394/2023.",
-      "valor_novo": "2026-12-02 — Designado Relator, Dep. Helder Salomão (PT-ES).",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2401172",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 5005/2025: situação atualizada",
-      "descricao": "Situação passou de “Recebimento - Relator(a) (CCTI): Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Dr. Zacharias Calil (MDB/GO).” para “Aprovação do Parecer (CCTI): Aprovado o Parecer.”.",
-      "tipo": "parecer",
-      "proposicao": "camara_pl_5005_2025",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2568007",
-      "campo_alterado": "situacao",
-      "valor_anterior": "Recebimento - Relator(a) (CCTI): Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Dr. Zacharias Calil (MDB/GO).",
-      "valor_novo": "Aprovação do Parecer (CCTI): Aprovado o Parecer.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2568007",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 5005/2025: Aprovação do Parecer (registro incorporado)",
-      "descricao": "Em 2026-12-02, CCTI: Aprovado o Parecer. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "parecer",
-      "proposicao": "camara_pl_5005_2025",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2568007",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-11-18 — Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Dr. Zacharias Calil (MDB/GO).",
-      "valor_novo": "2026-12-02 — Aprovado o Parecer.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2568007",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 4589/2024: situação atualizada",
-      "descricao": "Situação passou de “Parecer do(a) Relator(a) (CCTI): Parecer do Relator, Dep. Josenildo (PDT-AP), pela aprovação do PL 4589/24 e da Emenda 1 da Comissão de Integração Nacional e Desenvolvimento Regional.” para “Aprovação do Parecer (CCTI): Aprovado o Parecer.”.",
-      "tipo": "parecer",
-      "proposicao": "camara_pl_4589_2024",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473135",
-      "campo_alterado": "situacao",
-      "valor_anterior": "Parecer do(a) Relator(a) (CCTI): Parecer do Relator, Dep. Josenildo (PDT-AP), pela aprovação do PL 4589/24 e da Emenda 1 da Comissão de Integração Nacional e Desenvolvimento Regional.",
-      "valor_novo": "Aprovação do Parecer (CCTI): Aprovado o Parecer.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473135",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 4589/2024: Aprovação do Parecer (registro incorporado)",
-      "descricao": "Em 2026-12-02, CCTI: Aprovado o Parecer. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "parecer",
-      "proposicao": "camara_pl_4589_2024",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473135",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-11-23 — Parecer do Relator, Dep. Josenildo (PDT-AP), pela aprovação do PL 4589/24 e da Emenda 1 da Comissão de Integração Nacional e Desenvolvimento Regional.",
-      "valor_novo": "2026-12-02 — Aprovado o Parecer.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2473135",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 4348/2025: situação atualizada",
-      "descricao": "Situação passou de “Pronta para Pauta — Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 18/06/2026 a 08/07/2026). Não foram apresentadas emendas ao substitutivo.” para “Aprovação do Parecer (CCOM): Aprovado o Parecer.”.",
-      "tipo": "parecer",
-      "proposicao": "camara_pl_4348_2025",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
-      "campo_alterado": "situacao",
-      "valor_anterior": "Pronta para Pauta — Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 18/06/2026 a 08/07/2026). Não foram apresentadas emendas ao substitutivo.",
-      "valor_novo": "Aprovação do Parecer (CCOM): Aprovado o Parecer.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 4348/2025: Aprovação do Parecer (registro incorporado)",
-      "descricao": "Em 2026-12-02, CCOM: Aprovado o Parecer. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "parecer",
       "proposicao": "camara_pl_4348_2025",
       "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
       "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-07-08 — Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 18/06/2026 a 08/07/2026). Não foram apresentadas emendas ao substitutivo.",
-      "valor_novo": "2026-12-02 — Aprovado o Parecer.",
-      "data_deteccao": "2026-12-03",
+      "valor_anterior": "2026-12-02 — Aprovado o Parecer.",
+      "valor_novo": "2026-12-03 — Recebimento pelo(a) CSAUDE, com as proposições PL-4416/2025, PL-4522/2025 apensadas.",
+      "data_deteccao": "2026-12-04",
       "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
       "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
+      "timestamp_execucao": "2026-12-04T05:35:31-03:00",
+      "id_execucao": "run_2026_12_04_0535"
     },
     {
-      "data": "2026-12-02",
-      "titulo": "PL 323/2026: situação atualizada",
-      "descricao": "Situação passou de “Retirada de Pauta (CCOM): Retirado de pauta, de ofício, em razão da ausência do Relator, Deputado Jadyel Alencar.” para “Retirada de Pauta (CCOM): Retirado de pauta, de ofício, em razão da ausência do Relator, Deputado Jadyel Alencar, no momento da apreciação da matéria.”.",
-      "tipo": "pauta",
-      "proposicao": "camara_pl_323_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601059",
-      "campo_alterado": "situacao",
-      "valor_anterior": "Retirada de Pauta (CCOM): Retirado de pauta, de ofício, em razão da ausência do Relator, Deputado Jadyel Alencar.",
-      "valor_novo": "Retirada de Pauta (CCOM): Retirado de pauta, de ofício, em razão da ausência do Relator, Deputado Jadyel Alencar, no momento da apreciação da matéria.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601059",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 323/2026: Retirada de Pauta (registro incorporado)",
-      "descricao": "Em 2026-12-02, CCOM: Retirado de pauta, de ofício, em razão da ausência do Relator, Deputado Jadyel Alencar, no momento da apreciação da matéria. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "pauta",
-      "proposicao": "camara_pl_323_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601059",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-11-25 — Retirado de pauta, de ofício, em razão da ausência do Relator, Deputado Jadyel Alencar.",
-      "valor_novo": "2026-12-02 — Retirado de pauta, de ofício, em razão da ausência do Relator, Deputado Jadyel Alencar, no momento da apreciação da matéria.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2601059",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 3003/2025: situação atualizada",
-      "descricao": "Situação passou de “Pronta para Pauta — Parecer do Relator, Dep. Tarcísio Motta (PSOL-RJ), pela aprovação.” para “Retirada de Pauta (CE): Retirado de pauta, por acordo.”.",
-      "tipo": "pauta",
-      "proposicao": "camara_pl_3003_2025",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2527320",
-      "campo_alterado": "situacao",
-      "valor_anterior": "Pronta para Pauta — Parecer do Relator, Dep. Tarcísio Motta (PSOL-RJ), pela aprovação.",
-      "valor_novo": "Retirada de Pauta (CE): Retirado de pauta, por acordo.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2527320",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 3003/2025: Retirada de Pauta (registro incorporado)",
-      "descricao": "Em 2026-12-02, CE: Retirado de pauta, por acordo. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "pauta",
-      "proposicao": "camara_pl_3003_2025",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2527320",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-11-13 — Parecer do Relator, Dep. Tarcísio Motta (PSOL-RJ), pela aprovação.",
-      "valor_novo": "2026-12-02 — Retirado de pauta, por acordo.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2527320",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 240/2026: situação atualizada",
-      "descricao": "Situação passou de “Pronta para Pauta — Parecer do Relator, Dep. Albuquerque (REPUBLIC-RR), pela aprovação, com emenda.” para “Aprovação do Parecer (CAPADR): Aprovado o Parecer.”.",
-      "tipo": "parecer",
-      "proposicao": "camara_pl_240_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600713",
-      "campo_alterado": "situacao",
-      "valor_anterior": "Pronta para Pauta — Parecer do Relator, Dep. Albuquerque (REPUBLIC-RR), pela aprovação, com emenda.",
-      "valor_novo": "Aprovação do Parecer (CAPADR): Aprovado o Parecer.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600713",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 240/2026: Aprovação do Parecer (registro incorporado)",
-      "descricao": "Em 2026-12-02, CAPADR: Aprovado o Parecer. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "parecer",
-      "proposicao": "camara_pl_240_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600713",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-06-16 — Parecer do Relator, Dep. Albuquerque (REPUBLIC-RR), pela aprovação, com emenda.",
-      "valor_novo": "2026-12-02 — Aprovado o Parecer.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600713",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 212/2026: Recebimento (registro incorporado)",
-      "descricao": "Em 2026-12-02, CCJC: Recebimento pelo(a) CCJC. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "tramitação",
-      "proposicao": "camara_pl_212_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600618",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-12-01 — Parecer recebido para publicação.",
-      "valor_novo": "2026-12-02 — Recebimento pelo(a) CCJC.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600618",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 19/2026: situação atualizada",
-      "descricao": "Situação passou de “Recebimento - Relator(a) (CCTI): Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Reimont (PT/RJ -Fdr PT-PCdoB-PV).” para “Parecer do(a) Relator(a) (CCTI): Parecer com Complementação de Voto, Dep. Reimont (PT-RJ), pela aprovação do PL 19/26 e pela aprovação parcial da Emenda 1 da Comissão de Viação e Transporte, com subst”.",
-      "tipo": "parecer",
-      "proposicao": "camara_pl_19_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600015",
-      "campo_alterado": "situacao",
-      "valor_anterior": "Recebimento - Relator(a) (CCTI): Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Reimont (PT/RJ -Fdr PT-PCdoB-PV).",
-      "valor_novo": "Parecer do(a) Relator(a) (CCTI): Parecer com Complementação de Voto, Dep. Reimont (PT-RJ), pela aprovação do PL 19/26 e pela aprovação parcial da Emenda 1 da Comissão de Viação e Transporte, com substitutivo.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600015",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 19/2026: Parecer do(a) Relator(a) (registro incorporado)",
-      "descricao": "Em 2026-12-02, CCTI: Parecer com Complementação de Voto, Dep. Reimont (PT-RJ), pela aprovação do PL 19/26 e pela aprovação parcial da Emenda 1 da Comissão de Viação e Transporte, com substitutivo. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "parecer",
-      "proposicao": "camara_pl_19_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600015",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-12-01 — Apresentação do PRL n. 2 CCTI (Parecer do Relator), pelo Deputado Reimont (PT/RJ -Fdr PT-PCdoB-PV).",
-      "valor_novo": "2026-12-02 — Parecer com Complementação de Voto, Dep. Reimont (PT-RJ), pela aprovação do PL 19/26 e pela aprovação parcial da Emenda 1 da Comissão de Viação e Transporte, com substitutivo.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600015",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 1465/2024: Retirada de Pauta (registro incorporado)",
-      "descricao": "Em 2026-12-02, CE: Retirado de pauta, por acordo. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "pauta",
-      "proposicao": "camara_pl_1465_2024",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430325",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-11-04 — Retirado de pauta, por acordo.",
-      "valor_novo": "2026-12-02 — Retirado de pauta, por acordo.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2430325",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "PL 1225/2026: Encerramento de Prazo (registro incorporado)",
-      "descricao": "Em 2026-12-02, CCTI: Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 19/11/2026 a 02/12/2026). Não foram apresentadas emendas ao substitutivo. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "tramitação",
-      "proposicao": "camara_pl_1225_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609587",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-11-19 — Prazo para Emendas ao Substitutivo (5 sessões a partir de 20/11/2026)",
-      "valor_novo": "2026-12-02 — Encerrado o prazo de 5 sessões para apresentação de emendas ao substitutivo (de 19/11/2026 a 02/12/2026). Não foram apresentadas emendas ao substitutivo.",
-      "data_deteccao": "2026-12-03",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609587",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
-    },
-    {
-      "data": "2026-12-02",
-      "titulo": "Nova proposição: PL 6070/2026",
-      "descricao": "Dispõe sobre a transparência na oferta eletrônica de passagens aéreas, veda a discriminação algorítmica de preços baseada no histórico individual de pesquisa e a utilização de padrões enganosos de interface, disciplina o consentimento para rastreamento digital e dá outras providências. (Registro automático a partir da API oficial; aguardando curadoria.)",
+      "data": "2026-12-03",
+      "titulo": "Nova proposição: PL 6093/2026",
+      "descricao": "Altera a Lei nº 13.675, de 11 de junho de 2018, e a Lei nº 13.756, de 12 de dezembro de 2018, para aprimorar a governança, a gestão baseada em evidências, a racionalização administrativa e a parametrização do uso de inteligência artificial no âmbito do Sistema Único de Segurança Pública, bem como para estabelecer mecanismo de indução financeira conexo a indicadores de desempenho. (Registro automático a partir da API oficial; aguardando curadoria.)",
       "tipo": "nova proposição",
-      "proposicao": "camara_pl_6070_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661632",
+      "proposicao": "camara_pl_6093_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661951",
       "campo_alterado": null,
       "valor_anterior": null,
       "valor_novo": null,
-      "data_deteccao": "2026-12-03",
+      "data_deteccao": "2026-12-04",
       "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661632",
-      "timestamp_execucao": "2026-12-03T10:22:15-03:00",
-      "id_execucao": "run_2026_12_03_1022"
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661951",
+      "timestamp_execucao": "2026-12-04T05:35:31-03:00",
+      "id_execucao": "run_2026_12_04_0535"
     }
   ],
   "execucoes": [
+    {
+      "id": "run_2026_12_04_0535",
+      "data_hora": "2026-12-04T05:35:31-03:00",
+      "tipo": "atualizacao",
+      "status": "parcial",
+      "motor": {
+        "orcamento_segundos": 1500,
+        "max_novas": 25,
+        "workers": 5,
+        "http_concorrencia": 4
+      },
+      "proposicoes_monitoradas": 183,
+      "sugestoes_curadoria": [],
+      "resumo": "Verificação automática: 184 fichas consultadas, 4 proposições atualizadas, 1 novas, 5 mudanças detectadas, 1 eventos adicionados.",
+      "proposicoes_verificadas": 184,
+      "proposicoes_atualizadas": 4,
+      "novas_proposicoes": 1,
+      "novas_leis_regulamentos": 0,
+      "mudancas_detectadas": 5,
+      "eventos_adicionados": 1,
+      "fontes_consultadas": [
+        "API de Dados Abertos da Câmara dos Deputados — deputados (relator)",
+        "API de Dados Abertos da Câmara dos Deputados — descoberta (keywords + incremental)",
+        "API de Dados Abertos da Câmara dos Deputados — eventos (agenda)",
+        "API de Dados Abertos da Câmara dos Deputados — proposições (detalhe)",
+        "API de Dados Abertos da Câmara dos Deputados — tramitações",
+        "API de Dados Abertos da Câmara dos Deputados — votações",
+        "API de Dados Abertos do Senado Federal — matérias (detalhe)",
+        "API de Dados Abertos do Senado Federal — movimentações",
+        "API de Dados Abertos do Senado Federal — relatorias"
+      ],
+      "erros": [],
+      "observacao": "Nada foi inventado: todos os registros novos ou alterados citam a URL oficial. Registros automáticos aguardam curadoria editorial. Status global: PARCIAL — fontes com falha: dou, tse.",
+      "duracao_segundos": 326,
+      "orcamento_segundos": 1500,
+      "orcamento_restante_segundos": 1173,
+      "fases_segundos": {
+        "agenda_eventos": 2.1,
+        "atualizacao_proposicoes": 152.3,
+        "descoberta_camara": 16.9,
+        "descoberta_senado": 5.0,
+        "fontes_multiorgao": 149.5
+      },
+      "http": {
+        "chamadas": 626,
+        "cache": 65,
+        "falhas": 0,
+        "tempo_total": 562.19,
+        "por_endpoint": {
+          "camara:deputados/{id}": {
+            "chamadas": 42,
+            "falhas": 0,
+            "tempo_total": 31.47
+          },
+          "camara:eventos": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.78
+          },
+          "camara:proposicoes": {
+            "chamadas": 17,
+            "falhas": 0,
+            "tempo_total": 21.03
+          },
+          "camara:proposicoes/{id}": {
+            "chamadas": 164,
+            "falhas": 0,
+            "tempo_total": 124.16
+          },
+          "camara:proposicoes/{id}/autores": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 0.65
+          },
+          "camara:proposicoes/{id}/tramitacoes": {
+            "chamadas": 153,
+            "falhas": 0,
+            "tempo_total": 119.68
+          },
+          "camara:proposicoes/{id}/votacoes": {
+            "chamadas": 152,
+            "falhas": 0,
+            "tempo_total": 118.03
+          },
+          "senado:138790": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.27
+          },
+          "senado:139586": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.93
+          },
+          "senado:147434": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.44
+          },
+          "senado:157233": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 2.32
+          },
+          "senado:158816": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.25
+          },
+          "senado:164831": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.48
+          },
+          "senado:172683": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.28
+          },
+          "senado:172783": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.35
+          },
+          "senado:172838": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.28
+          },
+          "senado:172856": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.38
+          },
+          "senado:172900": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.3
+          },
+          "senado:172910": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.44
+          },
+          "senado:172996": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.31
+          },
+          "senado:173016": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.3
+          },
+          "senado:173045": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.5
+          },
+          "senado:173133": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.39
+          },
+          "senado:173258": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.37
+          },
+          "senado:173322": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.26
+          },
+          "senado:173474": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.3
+          },
+          "senado:173567": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.31
+          },
+          "senado:173616": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.42
+          },
+          "senado:174154": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.27
+          },
+          "senado:174212": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.31
+          },
+          "senado:174481": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.29
+          },
+          "senado:174521": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.34
+          },
+          "senado:174866": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.45
+          },
+          "senado:174922": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.35
+          },
+          "senado:174923": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.5
+          },
+          "senado:175362": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.53
+          },
+          "senado:176161": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.33
+          },
+          "senado:176384": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.25
+          },
+          "senado:176454": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.41
+          },
+          "senado:movimentacoes/138790": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 3.66
+          },
+          "senado:movimentacoes/139586": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 3.31
+          },
+          "senado:movimentacoes/147434": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 3.43
+          },
+          "senado:movimentacoes/157233": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 3.84
+          },
+          "senado:movimentacoes/158816": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 3.16
+          },
+          "senado:movimentacoes/164831": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.57
+          },
+          "senado:movimentacoes/172683": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.38
+          },
+          "senado:movimentacoes/172783": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.36
+          },
+          "senado:movimentacoes/172838": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.41
+          },
+          "senado:movimentacoes/172856": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.51
+          },
+          "senado:movimentacoes/172900": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.65
+          },
+          "senado:movimentacoes/172910": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.34
+          },
+          "senado:movimentacoes/172996": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.4
+          },
+          "senado:movimentacoes/173016": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.36
+          },
+          "senado:movimentacoes/173045": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.31
+          },
+          "senado:movimentacoes/173133": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.32
+          },
+          "senado:movimentacoes/173258": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.95
+          },
+          "senado:movimentacoes/173322": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.33
+          },
+          "senado:movimentacoes/173474": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.29
+          },
+          "senado:movimentacoes/173567": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.59
+          },
+          "senado:movimentacoes/173616": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.52
+          },
+          "senado:movimentacoes/174154": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.42
+          },
+          "senado:movimentacoes/174212": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.37
+          },
+          "senado:movimentacoes/174481": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.58
+          },
+          "senado:movimentacoes/174521": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.37
+          },
+          "senado:movimentacoes/174866": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.52
+          },
+          "senado:movimentacoes/174922": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.33
+          },
+          "senado:movimentacoes/174923": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.77
+          },
+          "senado:movimentacoes/175362": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.39
+          },
+          "senado:movimentacoes/176161": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.38
+          },
+          "senado:movimentacoes/176384": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.3
+          },
+          "senado:movimentacoes/176454": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.31
+          },
+          "senado:pesquisa/lista": {
+            "chamadas": 3,
+            "falhas": 0,
+            "tempo_total": 4.06
+          },
+          "senado:relatorias/139586": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.29
+          },
+          "senado:relatorias/147434": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.32
+          },
+          "senado:relatorias/157233": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.31
+          },
+          "senado:relatorias/158816": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.3
+          },
+          "senado:relatorias/164831": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.34
+          },
+          "senado:relatorias/172783": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.3
+          },
+          "senado:relatorias/172838": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.33
+          },
+          "senado:relatorias/172856": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.61
+          },
+          "senado:relatorias/172900": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.32
+          },
+          "senado:relatorias/172910": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.52
+          },
+          "senado:relatorias/173016": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.31
+          },
+          "senado:relatorias/173045": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.28
+          },
+          "senado:relatorias/173133": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.87
+          },
+          "senado:relatorias/173258": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.44
+          },
+          "senado:relatorias/173322": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.56
+          },
+          "senado:relatorias/173474": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.37
+          },
+          "senado:relatorias/173567": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.35
+          },
+          "senado:relatorias/173616": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.4
+          },
+          "senado:relatorias/174154": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.29
+          },
+          "senado:relatorias/174212": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.37
+          },
+          "senado:relatorias/174481": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.32
+          },
+          "senado:relatorias/174521": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.44
+          },
+          "senado:relatorias/174866": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.33
+          },
+          "senado:relatorias/174922": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.37
+          },
+          "senado:relatorias/174923": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.31
+          },
+          "senado:relatorias/175362": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.43
+          },
+          "senado:relatorias/176161": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.31
+          },
+          "senado:relatorias/176384": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.33
+          },
+          "senado:relatorias/176454": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.32
+          }
+        }
+      },
+      "fim": "2026-12-04T05:40:57-03:00",
+      "proposicoes_pendentes": 0,
+      "proposicoes_distintas_verificadas": 182,
+      "cobertura_pct": 99.5,
+      "snapshot_dataset": {
+        "proposicoes_total": 183,
+        "por_situacao": {
+          "aprovada_lei": 2,
+          "arquivada": 11,
+          "em_tramitacao": 170
+        },
+        "normas_total": 15,
+        "eventos_total": 21,
+        "mudancas_registradas": 805
+      },
+      "descoberta_candidatos": 1,
+      "descoberta_adiada": 0,
+      "fontes_monitoradas": {
+        "anpd": {
+          "nome": "ANPD — Autoridade Nacional de Proteção de Dados",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-04T05:35:31-03:00",
+          "ultima_execucao_ok": "2026-12-04T05:38:01-03:00",
+          "itens_consultados": 346,
+          "itens_relevantes": 102,
+          "itens_descartados": 136,
+          "itens_duplicados": 108,
+          "revisao_pendente": 29,
+          "novidades": 1,
+          "erros": 0,
+          "duracao_segundos": 14.6,
+          "endpoints": [
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "notícias recentes",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 36
+            },
+            {
+              "canal": "notícias por tema",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 104,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 28
+            },
+            {
+              "canal": "regulação e normas",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 33,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "consultas públicas",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 47,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 19
+            },
+            {
+              "canal": "tomada de subsídios",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 19
+            },
+            {
+              "canal": "atos normativos (arquivos)",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "fiscalização (pasta oficial)",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 12,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "agenda regulatória (pasta oficial)",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 0,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            }
+          ],
+          "canais_ok": [
+            "notícias recentes",
+            "notícias por tema",
+            "regulação e normas",
+            "consultas públicas",
+            "tomada de subsídios",
+            "atos normativos (arquivos)",
+            "fiscalização (pasta oficial)",
+            "agenda regulatória (pasta oficial)"
+          ],
+          "canais_falhos": [],
+          "canais_falhos_obrigatorios": [],
+          "canais_opcionais_falhos": [],
+          "erro_detalhe": null,
+          "atos_registrados": 173,
+          "atos_descartados_por_retencao": 0
+        },
+        "camara": {
+          "nome": "Câmara dos Deputados — API de Dados Abertos v2",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-04T05:35:31-03:00",
+          "ultima_execucao_ok": "2026-12-04T05:35:31-03:00",
+          "itens_consultados": 157,
+          "novidades": 1,
+          "erros": 0,
+          "chamadas_http": 530,
+          "falhas_http": 0,
+          "endpoints": [
+            "https://dadosabertos.camara.leg.br/api/v2"
+          ],
+          "canais_ok": [
+            "camara:deputados/{id}",
+            "camara:eventos",
+            "camara:proposicoes",
+            "camara:proposicoes/{id}",
+            "camara:proposicoes/{id}/autores",
+            "camara:proposicoes/{id}/tramitacoes"
+          ],
+          "canais_falhos": [],
+          "erro_detalhe": null
+        },
+        "cnj": {
+          "nome": "CNJ — Conselho Nacional de Justiça",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-04T05:35:46-03:00",
+          "ultima_execucao_ok": "2026-12-04T05:38:01-03:00",
+          "itens_consultados": 130,
+          "itens_relevantes": 13,
+          "itens_descartados": 115,
+          "itens_duplicados": 2,
+          "revisao_pendente": 7,
+          "novidades": 0,
+          "erros": 0,
+          "duracao_segundos": 4.9,
+          "endpoints": [
+            "https://atos.cnj.jus.br/api/atos",
+            "https://atos.cnj.jus.br/api/atos",
+            "https://atos.cnj.jus.br/api/atos",
+            "https://www.cnj.jus.br/wp-json/wp/v2/posts",
+            "https://www.cnj.jus.br/wp-json/wp/v2/posts"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "atos normativos recentes",
+              "url": "https://atos.cnj.jus.br/api/atos",
+              "itens_brutos": 10,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "atos normativos recentes (página 2)",
+              "url": "https://atos.cnj.jus.br/api/atos",
+              "itens_brutos": 10,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 1
+            },
+            {
+              "canal": "atos normativos recentes (página 3)",
+              "url": "https://atos.cnj.jus.br/api/atos",
+              "itens_brutos": 10,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 1
+            },
+            {
+              "canal": "notícias oficiais",
+              "url": "https://www.cnj.jus.br/wp-json/wp/v2/posts",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 7
+            },
+            {
+              "canal": "notícias oficiais (página 2)",
+              "url": "https://www.cnj.jus.br/wp-json/wp/v2/posts",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 4
+            }
+          ],
+          "canais_ok": [
+            "atos normativos recentes",
+            "atos normativos recentes (página 2)",
+            "atos normativos recentes (página 3)",
+            "notícias oficiais",
+            "notícias oficiais (página 2)"
+          ],
+          "canais_falhos": [],
+          "canais_falhos_obrigatorios": [],
+          "canais_opcionais_falhos": [],
+          "erro_detalhe": null,
+          "atos_registrados": 78,
+          "atos_descartados_por_retencao": 0
+        },
+        "dou": {
+          "nome": "DOU — Diário Oficial da União (Imprensa Nacional)",
+          "status": "falha",
+          "ultima_tentativa": "2026-12-04T05:36:30-03:00",
+          "ultima_execucao_ok": "2026-11-25T19:32:24-03:00",
+          "itens_consultados": 0,
+          "itens_relevantes": 0,
+          "itens_descartados": 0,
+          "itens_duplicados": 0,
+          "revisao_pendente": 0,
+          "novidades": 0,
+          "erros": 2,
+          "duracao_segundos": 19.1,
+          "endpoints": [
+            "https://www.in.gov.br/consulta/-/buscar/dou"
+          ],
+          "canais_detalhe": [],
+          "canais_ok": [],
+          "canais_falhos": [
+            "busca por tema (7 dias)"
+          ],
+          "canais_falhos_obrigatorios": [
+            "busca por tema (7 dias)"
+          ],
+          "canais_opcionais_falhos": [],
+          "erro_detalhe": "busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=27-11-2026&publishTo=04-12-2026 (HTTP 502); nenhum canal respondeu — busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=27-11-2026&publishTo=04-12-2026 (HTTP 502)",
+          "atos_registrados": 1053,
+          "atos_descartados_por_retencao": 0
+        },
+        "mcti": {
+          "nome": "MCTI — Ministério da Ciência, Tecnologia e Inovação",
+          "status": "parcial",
+          "ultima_tentativa": "2026-12-04T05:37:32-03:00",
+          "ultima_execucao_ok": "2026-11-24T23:27:05-03:00",
+          "itens_consultados": 20,
+          "itens_relevantes": 11,
+          "itens_descartados": 9,
+          "itens_duplicados": 0,
+          "revisao_pendente": 3,
+          "novidades": 0,
+          "erros": 3,
+          "duracao_segundos": 28.8,
+          "endpoints": [
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias",
+            "https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/portarias",
+            "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "planos, programas e políticas",
+              "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti",
+              "itens_brutos": 20,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 11
+            }
+          ],
+          "canais_ok": [
+            "planos, programas e políticas"
+          ],
+          "canais_falhos": [
+            "atos do MCTI por tema (DOU)",
+            "notícias institucionais",
+            "portarias publicadas"
+          ],
+          "canais_falhos_obrigatorios": [
+            "atos do MCTI por tema (DOU)"
+          ],
+          "canais_opcionais_falhos": [
+            "notícias institucionais",
+            "portarias publicadas"
+          ],
+          "erro_detalhe": "atos do MCTI por tema (DOU): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=04-11-2026&publishTo=04-12-2026&orgPrin=Minist%C3%A9rio%20da%20Ci%C3%AAncia%2C%20Tecnologia%20e%20Inova%C3%A7%C3%A3o (HTTP 502); notícias institucionais: listagem sem itens reconhecíveis (252623 bytes): https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias; portarias publicadas: listagem sem itens reconhecíveis (186582 bytes): https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/portarias",
+          "atos_registrados": 88,
+          "atos_descartados_por_retencao": 0
+        },
+        "planalto": {
+          "nome": "Planalto — Presidência da República",
+          "status": "parcial",
+          "ultima_tentativa": "2026-12-04T05:36:50-03:00",
+          "ultima_execucao_ok": "2026-11-24T23:26:48-03:00",
+          "itens_consultados": 30,
+          "itens_relevantes": 2,
+          "itens_descartados": 28,
+          "itens_duplicados": 0,
+          "revisao_pendente": 1,
+          "novidades": 0,
+          "erros": 3,
+          "duracao_segundos": 42.1,
+          "endpoints": [
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS",
+            "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "notícias do Planalto (RSS oficial)",
+              "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS",
+              "itens_brutos": 30,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 2
+            }
+          ],
+          "canais_ok": [
+            "notícias do Planalto (RSS oficial)"
+          ],
+          "canais_falhos": [
+            "atos do Poder Legislativo (leis, vetos)",
+            "atos da Presidência (decretos, MPs)",
+            "notícias do Planalto (página oficial)"
+          ],
+          "canais_falhos_obrigatorios": [
+            "atos do Poder Legislativo (leis, vetos)",
+            "atos da Presidência (decretos, MPs)"
+          ],
+          "canais_opcionais_falhos": [
+            "notícias do Planalto (página oficial)"
+          ],
+          "erro_detalhe": "atos do Poder Legislativo (leis, vetos): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=05-09-2026&publishTo=04-12-2026&orgPrin=Atos%20do%20Poder%20Legislativo (HTTP 502); atos da Presidência (decretos, MPs): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=05-09-2026&publishTo=04-12-2026&orgPrin=Presid%C3%AAncia%20da%20Rep%C3%BAblica (HTTP 502); notícias do Planalto (página oficial): listagem sem itens reconhecíveis (251603 bytes): https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias",
+          "atos_registrados": 14,
+          "atos_descartados_por_retencao": 0
+        },
+        "senado": {
+          "nome": "Senado Federal — API de Dados Abertos v7",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-04T05:35:31-03:00",
+          "ultima_execucao_ok": "2026-12-04T05:35:31-03:00",
+          "itens_consultados": 27,
+          "novidades": 0,
+          "erros": 0,
+          "chamadas_http": 96,
+          "falhas_http": 0,
+          "endpoints": [
+            "https://legis.senado.leg.br/dadosabertos"
+          ],
+          "canais_ok": [
+            "senado:138790",
+            "senado:139586",
+            "senado:147434",
+            "senado:157233",
+            "senado:158816",
+            "senado:164831"
+          ],
+          "canais_falhos": [],
+          "erro_detalhe": null
+        },
+        "tse": {
+          "nome": "TSE — Tribunal Superior Eleitoral",
+          "status": "falha",
+          "ultima_tentativa": "2026-12-04T05:35:51-03:00",
+          "ultima_execucao_ok": "2026-11-25T19:32:14-03:00",
+          "itens_consultados": 0,
+          "itens_relevantes": 0,
+          "itens_descartados": 0,
+          "itens_duplicados": 0,
+          "revisao_pendente": 0,
+          "novidades": 0,
+          "erros": 6,
+          "duracao_segundos": 39.4,
+          "endpoints": [
+            "https://www.tse.jus.br/++api++/@search",
+            "https://www.tse.jus.br/++api++/@search",
+            "https://www.tse.jus.br/++api++/@search",
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.in.gov.br/consulta/-/buscar/dou"
+          ],
+          "canais_detalhe": [],
+          "canais_ok": [],
+          "canais_falhos": [
+            "atos normativos (portal oficial)",
+            "notícias oficiais (portal oficial)",
+            "atos e notícias por tema (portal oficial)",
+            "atos do TSE por tema (DOU)",
+            "resoluções do TSE (DOU, órgão/subórgão)"
+          ],
+          "canais_falhos_obrigatorios": [
+            "atos do TSE por tema (DOU)",
+            "resoluções do TSE (DOU, órgão/subórgão)"
+          ],
+          "canais_opcionais_falhos": [
+            "atos normativos (portal oficial)",
+            "notícias oficiais (portal oficial)",
+            "atos e notícias por tema (portal oficial)"
+          ],
+          "erro_detalhe": "atos normativos (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Flegislacao; notícias oficiais (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=Noticia; atos e notícias por tema (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?SearchableText=intelig%C3%AAncia%20artificial&b_size=20&sort_on=effective&sort_order=descending; atos do TSE por tema (DOU): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=05-09-2026&publishTo=04-12-2026&orgPrin=Poder%20Judici%C3%A1rio (HTTP 502)",
+          "atos_registrados": 2,
+          "atos_descartados_por_retencao": 0
+        }
+      },
+      "status_global": "PARCIAL",
+      "fontes_falha": [
+        "dou",
+        "tse"
+      ],
+      "fontes_parciais": [
+        "mcti",
+        "planalto"
+      ],
+      "http_fontes": {
+        "chamadas": 48,
+        "falhas": 21,
+        "cache": 0,
+        "tempo_total": 121.87,
+        "por_orgao": {
+          "anpd": {
+            "chamadas": 17,
+            "falhas": 0,
+            "tempo_total": 14.6
+          },
+          "cnj": {
+            "chamadas": 5,
+            "falhas": 0,
+            "tempo_total": 4.9
+          },
+          "tse": {
+            "chamadas": 9,
+            "falhas": 9,
+            "tempo_total": 30.35
+          },
+          "dou": {
+            "chamadas": 3,
+            "falhas": 3,
+            "tempo_total": 14.6
+          },
+          "planalto": {
+            "chamadas": 8,
+            "falhas": 6,
+            "tempo_total": 33.13
+          },
+          "mcti": {
+            "chamadas": 6,
+            "falhas": 3,
+            "tempo_total": 24.29
+          }
+        }
+      },
+      "novidades_multiorgao": {
+        "anpd": 1,
+        "cnj": 0,
+        "tse": 0,
+        "dou": 0,
+        "planalto": 0,
+        "mcti": 0
+      },
+      "mudancas_multiorgao": 5
+    },
     {
       "id": "run_2026_12_03_1022",
       "data_hora": "2026-12-03T10:22:15-03:00",

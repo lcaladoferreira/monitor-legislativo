@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-03"
+    "atualizado_em": "2026-12-04"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -17353,21 +17353,89 @@
       "selection_reason": "tipo=tramitação peso=3 score_prop=38 → sem valor editorial independente",
       "processed_at": "2026-12-03T10:27:40-03:00",
       "run_id": null
+    },
+    "chg_3587f74d7605a9a5": {
+      "change_id": "chg_3587f74d7605a9a5",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-182-2025-altera-a-politica-nacional-de-busca-de-pessoas-desaparecidas",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-04T05:40:58-03:00",
+      "run_id": null
+    },
+    "chg_fa7fbcb98c264c0b": {
+      "change_id": "chg_fa7fbcb98c264c0b",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-182-2025-altera-a-politica-nacional-de-busca-de-pessoas-desaparecidas",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-04T05:40:58-03:00",
+      "run_id": null
+    },
+    "chg_250ac7ade67e14ea": {
+      "change_id": "chg_250ac7ade67e14ea",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-altera-a-lei-no-13-675-de-11-de-junho-de-2018-e-a-lei-no-13-",
+      "editorial_topic_id": "pl-6093-2026-altera-a-lei-no-13-675-de-11-de-junho-de-2018-e-a-lei-no-13",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-04T05:40:58-03:00",
+      "run_id": null
+    },
+    "chg_b7da5a9e5b79da3b": {
+      "change_id": "chg_b7da5a9e5b79da3b",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-anpd-anpd-instaura-processo-sancionador-contra-governo-do-parana-aa97eab5",
+      "selection_reason": "ato tipo=News Item órgão=anpd peso=10 → abaixo do limiar de novo artigo",
+      "processed_at": "2026-12-04T05:40:58-03:00",
+      "run_id": null
+    },
+    "chg_697bd1aac465f33b": {
+      "change_id": "chg_697bd1aac465f33b",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-5729-2026-institui-a-lei-anticrime-deepfake-estabelece-medidas-penais",
+      "selection_reason": "tipo=tramitação peso=3 score_prop=26 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-04T05:40:58-03:00",
+      "run_id": null
+    },
+    "chg_d596f86d7938578f": {
+      "change_id": "chg_d596f86d7938578f",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-5725-2026-altera-a-lei-no-9-504-de-30-de-setembro-de-1997-para-discipl",
+      "selection_reason": "tipo=publicação peso=5 score_prop=22 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-04T05:40:58-03:00",
+      "run_id": null
+    },
+    "chg_d2763bad00dafb32": {
+      "change_id": "chg_d2763bad00dafb32",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-5715-2026-altera-o-decreto-lei-no-2-848-de-7-de-dezembro-de-1940-codig",
+      "selection_reason": "tipo=publicação peso=5 score_prop=26 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-04T05:40:58-03:00",
+      "run_id": null
+    },
+    "chg_a79146d0aa9e77c8": {
+      "change_id": "chg_a79146d0aa9e77c8",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-4348-2025-altera-a-lei-no-13-819-de-26-de-abril-de-2019-para-incluir-a",
+      "selection_reason": "tipo=apensação peso=6 score_prop=30 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-04T05:40:58-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
-    "chg_3587f74d7605a9a5": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-03",
-      "editorial_topic_id": "pl-182-2025-altera-a-politica-nacional-de-busca-de-pessoas-desaparecidas",
-      "prioridade": 13
-    },
-    "chg_fa7fbcb98c264c0b": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-03",
-      "editorial_topic_id": "pl-182-2025-altera-a-politica-nacional-de-busca-de-pessoas-desaparecidas",
-      "prioridade": 13
-    },
     "chg_72186284fa32f9f6": {
       "reason": "sem_cota_no_dia",
       "since": "2026-11-05",
@@ -17640,19 +17708,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-08T07:23:18-03:00",
-      "dia": "2026-11-08",
-      "mudancas_novas": 11,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 0,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 171,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-09T05:03:52-03:00",
       "dia": "2026-11-09",
@@ -18287,6 +18342,19 @@
       "adiadas": 12,
       "stale": 0,
       "aguardando_curadoria": 145,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-04T05:40:58-03:00",
+      "dia": "2026-12-04",
+      "mudancas_novas": 45,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 5,
+      "adiadas": 0,
+      "stale": 2,
+      "aguardando_curadoria": 139,
       "run_id": null,
       "bootstrap": false
     }
