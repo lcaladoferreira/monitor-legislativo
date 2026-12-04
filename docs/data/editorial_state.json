@@ -17433,6 +17433,16 @@
       "selection_reason": "tipo=apensação peso=6 score_prop=30 → registro de protocolo sem valor editorial",
       "processed_at": "2026-12-04T05:40:58-03:00",
       "run_id": null
+    },
+    "chg_88b8a7d041fc2184": {
+      "change_id": "chg_88b8a7d041fc2184",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-4548-2026-institui-a-politica-nacional-de-transparencia-algoritmica-em",
+      "selection_reason": "tipo=tramitação peso=3 score_prop=28 → sem valor editorial independente",
+      "processed_at": "2026-12-04T14:59:19-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -17705,22 +17715,27 @@
       "since": "2026-12-03",
       "editorial_topic_id": "pl-19-2026-estabelece-condicoes-deveres-e-restricoes-ao-uso-de-oculos-i",
       "prioridade": 12
+    },
+    "chg_c6e8831f00d45fb0": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-04",
+      "editorial_topic_id": "ric-3132-2026-solicita-informacoes-ao-ministerio-de-minas-e-energia-acerca",
+      "prioridade": 21
+    },
+    "chg_d524d4a4843fe8a2": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-04",
+      "editorial_topic_id": "ric-3131-2026-solicita-informacoes-ao-ministerio-da-fazenda-acerca-de-even",
+      "prioridade": 22
+    },
+    "chg_4ac4cf4e4599a4e4": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-04",
+      "editorial_topic_id": "ric-3130-2026-solicita-informacoes-ao-ministerio-do-meio-ambiente-e-mudanc",
+      "prioridade": 21
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-09T05:03:52-03:00",
-      "dia": "2026-11-09",
-      "mudancas_novas": 24,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 14,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 171,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-09T15:51:38-03:00",
       "dia": "2026-11-09",
@@ -18354,6 +18369,19 @@
       "ignoradas": 5,
       "adiadas": 0,
       "stale": 2,
+      "aguardando_curadoria": 139,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-04T14:59:19-03:00",
+      "dia": "2026-12-04",
+      "mudancas_novas": 41,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 1,
+      "adiadas": 3,
+      "stale": 0,
       "aguardando_curadoria": 139,
       "run_id": null,
       "bootstrap": false
