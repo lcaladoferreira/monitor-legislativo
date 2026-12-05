@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-04"
+    "atualizado_em": "2026-12-05"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -17473,6 +17473,16 @@
       "selection_reason": "tipo=apensação peso=2 score_prop=19 → abaixo do limiar de atualização",
       "processed_at": "2026-12-04T21:59:13-03:00",
       "run_id": null
+    },
+    "chg_d524d4a4843fe8a2": {
+      "change_id": "chg_d524d4a4843fe8a2",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-solicita-informacoes-ao-ministerio-da-fazenda-acerca-de-even",
+      "editorial_topic_id": "ric-3131-2026-solicita-informacoes-ao-ministerio-da-fazenda-acerca-de-even",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-05T06:04:34-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -17752,12 +17762,6 @@
       "editorial_topic_id": "ric-3132-2026-solicita-informacoes-ao-ministerio-de-minas-e-energia-acerca",
       "prioridade": 21
     },
-    "chg_d524d4a4843fe8a2": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-04",
-      "editorial_topic_id": "ric-3131-2026-solicita-informacoes-ao-ministerio-da-fazenda-acerca-de-even",
-      "prioridade": 22
-    },
     "chg_4ac4cf4e4599a4e4": {
       "reason": "sem_cota_no_dia",
       "since": "2026-12-04",
@@ -17766,19 +17770,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-09T23:10:46-03:00",
-      "dia": "2026-11-09",
-      "mudancas_novas": 12,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 2,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 171,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-10T06:53:32-03:00",
       "dia": "2026-11-10",
@@ -18410,6 +18401,19 @@
       "novos_artigos": 0,
       "artigos_atualizados": 0,
       "ignoradas": 3,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 139,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-05T06:04:34-03:00",
+      "dia": "2026-12-05",
+      "mudancas_novas": 40,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 139,
