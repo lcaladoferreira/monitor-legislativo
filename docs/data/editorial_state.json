@@ -17443,6 +17443,36 @@
       "selection_reason": "tipo=tramitação peso=3 score_prop=28 → sem valor editorial independente",
       "processed_at": "2026-12-04T14:59:19-03:00",
       "run_id": null
+    },
+    "chg_e3e3a229fc5458cf": {
+      "change_id": "chg_e3e3a229fc5458cf",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-5882-2026-institui-o-direito-a-autonomia-algoritmica-assegura-ao-usuar",
+      "selection_reason": "tipo=publicação peso=4 score_prop=19 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-04T21:59:13-03:00",
+      "run_id": null
+    },
+    "chg_a81cbb881ff99d10": {
+      "change_id": "chg_a81cbb881ff99d10",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-5725-2026-altera-a-lei-no-9-504-de-30-de-setembro-de-1997-para-discipl",
+      "selection_reason": "tipo=tramitação peso=3 score_prop=22 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-04T21:59:13-03:00",
+      "run_id": null
+    },
+    "chg_98c0a9c24c3bb06a": {
+      "change_id": "chg_98c0a9c24c3bb06a",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-5500-2026-altera-a-lei-no-10-703-de-18-de-julho-de-2003-para-dispor-so",
+      "selection_reason": "tipo=apensação peso=2 score_prop=19 → abaixo do limiar de atualização",
+      "processed_at": "2026-12-04T21:59:13-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -17736,19 +17766,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-09T15:51:38-03:00",
-      "dia": "2026-11-09",
-      "mudancas_novas": 11,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 1,
-      "adiadas": 1,
-      "stale": 0,
-      "aguardando_curadoria": 171,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-09T23:10:46-03:00",
       "dia": "2026-11-09",
@@ -18381,6 +18398,19 @@
       "artigos_atualizados": 0,
       "ignoradas": 1,
       "adiadas": 3,
+      "stale": 0,
+      "aguardando_curadoria": 139,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-04T21:59:13-03:00",
+      "dia": "2026-12-04",
+      "mudancas_novas": 43,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 3,
+      "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 139,
       "run_id": null,
