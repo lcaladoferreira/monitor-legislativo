@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-05"
+    "atualizado_em": "2026-12-06"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -17483,15 +17483,29 @@
       "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
       "processed_at": "2026-12-05T06:04:34-03:00",
       "run_id": null
+    },
+    "chg_72186284fa32f9f6": {
+      "change_id": "chg_72186284fa32f9f6",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-182-2025-altera-a-politica-nacional-de-busca-de-pessoas-desaparecidas",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-06T04:33:35-03:00",
+      "run_id": null
+    },
+    "chg_4ac4cf4e4599a4e4": {
+      "change_id": "chg_4ac4cf4e4599a4e4",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-solicita-informacoes-ao-ministerio-do-meio-ambiente-e-mudanc",
+      "editorial_topic_id": "ric-3130-2026-solicita-informacoes-ao-ministerio-do-meio-ambiente-e-mudanc",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-06T04:33:35-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
-    "chg_72186284fa32f9f6": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-05",
-      "editorial_topic_id": "pl-182-2025-altera-a-politica-nacional-de-busca-de-pessoas-desaparecidas",
-      "prioridade": 13
-    },
     "chg_f0abc3e4ee6c06f0": {
       "reason": "cota_diaria_atingida",
       "since": "2026-11-06",
@@ -17761,28 +17775,9 @@
       "since": "2026-12-04",
       "editorial_topic_id": "ric-3132-2026-solicita-informacoes-ao-ministerio-de-minas-e-energia-acerca",
       "prioridade": 21
-    },
-    "chg_4ac4cf4e4599a4e4": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-04",
-      "editorial_topic_id": "ric-3130-2026-solicita-informacoes-ao-ministerio-do-meio-ambiente-e-mudanc",
-      "prioridade": 21
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-10T06:53:32-03:00",
-      "dia": "2026-11-10",
-      "mudancas_novas": 10,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 0,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 171,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-10T20:23:18-03:00",
       "dia": "2026-11-10",
@@ -18416,6 +18411,19 @@
       "ignoradas": 0,
       "adiadas": 0,
       "stale": 0,
+      "aguardando_curadoria": 139,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-06T04:33:35-03:00",
+      "dia": "2026-12-06",
+      "mudancas_novas": 39,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 1,
       "aguardando_curadoria": 139,
       "run_id": null,
       "bootstrap": false
