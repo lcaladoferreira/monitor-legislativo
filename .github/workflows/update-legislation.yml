@@ -19,6 +19,8 @@ on:
       - 'scripts/check_collection.py'
       - 'scripts/generate_articles.py'
       - 'scripts/build_site.py'
+      - 'scripts/build_site_core.py'
+      - 'scripts/frescor.py'
       - 'scripts/validate_site.py'
       - 'scripts/sources/**'
       - '.github/workflows/update-legislation.yml'
