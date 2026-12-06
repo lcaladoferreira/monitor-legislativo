@@ -310,6 +310,8 @@ def near_vote(p):
                   "redação final", "redacao final", "votação marcad", "votacao marcad",
                   "incluída na ordem", "includa na ordem", "aguardando votação",
                   "aguardando votacao"]
+    if any(t in s for t in ("retirad", "fora de pauta", "arquivad", "sancionad", "vetad", "transformad em lei", "adiad", "cancelad")):
+        return False
     return any(t in s for t in prox_terms)
 
 
@@ -684,13 +686,13 @@ def build_home(props, laws, events, updates, timeline, cats, artigos=None):
     except Exception:
         artigos_html = ""
 
-    agenda_soon = [e for e in events["eventos"] if e.get("janela") in ("proximos_7_dias", "proximos_30_dias")]
+    agenda_soon = [e for e in events["eventos"] if agenda_window(e) in ("proximos_7_dias", "proximos_30_dias")]
     agenda_html = "".join(
         f'<div class="card"><h3>{esc(e["titulo"])}</h3>'
         f'<p><b>{fmt_date(e.get("data_inicio"))}</b> · {esc(e["casa"])} · {esc(e["tipo"])}</p>'
         f'<p>{esc(e["tema"][:200])}</p></div>'
         for e in agenda_soon
-    ) or '<div class="card"><p>Nenhum evento futuro confirmado na agenda oficial da Câmara para o período eleitoral. A Comissão Especial do PL 2338/2023 não tem pauta publicada.</p></div>'
+    ) or '<div class="card"><p>Nenhum evento com data confirmada nos próximos 30 dias consta no dataset. Consulte as fontes oficiais.</p></div>'
 
     cat_chips = " ".join(
         f'<a class="tag cat" href="{SITE_URL}/proposicoes/">{esc(c["nome"])}</a>'
@@ -1376,6 +1378,23 @@ def build_parliamentarians(parms, props):
         "parlamentares/", body, jsonld=jsonld))
 
 
+def agenda_window(e):
+    """Recalcula a janela a partir das datas, nunca do rótulo histórico."""
+    inicio = e.get("data_inicio")
+    if not inicio:
+        return "sem_data_confirmada" if e.get("janela") == "sem_data_confirmada" else None
+    try:
+        start = datetime.fromisoformat(inicio).date()
+        end = datetime.fromisoformat(e.get("data_fim") or inicio).date()
+    except (ValueError, TypeError):
+        return None
+    today = ref_date()
+    if end < today:
+        return None
+    days = (start - today).days
+    return "proximos_7_dias" if days <= 7 else "proximos_30_dias" if days <= 30 else None
+
+
 def build_agenda(events):
     groups = {
         "proximos_7_dias": ("Próximos 7 dias", []),
@@ -1383,7 +1402,7 @@ def build_agenda(events):
         "sem_data_confirmada": ("Sem data confirmada (marcos previstos)", []),
     }
     for e in events["eventos"]:
-        g = groups.get(e.get("janela"))
+        g = groups.get(agenda_window(e))
         if g:
             g[1].append(e)
 
@@ -1820,7 +1839,7 @@ def metricas_monitoramento(props, laws, events, updates):
             "curadoria_pendente": len(revisao),
             "normas": len(laws),
             "eventos_futuros": len([e for e in events.get("eventos", [])
-                                    if e.get("janela") in ("proximos_7_dias", "proximos_30_dias")]),
+                                    if agenda_window(e) in ("proximos_7_dias", "proximos_30_dias")]),
         },
         "series": {
             "rotulos": rotulos,
