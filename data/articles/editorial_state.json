@@ -17533,6 +17533,56 @@
       "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
       "processed_at": "2026-12-07T05:08:32-03:00",
       "run_id": null
+    },
+    "chg_bcffb8186d465930": {
+      "change_id": "chg_bcffb8186d465930",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-anpd-anpd-lidera-iniciativas-visando-a-cooperacao-ibero-americana-6fe568f3",
+      "selection_reason": "ato tipo=News Item órgão=anpd peso=10 → sem valor editorial independente",
+      "processed_at": "2026-12-07T18:57:03-03:00",
+      "run_id": null
+    },
+    "chg_b075243e68a35c78": {
+      "change_id": "chg_b075243e68a35c78",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-5882-2026-institui-o-direito-a-autonomia-algoritmica-assegura-ao-usuar",
+      "selection_reason": "tipo=tramitação peso=2 score_prop=19 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-07T18:57:03-03:00",
+      "run_id": null
+    },
+    "chg_412f0231d7d57f9b": {
+      "change_id": "chg_412f0231d7d57f9b",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-5826-2026-altera-a-lei-no-8-078-de-11-de-setembro-de-1990-para-vedar-a",
+      "selection_reason": "tipo=tramitação peso=2 score_prop=19 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-07T18:57:03-03:00",
+      "run_id": null
+    },
+    "chg_181430224cf84305": {
+      "change_id": "chg_181430224cf84305",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-2687-2025-altera-o-decreto-lei-no-2-848-de-7-de-dezembro-de-1940-codig",
+      "selection_reason": "tipo=publicação peso=5 score_prop=32 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-07T18:57:03-03:00",
+      "run_id": null
+    },
+    "chg_3fa8dc662d579e48": {
+      "change_id": "chg_3fa8dc662d579e48",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-4348-2025-altera-a-lei-no-13-819-de-26-de-abril-de-2019-para-incluir-a",
+      "selection_reason": "tipo=parecer peso=12 score_prop=30 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-07T18:57:03-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -17787,22 +17837,15 @@
       "since": "2026-12-03",
       "editorial_topic_id": "pl-19-2026-estabelece-condicoes-deveres-e-restricoes-ao-uso-de-oculos-i",
       "prioridade": 12
+    },
+    "chg_8beadd328fafa99a": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-07",
+      "editorial_topic_id": "pl-4348-2025-altera-a-lei-no-13-819-de-26-de-abril-de-2019-para-incluir-a",
+      "prioridade": 13
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-11T03:20:37-03:00",
-      "dia": "2026-11-11",
-      "mudancas_novas": 22,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 12,
-      "adiadas": 1,
-      "stale": 0,
-      "aguardando_curadoria": 174,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-11T11:33:15-03:00",
       "dia": "2026-11-11",
@@ -18436,6 +18479,19 @@
       "ignoradas": 0,
       "adiadas": 0,
       "stale": 2,
+      "aguardando_curadoria": 139,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-07T18:57:03-03:00",
+      "dia": "2026-12-07",
+      "mudancas_novas": 40,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 5,
+      "adiadas": 1,
+      "stale": 0,
       "aguardando_curadoria": 139,
       "run_id": null,
       "bootstrap": false
