@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-06"
+    "atualizado_em": "2026-12-07"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -17503,21 +17503,39 @@
       "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
       "processed_at": "2026-12-06T04:33:35-03:00",
       "run_id": null
+    },
+    "chg_f0abc3e4ee6c06f0": {
+      "change_id": "chg_f0abc3e4ee6c06f0",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-n-758-de-5-de-novembro-de-2026-d8807740",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-07T05:08:32-03:00",
+      "run_id": null
+    },
+    "chg_332ee874559da394": {
+      "change_id": "chg_332ee874559da394",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-n-752-de-4-de-novembro-de-2026-66a139a1",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-07T05:08:32-03:00",
+      "run_id": null
+    },
+    "chg_c6e8831f00d45fb0": {
+      "change_id": "chg_c6e8831f00d45fb0",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-solicita-informacoes-ao-ministerio-de-minas-e-energia-acerca",
+      "editorial_topic_id": "ric-3132-2026-solicita-informacoes-ao-ministerio-de-minas-e-energia-acerca",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-07T05:08:32-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
-    "chg_f0abc3e4ee6c06f0": {
-      "reason": "cota_diaria_atingida",
-      "since": "2026-11-06",
-      "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-n-758-de-5-de-novembro-de-2026-d8807740",
-      "prioridade": 13
-    },
-    "chg_332ee874559da394": {
-      "reason": "cota_diaria_atingida",
-      "since": "2026-11-06",
-      "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-n-752-de-4-de-novembro-de-2026-66a139a1",
-      "prioridade": 13
-    },
     "chg_58efd1fdeefc1cd3": {
       "reason": "cota_diaria_atingida",
       "since": "2026-11-11",
@@ -17769,28 +17787,9 @@
       "since": "2026-12-03",
       "editorial_topic_id": "pl-19-2026-estabelece-condicoes-deveres-e-restricoes-ao-uso-de-oculos-i",
       "prioridade": 12
-    },
-    "chg_c6e8831f00d45fb0": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-04",
-      "editorial_topic_id": "ric-3132-2026-solicita-informacoes-ao-ministerio-de-minas-e-energia-acerca",
-      "prioridade": 21
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-10T20:23:18-03:00",
-      "dia": "2026-11-10",
-      "mudancas_novas": 23,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 14,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 175,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-11T03:20:37-03:00",
       "dia": "2026-11-11",
@@ -18424,6 +18423,19 @@
       "ignoradas": 0,
       "adiadas": 0,
       "stale": 1,
+      "aguardando_curadoria": 139,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-07T05:08:32-03:00",
+      "dia": "2026-12-07",
+      "mudancas_novas": 37,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 2,
       "aguardando_curadoria": 139,
       "run_id": null,
       "bootstrap": false
