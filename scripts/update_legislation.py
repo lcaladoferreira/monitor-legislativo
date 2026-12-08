@@ -225,7 +225,7 @@ def endpoint_label(url):
 def _stat_endpoint(url, campo, valor=1):
     with _HTTP_LOCK:
         ep = _HTTP_STATS["por_endpoint"].setdefault(
-            endpoint_label(url), {"chamadas": 0, "falhas": 0, "tempo_total": 0.0})
+            endpoint_label(url), {"chamadas": 0, "falhas": 0, "consultas_incompletas": 0, "tempo_total": 0.0})
         ep[campo] = ep.get(campo, 0) + valor
 
 
@@ -238,6 +238,7 @@ def http_stats():
             "falhas": _HTTP_STATS["falhas"],
             "tempo_total": round(_HTTP_STATS["tempo_total"], 2),
             "por_endpoint": {k: {"chamadas": v["chamadas"], "falhas": v["falhas"],
+                                 "consultas_incompletas": v.get("consultas_incompletas", 0),
                                  "tempo_total": round(v["tempo_total"], 2)}
                              for k, v in sorted(_HTTP_STATS["por_endpoint"].items())},
         }
@@ -252,7 +253,7 @@ def _http_urllib(url, timeout):
 def _http_curl(url, timeout):
     import subprocess
     out = subprocess.run(
-        [_CURL_BIN, "-sS", "-m", str(timeout), "-H", "Accept: application/json",
+        [_CURL_BIN, "-fsS", "-m", str(timeout), "-H", "Accept: application/json",
          "-H", f"User-Agent: {UA['User-Agent']}", url],
         capture_output=True, text=True, timeout=timeout + 5)
     if out.returncode != 0:
@@ -277,13 +278,15 @@ def http_get_json(url, timeout=None, retries=None, cache=True):
                 return _HTTP_CACHE[url]
     host = urllib.parse.urlparse(url).hostname or "desconhecido"
     with _HTTP_LOCK:
-        if _HTTP_HOST_FAILURES.get(host, 0) >= HTTP_FAILURE_LIMIT:
-            return None  # falha rápida: preservar orçamento para outras fontes
+        circuito_aberto = _HTTP_HOST_FAILURES.get(host, 0) >= HTTP_FAILURE_LIMIT
+    if circuito_aberto:
+        _stat_endpoint(url, "consultas_incompletas")
+        return None  # falha rápida: preservar orçamento para outras fontes
     last_err = None
     for attempt in range(retries):
-        BUDGET.checar()
         t0 = time.monotonic()
         try:
+            BUDGET.checar()
             with _HTTP_SEM:
                 espera = max(5, min(timeout, BUDGET.restante() - BUDGET.margem))
                 if espera <= 0:
@@ -303,6 +306,7 @@ def http_get_json(url, timeout=None, retries=None, cache=True):
             _stat_endpoint(url, "tempo_total", round(time.monotonic() - t0, 2))
             return payload
         except BudgetExceeded:
+            _stat_endpoint(url, "consultas_incompletas")
             raise
         except Exception as e:  # noqa: BLE001 - rede instável; registra e tenta de novo
             last_err = e
@@ -312,7 +316,12 @@ def http_get_json(url, timeout=None, retries=None, cache=True):
                 _HTTP_HOST_FAILURES[host] = _HTTP_HOST_FAILURES.get(host, 0) + 1
             _stat_endpoint(url, "falhas")
             if attempt + 1 < retries:
-                BUDGET.pausa(2 * (attempt + 1))
+                try:
+                    BUDGET.pausa(2 * (attempt + 1))
+                except BudgetExceeded:
+                    _stat_endpoint(url, "consultas_incompletas")
+                    raise
+    _stat_endpoint(url, "consultas_incompletas")
     print(f"  [aviso] falha após {retries} tentativas: {url[:110]} ({last_err})", flush=True)
     return None
 
@@ -1486,7 +1495,9 @@ class Collector:
                          if k.startswith(casa))
             verificadas = self.verificadas_casa.get(casa, 0)
             erros_casa = [e for e in self.errors if e.startswith(f"{casa}_")]
-            status_casa = self._status_casa(verificadas, falhas)
+            incompletas = sum(v.get("consultas_incompletas", 0)
+                              for k, v in por_ep.items() if k.startswith(casa))
+            status_casa = self._status_casa(verificadas, incompletas or erros_casa)
             saude[casa] = {
                 "nome": rotulo,
                 "status": status_casa,
@@ -1498,13 +1509,14 @@ class Collector:
                 "erros": len(erros_casa),
                 "chamadas_http": chamadas,
                 "falhas_http": falhas,
+                "consultas_incompletas": incompletas,
                 "endpoints": [base_url],
                 "canais_ok": [f"{casa}:{k.split(':', 1)[-1]}" for k, v in por_ep.items()
                               if k.startswith(casa) and v.get("chamadas")
-                              and not v.get("falhas")][:6],
+                              and not v.get("consultas_incompletas")],
                 "canais_falhos": [f"{casa}:{k.split(':', 1)[-1]}" for k, v in por_ep.items()
-                                  if k.startswith(casa) and v.get("falhas")][:6],
-                "erro_detalhe": ("; ".join(erros_casa[:3]) or None) if falhas else None,
+                                  if k.startswith(casa) and v.get("consultas_incompletas")],
+                "erro_detalhe": ("; ".join(erros_casa[:3]) or None) if incompletas or erros_casa else None,
             }
         # última execução bem-sucedida vem do histórico (nunca estimada)
         anteriores = (load("updates.json").get("execucoes") or [])[1:]

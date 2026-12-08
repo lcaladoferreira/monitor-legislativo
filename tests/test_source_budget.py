@@ -11,11 +11,13 @@ class SourceBudgetTests(unittest.TestCase):
         with m._HTTP_LOCK:
             m._HTTP_HOST_FAILURES.clear()
             m._HTTP_CACHE.clear()
+            m._HTTP_STATS['por_endpoint'].clear()
 
     def tearDown(self):
         with m._HTTP_LOCK:
             m._HTTP_HOST_FAILURES.clear()
             m._HTTP_CACHE.clear()
+            m._HTTP_STATS['por_endpoint'].clear()
 
     def test_circuit_breaker_reduz_chamadas_repetidas(self):
         url = "https://dadosabertos.camara.leg.br/api/v2/proposicoes/123"
@@ -27,6 +29,20 @@ class SourceBudgetTests(unittest.TestCase):
             self.assertIsNone(m.http_get_json(url, timeout=1, cache=False))
             self.assertIsNone(m.http_get_json(url, timeout=1, cache=False))
             self.assertEqual(req.call_count, 2)
+            stats = m.http_stats()["por_endpoint"][m.endpoint_label(url)]
+            self.assertEqual(stats["consultas_incompletas"], 3)
+
+    def test_retry_recuperado_nao_e_consulta_incompleta(self):
+        url = "https://dadosabertos.camara.leg.br/api/v2/proposicoes/123/votacoes"
+        voto = {"dados": [{"id": "123-1"}]}
+        with patch.object(m, "_CURL_BIN", "/usr/bin/curl"), \
+             patch.object(m, "_http_curl", side_effect=[TimeoutError("temporário"), voto]), \
+             patch.object(m.BUDGET, "pausa"):
+            self.assertEqual(m.http_get_json(url, retries=2, cache=False), voto)
+        stats = m.http_stats()["por_endpoint"][m.endpoint_label(url)]
+        self.assertEqual(stats["falhas"], 1)
+        self.assertEqual(stats["chamadas"], 1)
+        self.assertEqual(stats["consultas_incompletas"], 0)
 
     def test_circuito_isolado_por_host(self):
         a = "https://dadosabertos.camara.leg.br/api/v2/proposicoes/123"
