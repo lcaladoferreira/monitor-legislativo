@@ -3,15 +3,15 @@
   · fonte 'cnj' (timeout 150s, subprocesso isolado)
     → status=ok · itens=13 · consultados=130 · canais_ok=5 · canais_falhos=0
   · fonte 'tse' (timeout 150s, subprocesso isolado)
-    → status=falha · itens=0 · consultados=0 · canais_ok=0 · canais_falhos=7
+    → status=falha · itens=0 · consultados=0 · canais_ok=0 · canais_falhos=8
   · fonte 'dou' (timeout 150s, subprocesso isolado)
     → status=falha · itens=0 · consultados=0 · canais_ok=0 · canais_falhos=1
   · fonte 'planalto' (timeout 150s, subprocesso isolado)
     → status=parcial · itens=2 · consultados=60 · canais_ok=2 · canais_falhos=2
   · fonte 'mcti' (timeout 150s, subprocesso isolado)
-    → status=parcial · itens=32 · consultados=79 · canais_ok=2 · canais_falhos=2
+    → status=parcial · itens=41 · consultados=99 · canais_ok=3 · canais_falhos=1
 [anpd] ANPD — Autoridade Nacional de Proteção de Dados
-  status: ok · duração 10.5s
+  status: ok · duração 9.4s
   itens consultados: 346 · relevantes: 101 · descartados (tema): 138
   canais ok: notícias recentes, notícias por tema, regulação e normas, consultas públicas, tomada de subsídios, atos normativos (arquivos), fiscalização (pasta oficial), agenda regulatória (pasta oficial)
     - [2026-12-07] (noticia, forte) ANPD lidera iniciativas visando a cooperação ibero-americana em reunião da RIPD na Argentina
@@ -36,7 +36,7 @@
       https://www.gov.br/anpd/pt-br/assuntos/noticias/rede-ibero-americana-de-protecao-de-dados-presidida-pela-anpd-aprova-padroes-para-uso-de-ia
     ... (+91 itens)
 [cnj] CNJ — Conselho Nacional de Justiça
-  status: ok · duração 5.4s
+  status: ok · duração 4.2s
   itens consultados: 130 · relevantes: 13 · descartados (tema): 115
   canais ok: atos normativos recentes, atos normativos recentes (página 2), atos normativos recentes (página 3), notícias oficiais, notícias oficiais (página 2)
     - [2026-11-18] (ato_normativo, forte) Portaria CNJ nº 563
@@ -61,33 +61,33 @@
       https://www.cnj.jus.br/inovacao-em-comunicacao-publica-iniciativas-do-cnj-e-do-pnud-sao-destaque-em-atlas-global/
     ... (+3 itens)
 [tse] TSE — Tribunal Superior Eleitoral
-  status: falha · duração 39.9s
+  status: falha · duração 2.6s
   itens consultados: 0 · relevantes: 0 · descartados (tema): 0
   canais ok: —
-  canais com falha: atos normativos (portal oficial), notícias oficiais (portal oficial), atos e notícias por tema (portal oficial), notícias oficiais (RSS do TSE), resoluções compiladas (portal oficial), atos do TSE por tema (DOU), resoluções do TSE (DOU, órgão/subórgão)
-  erro: atos normativos (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Flegislacao; notícias oficiais (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=Noticia; atos e notícias por tema (portal oficial): JSON indisponível: https://www
+  canais com falha: atos recentes no Diário da Justiça Eletrônico do TSE, atos normativos (portal oficial), notícias oficiais (portal oficial), atos e notícias por tema (portal oficial), notícias oficiais (RSS do TSE), resoluções compiladas (portal oficial), atos do TSE por tema (DOU), resoluções do TSE (DOU, órgão/subórgão)
+  erro: atos recentes no Diário da Justiça Eletrônico do TSE: índice do DJE indisponível: HTTP 403; atos normativos (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Flegislacao; notícias oficiais (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&po
 [dou] DOU — Diário Oficial da União (Imprensa Nacional)
-  status: falha · duração 19.0s
+  status: falha · duração 0.8s
   itens consultados: 0 · relevantes: 0 · descartados (tema): 0
   canais ok: —
   canais com falha: busca por tema (7 dias)
-  erro: busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=30-11-2026&publishTo=07-12-2026 (HTTP 502); nenhum canal respondeu — busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22
+  erro: busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=01-12-2026&publishTo=08-12-2026 (HTTP 404); nenhum canal respondeu — busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22
 [planalto] Planalto — Presidência da República
-  status: parcial · duração 44.9s
+  status: parcial · duração 4.0s
   itens consultados: 60 · relevantes: 2 · descartados (tema): 58
   canais ok: notícias do Planalto (RSS oficial), notícias do Planalto (página oficial)
   canais com falha: atos do Poder Legislativo (leis, vetos), atos da Presidência (decretos, MPs)
-  erro: atos do Poder Legislativo (leis, vetos): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=08-09-2026&publishTo=07-12-2026&orgPrin=Atos%20do%20Poder%20Legislativo (HTTP 502); atos da Presidência (decretos, MPs): HTML indisponível: https://www.in.gov.br/consulta/-/buscar
+  erro: atos do Poder Legislativo (leis, vetos): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=09-09-2026&publishTo=08-12-2026&orgPrin=Atos%20do%20Poder%20Legislativo (HTTP 404); atos da Presidência (decretos, MPs): HTML indisponível: https://www.in.gov.br/consulta/-/buscar
     - [2026-08-18] (noticia, forte) Visita presidencial ao Parque Tecnológico de Macaíba e anúncios relativos aos supercomputadores e soberania di
       https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/visita-presidencial-ao-parque-tecnologico-de-macaiba-e-anuncios-relativos-aos-supercomputadores-e-soberania-digital
     - [2026-07-23] (noticia, revisar) Presidente da República participa de encontro com lideranças do sistema de ciência e tecnologia no Brasil
       https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/presidente-da-republica-participa-de-encontro-com-liderancas-do-sistema-de-ciencia-e-tecnologia-no-brasil
 [mcti] MCTI — Ministério da Ciência, Tecnologia e Inovação
-  status: parcial · duração 25.2s
-  itens consultados: 79 · relevantes: 32 · descartados (tema): 37
-  canais ok: notícias institucionais, planos, programas e políticas
-  canais com falha: atos do MCTI por tema (DOU), portarias publicadas
-  erro: atos do MCTI por tema (DOU): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=07-11-2026&publishTo=07-12-2026&orgPrin=Minist%C3%A9rio%20da%20Ci%C3%AAncia%2C%20Tecnologia%20e%20Inova%C3%A7%C3%A3o (HTTP 502); portarias publicadas: listagem sem itens reconhecíveis (184970
+  status: parcial · duração 25.8s
+  itens consultados: 99 · relevantes: 41 · descartados (tema): 48
+  canais ok: notícias institucionais, portarias e atos publicados (Ementário oficial), planos, programas e políticas
+  canais com falha: atos do MCTI por tema (DOU)
+  erro: atos do MCTI por tema (DOU): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=08-11-2026&publishTo=08-12-2026&orgPrin=Minist%C3%A9rio%20da%20Ci%C3%AAncia%2C%20Tecnologia%20e%20Inova%C3%A7%C3%A3o (HTTP 404)
     - [2026-12-05] (noticia, forte) MCTI inaugura infraestrutura de fortalecimento de cibersegurança de instituições de ensino no Piauí
       https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-inaugura-infraestrutura-de-fortalecimento-de-ciberseguranca-de-instituicoes-de-ensino-no-piaui
     - [2026-12-03] (noticia, forte) MCTI investe R$ 616 milhões em pesquisa e inovação na Bahia
@@ -108,6 +108,6 @@
       https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/brasil-fortalece-cooperacao-internacional-para-enfrentar-desafios-da-informacao
     - [2026-11-27] (noticia, revisar) MCTI integra pacto de 8 anos pela agricultura familiar
       https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/mcti-integra-pacto-de-8-anos-pela-agricultura-familiar
-    ... (+22 itens)
+    ... (+31 itens)
 
 relatório: out/fontes_reais.json · status global: PARCIAL

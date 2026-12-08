@@ -1,11 +1,11 @@
 {
-  "gerado_em": "2026-12-07T21:31:46-03:00",
+  "gerado_em": "2026-12-08T06:37:57-03:00",
   "status_global": "PARCIAL",
   "fontes": {
     "anpd": {
       "nome": "ANPD — Autoridade Nacional de Proteção de Dados",
       "status": "ok",
-      "ultima_tentativa": "2026-12-07T21:29:21-03:00",
+      "ultima_tentativa": "2026-12-08T06:37:10-03:00",
       "ultima_execucao_ok": null,
       "itens_consultados": 346,
       "itens_relevantes": 101,
@@ -14,7 +14,7 @@
       "revisao_pendente": 29,
       "novidades": 0,
       "erros": 0,
-      "duracao_segundos": 10.5,
+      "duracao_segundos": 9.4,
       "endpoints": [
         "https://www.gov.br/anpd/++api++/@search",
         "https://www.gov.br/anpd/++api++/@search",
@@ -101,12 +101,12 @@
         "chamadas": 17,
         "falhas": 0,
         "cache": 0,
-        "tempo_total": 10.46,
+        "tempo_total": 9.39,
         "por_endpoint": {
           "gov.br/anpd/++api++/@search": {
             "chamadas": 17,
             "falhas": 0,
-            "tempo_total": 10.47
+            "tempo_total": 9.41
           }
         }
       },
@@ -205,7 +205,7 @@
     "cnj": {
       "nome": "CNJ — Conselho Nacional de Justiça",
       "status": "ok",
-      "ultima_tentativa": "2026-12-07T21:29:32-03:00",
+      "ultima_tentativa": "2026-12-08T06:37:20-03:00",
       "ultima_execucao_ok": null,
       "itens_consultados": 130,
       "itens_relevantes": 13,
@@ -214,7 +214,7 @@
       "revisao_pendente": 7,
       "novidades": 0,
       "erros": 0,
-      "duracao_segundos": 5.4,
+      "duracao_segundos": 4.2,
       "endpoints": [
         "https://atos.cnj.jus.br/api/atos",
         "https://atos.cnj.jus.br/api/atos",
@@ -274,17 +274,17 @@
         "chamadas": 5,
         "falhas": 0,
         "cache": 0,
-        "tempo_total": 5.39,
+        "tempo_total": 4.14,
         "por_endpoint": {
           "atos.cnj.jus.br/api/atos": {
             "chamadas": 3,
             "falhas": 0,
-            "tempo_total": 2.12
+            "tempo_total": 2.0
           },
           "cnj.jus.br/wp-json/wp/v2/posts": {
             "chamadas": 2,
             "falhas": 0,
-            "tempo_total": 3.27
+            "tempo_total": 2.15
           }
         }
       },
@@ -383,7 +383,7 @@
     "tse": {
       "nome": "TSE — Tribunal Superior Eleitoral",
       "status": "falha",
-      "ultima_tentativa": "2026-12-07T21:29:37-03:00",
+      "ultima_tentativa": "2026-12-08T06:37:24-03:00",
       "ultima_execucao_ok": null,
       "itens_consultados": 0,
       "itens_relevantes": 0,
@@ -391,9 +391,10 @@
       "itens_duplicados": 0,
       "revisao_pendente": 0,
       "novidades": 0,
-      "erros": 8,
-      "duracao_segundos": 39.9,
+      "erros": 9,
+      "duracao_segundos": 2.6,
       "endpoints": [
+        "https://www.tse.jus.br/",
         "https://www.tse.jus.br/++api++/@search",
         "https://www.tse.jus.br/++api++/@search",
         "https://www.tse.jus.br/++api++/@search",
@@ -404,6 +405,7 @@
       ],
       "canais_ok": [],
       "canais_falhos": [
+        "atos recentes no Diário da Justiça Eletrônico do TSE",
         "atos normativos (portal oficial)",
         "notícias oficiais (portal oficial)",
         "atos e notícias por tema (portal oficial)",
@@ -417,6 +419,7 @@
         "resoluções do TSE (DOU, órgão/subórgão)"
       ],
       "canais_opcionais_falhos": [
+        "atos recentes no Diário da Justiça Eletrônico do TSE",
         "atos normativos (portal oficial)",
         "notícias oficiais (portal oficial)",
         "atos e notícias por tema (portal oficial)",
@@ -424,27 +427,32 @@
         "resoluções compiladas (portal oficial)"
       ],
       "canais_detalhe": [],
-      "erro_detalhe": "atos normativos (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Flegislacao; notícias oficiais (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=Noticia; atos e notícias por tema (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?SearchableText=intelig%C3%AAncia%20artificial&b_size=20&sort_on=effective&sort_order=descending; notícias oficiais (RSS do TSE): RSS indisponível: https://www.tse.jus.br/rss (HTTP 403)",
+      "erro_detalhe": "atos recentes no Diário da Justiça Eletrônico do TSE: índice do DJE indisponível: HTTP 403; atos normativos (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Flegislacao; notícias oficiais (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=Noticia; atos e notícias por tema (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?SearchableText=intelig%C3%AAncia%20artificial&b_size=20&sort_on=effective&sort_order=descending",
       "http": {
-        "chamadas": 11,
-        "falhas": 11,
+        "chamadas": 8,
+        "falhas": 8,
         "cache": 0,
-        "tempo_total": 30.86,
+        "tempo_total": 2.64,
         "por_endpoint": {
           "in.gov.br/consulta/-/buscar/dou": {
-            "chamadas": 6,
-            "falhas": 6,
-            "tempo_total": 30.44
+            "chamadas": 2,
+            "falhas": 2,
+            "tempo_total": 2.26
+          },
+          "tse.jus.br/": {
+            "chamadas": 1,
+            "falhas": 1,
+            "tempo_total": 0.18
           },
           "tse.jus.br/++api++/@search": {
             "chamadas": 3,
             "falhas": 3,
-            "tempo_total": 0.34
+            "tempo_total": 0.13
           },
           "tse.jus.br/legislacao/compilada/res/2026": {
             "chamadas": 1,
             "falhas": 1,
-            "tempo_total": 0.04
+            "tempo_total": 0.03
           },
           "tse.jus.br/rss": {
             "chamadas": 1,
@@ -453,13 +461,13 @@
           }
         }
       },
-      "erro_fatal": "nenhum canal respondeu — atos normativos (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Flegislacao; notícias oficiais (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=Noticia; atos e notícias por tema (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?SearchableText=intelig%C3%AAncia%20artificial&b_size=20&sort_on=effective&sort_order=descending; notícias oficiais (RSS do TSE): RSS indisponível: https://www.tse.jus.br/rss (HTTP 403)",
+      "erro_fatal": "nenhum canal respondeu — atos recentes no Diário da Justiça Eletrônico do TSE: índice do DJE indisponível: HTTP 403; atos normativos (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Flegislacao; notícias oficiais (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=Noticia; atos e notícias por tema (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?SearchableText=intelig%C3%AAncia%20artificial&b_size=20&sort_on=effective&sort_order=descending",
       "amostra": []
     },
     "dou": {
       "nome": "DOU — Diário Oficial da União (Imprensa Nacional)",
       "status": "falha",
-      "ultima_tentativa": "2026-12-07T21:30:17-03:00",
+      "ultima_tentativa": "2026-12-08T06:37:27-03:00",
       "ultima_execucao_ok": null,
       "itens_consultados": 0,
       "itens_relevantes": 0,
@@ -468,7 +476,7 @@
       "revisao_pendente": 0,
       "novidades": 0,
       "erros": 2,
-      "duracao_segundos": 19.0,
+      "duracao_segundos": 0.8,
       "endpoints": [
         "https://www.in.gov.br/consulta/-/buscar/dou"
       ],
@@ -481,27 +489,27 @@
       ],
       "canais_opcionais_falhos": [],
       "canais_detalhe": [],
-      "erro_detalhe": "busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=30-11-2026&publishTo=07-12-2026 (HTTP 502); nenhum canal respondeu — busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=30-11-2026&publishTo=07-12-2026 (HTTP 502)",
+      "erro_detalhe": "busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=01-12-2026&publishTo=08-12-2026 (HTTP 404); nenhum canal respondeu — busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=01-12-2026&publishTo=08-12-2026 (HTTP 404)",
       "http": {
-        "chamadas": 3,
-        "falhas": 3,
+        "chamadas": 1,
+        "falhas": 1,
         "cache": 0,
-        "tempo_total": 14.47,
+        "tempo_total": 0.83,
         "por_endpoint": {
           "in.gov.br/consulta/-/buscar/dou": {
-            "chamadas": 3,
-            "falhas": 3,
-            "tempo_total": 14.47
+            "chamadas": 1,
+            "falhas": 1,
+            "tempo_total": 0.83
           }
         }
       },
-      "erro_fatal": "nenhum canal respondeu — busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=30-11-2026&publishTo=07-12-2026 (HTTP 502)",
+      "erro_fatal": "nenhum canal respondeu — busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=01-12-2026&publishTo=08-12-2026 (HTTP 404)",
       "amostra": []
     },
     "planalto": {
       "nome": "Planalto — Presidência da República",
       "status": "parcial",
-      "ultima_tentativa": "2026-12-07T21:30:36-03:00",
+      "ultima_tentativa": "2026-12-08T06:37:28-03:00",
       "ultima_execucao_ok": null,
       "itens_consultados": 60,
       "itens_relevantes": 2,
@@ -510,7 +518,7 @@
       "revisao_pendente": 1,
       "novidades": 0,
       "erros": 2,
-      "duracao_segundos": 44.9,
+      "duracao_segundos": 4.0,
       "endpoints": [
         "https://www.in.gov.br/consulta/-/buscar/dou",
         "https://www.in.gov.br/consulta/-/buscar/dou",
@@ -546,27 +554,27 @@
           "itens_relevantes": 0
         }
       ],
-      "erro_detalhe": "atos do Poder Legislativo (leis, vetos): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=08-09-2026&publishTo=07-12-2026&orgPrin=Atos%20do%20Poder%20Legislativo (HTTP 502); atos da Presidência (decretos, MPs): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=08-09-2026&publishTo=07-12-2026&orgPrin=Presid%C3%AAncia%20da%20Rep%C3%BAblica (HTTP 502)",
+      "erro_detalhe": "atos do Poder Legislativo (leis, vetos): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=09-09-2026&publishTo=08-12-2026&orgPrin=Atos%20do%20Poder%20Legislativo (HTTP 404); atos da Presidência (decretos, MPs): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=09-09-2026&publishTo=08-12-2026&orgPrin=Presid%C3%AAncia%20da%20Rep%C3%BAblica (HTTP 404)",
       "http": {
-        "chamadas": 8,
-        "falhas": 6,
+        "chamadas": 4,
+        "falhas": 2,
         "cache": 0,
-        "tempo_total": 35.84,
+        "tempo_total": 3.95,
         "por_endpoint": {
           "gov.br/planalto/pt-br/acompanhe-o-planalto/noticias": {
             "chamadas": 1,
             "falhas": 0,
-            "tempo_total": 2.04
+            "tempo_total": 1.24
           },
           "gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS": {
             "chamadas": 1,
             "falhas": 0,
-            "tempo_total": 1.29
+            "tempo_total": 0.82
           },
           "in.gov.br/consulta/-/buscar/dou": {
-            "chamadas": 6,
-            "falhas": 6,
-            "tempo_total": 32.5
+            "chamadas": 2,
+            "falhas": 2,
+            "tempo_total": 1.9
           }
         }
       },
@@ -599,36 +607,34 @@
     "mcti": {
       "nome": "MCTI — Ministério da Ciência, Tecnologia e Inovação",
       "status": "parcial",
-      "ultima_tentativa": "2026-12-07T21:31:21-03:00",
+      "ultima_tentativa": "2026-12-08T06:37:32-03:00",
       "ultima_execucao_ok": null,
-      "itens_consultados": 79,
-      "itens_relevantes": 32,
-      "itens_descartados": 37,
+      "itens_consultados": 99,
+      "itens_relevantes": 41,
+      "itens_descartados": 48,
       "itens_duplicados": 10,
-      "revisao_pendente": 17,
+      "revisao_pendente": 22,
       "novidades": 0,
-      "erros": 2,
-      "duracao_segundos": 25.2,
+      "erros": 1,
+      "duracao_segundos": 25.8,
       "endpoints": [
         "https://www.in.gov.br/consulta/-/buscar/dou",
         "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias",
-        "https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/portarias",
+        "https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/Ementario/",
         "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti"
       ],
       "canais_ok": [
         "notícias institucionais",
+        "portarias e atos publicados (Ementário oficial)",
         "planos, programas e políticas"
       ],
       "canais_falhos": [
-        "atos do MCTI por tema (DOU)",
-        "portarias publicadas"
+        "atos do MCTI por tema (DOU)"
       ],
       "canais_falhos_obrigatorios": [
         "atos do MCTI por tema (DOU)"
       ],
-      "canais_opcionais_falhos": [
-        "portarias publicadas"
-      ],
+      "canais_opcionais_falhos": [],
       "canais_detalhe": [
         {
           "canal": "notícias institucionais",
@@ -638,6 +644,13 @@
           "itens_relevantes": 21
         },
         {
+          "canal": "portarias e atos publicados (Ementário oficial)",
+          "url": "https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/Ementario/",
+          "itens_brutos": 20,
+          "amostra_hierarquia": [],
+          "itens_relevantes": 9
+        },
+        {
           "canal": "planos, programas e políticas",
           "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti",
           "itens_brutos": 20,
@@ -645,32 +658,42 @@
           "itens_relevantes": 11
         }
       ],
-      "erro_detalhe": "atos do MCTI por tema (DOU): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=07-11-2026&publishTo=07-12-2026&orgPrin=Minist%C3%A9rio%20da%20Ci%C3%AAncia%2C%20Tecnologia%20e%20Inova%C3%A7%C3%A3o (HTTP 502); portarias publicadas: listagem sem itens reconhecíveis (184970 bytes): https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/portarias",
+      "erro_detalhe": "atos do MCTI por tema (DOU): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=08-11-2026&publishTo=08-12-2026&orgPrin=Minist%C3%A9rio%20da%20Ci%C3%AAncia%2C%20Tecnologia%20e%20Inova%C3%A7%C3%A3o (HTTP 404)",
       "http": {
         "chamadas": 7,
-        "falhas": 3,
+        "falhas": 1,
         "cache": 0,
-        "tempo_total": 20.62,
+        "tempo_total": 25.82,
         "por_endpoint": {
-          "gov.br/mcti/pt-br/acesso-a-informacao/legislacao/portarias": {
+          "gov.br/mcti/pt-br/acesso-a-informacao/legislacao/Ementario/2026": {
             "chamadas": 1,
             "falhas": 0,
-            "tempo_total": 1.48
+            "tempo_total": 4.78
+          },
+          "gov.br/mcti/pt-br/acesso-a-informacao/legislacao/Ementario/2026/copy_of_dezembro": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 5.22
+          },
+          "gov.br/mcti/pt-br/acesso-a-informacao/legislacao/Ementario/2026/novembro": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 4.41
           },
           "gov.br/mcti/pt-br/acompanhe-o-mcti": {
             "chamadas": 1,
             "falhas": 0,
-            "tempo_total": 1.3
+            "tempo_total": 0.94
           },
           "gov.br/mcti/pt-br/acompanhe-o-mcti/noticias": {
             "chamadas": 2,
             "falhas": 0,
-            "tempo_total": 3.16
+            "tempo_total": 9.57
           },
           "in.gov.br/consulta/-/buscar/dou": {
-            "chamadas": 3,
-            "falhas": 3,
-            "tempo_total": 14.67
+            "chamadas": 1,
+            "falhas": 1,
+            "tempo_total": 0.91
           }
         }
       },

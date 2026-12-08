@@ -1,40 +1,40 @@
-Estado anterior: 186 proposições · última execução: 2026-12-07 · orçamento: 12 min · novas/execução: 5 · workers: 5 (HTTP ≤ 4)
+Estado anterior: 186 proposições · última execução: 2026-12-08 · orçamento: 12 min · novas/execução: 5 · workers: 5 (HTTP ≤ 4)
 Coletando fontes multiórgão (ANPD, CNJ, TSE, DOU, Planalto, MCTI)...
   · fonte 'anpd' (timeout 150s, subprocesso isolado)
     → status=ok · itens=101 · consultados=346 · canais_ok=8 · canais_falhos=0
   · fonte 'cnj' (timeout 150s, subprocesso isolado)
     → status=ok · itens=13 · consultados=130 · canais_ok=5 · canais_falhos=0
   · fonte 'tse' (timeout 150s, subprocesso isolado)
-    → status=falha · itens=0 · consultados=0 · canais_ok=0 · canais_falhos=7
+    → status=falha · itens=0 · consultados=0 · canais_ok=0 · canais_falhos=8
   · fonte 'dou' (timeout 150s, subprocesso isolado)
     → status=falha · itens=0 · consultados=0 · canais_ok=0 · canais_falhos=1
   · fonte 'planalto' (timeout 150s, subprocesso isolado)
     → status=parcial · itens=2 · consultados=60 · canais_ok=2 · canais_falhos=2
   · fonte 'mcti' (timeout 150s, subprocesso isolado)
-    → status=parcial · itens=32 · consultados=79 · canais_ok=2 · canais_falhos=2
+    → status=parcial · itens=41 · consultados=99 · canais_ok=3 · canais_falhos=1
     anpd: 101 itens relevantes · 0 novidades · status ok
     cnj: 13 itens relevantes · 0 novidades · status ok
     tse: 0 itens relevantes · 0 novidades · status falha
     dou: 0 itens relevantes · 0 novidades · status falha
     planalto: 2 itens relevantes · 0 novidades · status parcial
-    mcti: 32 itens relevantes · 21 novidades · status parcial
+    mcti: 41 itens relevantes · 9 novidades · status parcial
 Consultando fichas oficiais de 186 proposições monitoradas...
-  [25/186] verificadas · 166s decorridos · 553s restantes
-  [50/186] verificadas · 184s decorridos · 535s restantes
-  [75/186] verificadas · 204s decorridos · 515s restantes
-  [aviso] falha após 1 tentativas: https://dadosabertos.camara.leg.br/api/v2/proposicoes/2487301/votacoes (Expecting value: line 1 column 1 (char 0))
-  [100/186] verificadas · 220s decorridos · 499s restantes
-  [125/186] verificadas · 237s decorridos · 482s restantes
-  [150/186] verificadas · 253s decorridos · 466s restantes
-  [175/186] verificadas · 268s decorridos · 451s restantes
-  [186/186] verificadas · 279s decorridos · 440s restantes
-Fase 1 concluída em 137.4s · 188 verificadas · 440s de orçamento restantes
+  [aviso] falha após 1 tentativas: https://dadosabertos.camara.leg.br/api/v2/proposicoes?siglaTipo=PL&numero=3066&ano=2025&ordem=ASC&ordenarPor=i (Expecting value: line 1 column 1 (char 0))
+  [25/186] verificadas · 47s decorridos · 672s restantes
+  [50/186] verificadas · 63s decorridos · 656s restantes
+  [75/186] verificadas · 82s decorridos · 637s restantes
+  [100/186] verificadas · 98s decorridos · 621s restantes
+  [125/186] verificadas · 112s decorridos · 607s restantes
+  [150/186] verificadas · 127s decorridos · 592s restantes
+  [175/186] verificadas · 141s decorridos · 578s restantes
+  [186/186] verificadas · 154s decorridos · 565s restantes
+Fase 1 concluída em 129.6s · 187 verificadas · 565s de orçamento restantes
 Descobrindo novas proposições (Câmara)...
   0 candidatas a detalhar
 Descobrindo novas proposições (Senado)...
   0 candidatas a detalhar
 Atualizando agenda de eventos...
 
-Mudanças detectadas: 0 · novas: 0 · atualizadas: 0 · verificadas: 188 · erros: 0 · status: parcial · duração: 292s
+Mudanças detectadas: 0 · novas: 0 · atualizadas: 0 · verificadas: 187 · erros: 0 · status: parcial · duração: 167s
 DRY-RUN: nada foi gravado.
 [aviso] execução parcial: o excedente entra na próxima execução.

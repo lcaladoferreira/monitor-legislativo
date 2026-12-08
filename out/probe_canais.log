@@ -1,224 +1,230 @@
 
 === [anpd] notícias recentes (modo=base)
     GET https://www.gov.br/anpd/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=News+Item
-    status=200 ct=application/json bytes=157897 t=0.58s
+    status=200 ct=application/json bytes=157897 t=0.43s
     info: {"items_total": 761, "items_len": 50, "amostra_titulos": ["ANPD lidera iniciativas visando a cooperação ibero-americana|", "ANPD recebe visita técnica de encarregados de dados e gerent|", "ANPD instaura processo sancionador contra Governo do Paraná |"]}
     amostra: { "@id": "https://www.gov.br/anpd/@search?portal_type=News+Item", "batching": { "@id": "https://www.gov.br/anpd/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=News+Item
 
 === [anpd] notícias por tema :: inteligência artificial (modo=base)
     GET https://www.gov.br/anpd/++api++/@search?SearchableText=intelig%C3%AAncia%20artificial&portal_type=News%20Item&b_size=20&sort_on=effective&sort_order=descending
-    status=200 ct=application/json bytes=64672 t=0.57s
+    status=200 ct=application/json bytes=64672 t=0.41s
     info: {"items_total": 228, "items_len": 20, "amostra_titulos": ["ANPD lidera iniciativas visando a cooperação ibero-americana|", "ANPD recebe visita técnica de encarregados de dados e gerent|", "ANPD e reguladores de outros 11 países firmam compromisso co|"]}
     amostra: { "@id": "https://www.gov.br/anpd/@search?SearchableText=intelig%C3%AAncia+artificial&portal_type=News+Item", "batching": { "@id": "https://www.gov.br/anpd/@search?SearchableText=intelig%C3%A
 
 === [anpd] notícias por tema :: algoritmo (modo=base)
     GET https://www.gov.br/anpd/++api++/@search?SearchableText=algoritmo&portal_type=News%20Item&b_size=20&sort_on=effective&sort_order=descending
-    status=200 ct=application/json bytes=6388 t=0.56s
+    status=200 ct=application/json bytes=6388 t=0.41s
     info: {"items_total": 2, "items_len": 2, "amostra_titulos": ["ANPD publica 3º Relatório Parcial de Monitoramento do Sandbo|", "Diretor-Presidente da ANPD defende papel da Autarquia na reg|"]}
     amostra: { "@id": "https://www.gov.br/anpd/@search?SearchableText=algoritmo&portal_type=News+Item", "items": [ { "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-3o-relatorio
 
 === [anpd] regulação e normas (modo=base)
     GET https://www.gov.br/anpd/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Fpt-br%2Fassuntos%2Fregulacao
-    status=200 ct=application/json bytes=68628 t=0.57s
+    status=200 ct=application/json bytes=68628 t=0.41s
     info: {"items_total": 88, "items_len": 50, "amostra_titulos": ["CP - Estudo Preliminar_Anonimizacao_e_Pseudon|", "Regulatório do Regulamento de Fiscalização|", "Regulatório do Regulamento de Dosimetria|"]}
     amostra: { "@id": "https://www.gov.br/anpd/@search?path=%2Fpt-br%2Fassuntos%2Fregulacao", "batching": { "@id": "https://www.gov.br/anpd/@search?b_size=50&sort_on=effective&sort_order=descending&path=%
 
 === [anpd] consultas públicas (modo=base)
     GET https://www.gov.br/anpd/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&SearchableText=consulta+p%C3%BAblica
-    status=200 ct=application/json bytes=140365 t=0.57s
+    status=200 ct=application/json bytes=140365 t=0.42s
     info: {"items_total": 370, "items_len": 50, "amostra_titulos": ["Sandbox|", "ANPD e CGU lançam guia orientativo sobre a Lei de Acesso à I|", "ANPD prorroga tomada de subsídios do Plano de Dados Abertos |"]}
     amostra: { "@id": "https://www.gov.br/anpd/@search?SearchableText=consulta+p%C3%BAblica", "batching": { "@id": "https://www.gov.br/anpd/@search?b_size=50&sort_on=effective&sort_order=descending&Search
 
 === [anpd] tomada de subsídios (modo=base)
     GET https://www.gov.br/anpd/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&SearchableText=tomada+de+subs%C3%ADdios
-    status=200 ct=application/json bytes=104588 t=0.57s
+    status=200 ct=application/json bytes=104588 t=0.42s
     info: {"items_total": 317, "items_len": 50, "amostra_titulos": ["ANPD prorroga tomada de subsídios do Plano de Dados Abertos |", "ANPD publica balanço de seis anos de atuação e o apresenta e|", "Classificação e cumulatividade de infrações são destaques em|"]}
     amostra: { "@id": "https://www.gov.br/anpd/@search?SearchableText=tomada+de+subs%C3%ADdios", "batching": { "@id": "https://www.gov.br/anpd/@search?b_size=50&sort_on=effective&sort_order=descending&Sea
 
 === [anpd] atos normativos (arquivos) (modo=base)
     GET https://www.gov.br/anpd/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=File&SearchableText=resolu%C3%A7%C3%A3o
-    status=200 ct=application/json bytes=31880 t=0.57s
+    status=200 ct=application/json bytes=31880 t=0.42s
     info: {"items_total": 289, "items_len": 50, "amostra_titulos": ["TS 05.2026 - Minuta da Resolução Agenda de ARR.pdf|", "Reunião CIG 09.2023 - 06.10.2023.pdf|", "Ata CIG 06 2023_30062023.pdf|"]}
     amostra: { "@id": "https://www.gov.br/anpd/@search?portal_type=File&SearchableText=resolu%C3%A7%C3%A3o", "batching": { "@id": "https://www.gov.br/anpd/@search?b_size=50&sort_on=effective&sort_order=de
 
 === [anpd] fiscalização (pasta oficial) (modo=base)
     GET https://www.gov.br/anpd/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Fpt-br%2Fassuntos%2Ffiscalizacao
-    status=200 ct=application/json bytes=109884 t=0.57s
+    status=200 ct=application/json bytes=109884 t=0.42s
     info: {"items_total": 118, "items_len": 50, "amostra_titulos": ["DadosPainelFiscalizacao_out26|", "banner-mobile_fiscalização.png|", "banner-desktop_fiscalização.png|"]}
     amostra: { "@id": "https://www.gov.br/anpd/@search?path=%2Fpt-br%2Fassuntos%2Ffiscalizacao", "batching": { "@id": "https://www.gov.br/anpd/@search?b_size=50&sort_on=effective&sort_order=descending&pat
 
 === [anpd] agenda regulatória (pasta oficial) (modo=base)
     GET https://www.gov.br/anpd/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Fpt-br%2Fassuntos%2Fagenda-regulatoria
-    status=200 ct=application/json bytes=129 t=0.57s
+    status=200 ct=application/json bytes=129 t=0.41s
     info: {"items_total": 0, "items_len": 0, "amostra_titulos": []}
     amostra: { "@id": "https://www.gov.br/anpd/@search?path=%2Fpt-br%2Fassuntos%2Fagenda-regulatoria", "items": [], "items_total": 0 }
 
 === [cnj] atos normativos recentes (modo=base)
     GET https://atos.cnj.jus.br/api/atos
-    status=200 ct=application/json bytes=58230 t=0.33s
+    status=200 ct=application/json bytes=58230 t=0.6s
     info: {"total": 6873, "data_len": 10, "amostra_titulos": ["<p style=\"text-align:justify\">Institui Grupo de Trabalho des|", "<p>1. Plenário garante nota mínima reduzida a cotista na pro|", "<p style=\"text-align:justify\">Altera a Instrução Normativa C|"], "links": 47}
     amostra: {"message":"Atos encontrados","total":6873,"per_page":10,"current_page":1,"last_page":688,"from":1,"to":10,"data":[{"id":7220,"tipo":"Portaria","numero":580,"data_publicacao":"2026-12-01","situacao":"
 
 === [cnj] atos normativos recentes (página 2) (modo=base)
     GET https://atos.cnj.jus.br/api/atos?page=2
-    status=200 ct=application/json bytes=255044 t=0.46s
+    status=200 ct=application/json bytes=255044 t=0.42s
     info: {"total": 6873, "data_len": 10, "amostra_titulos": ["<p style=\"text-align:justify\">Atualiza a composição de coleg|", "<p style=\"text-align:justify\">Altera a Portaria Presidência |", "<p style=\"text-align:justify\">Institui a Política Nacional d|"], "links": 79}
     amostra: {"message":"Atos encontrados","total":6873,"per_page":10,"current_page":2,"last_page":688,"from":11,"to":20,"data":[{"id":7213,"tipo":"Portaria","numero":571,"data_publicacao":"2026-11-23","situacao":
 
 === [cnj] atos normativos recentes (página 3) (modo=base)
     GET https://atos.cnj.jus.br/api/atos?page=3
-    status=200 ct=application/json bytes=211879 t=0.95s
+    status=200 ct=application/json bytes=211879 t=0.38s
     info: {"total": 6873, "data_len": 10, "amostra_titulos": ["<p style=\"text-align:justify\">Altera a Portaria Presidência |", "<p style=\"text-align:justify\">Dispõe sobre a cessão de crédi|", "<p style=\"text-align:justify\">Dispõe sobre o fluxo de formal|"], "links": 53}
     amostra: {"message":"Atos encontrados","total":6873,"per_page":10,"current_page":3,"last_page":688,"from":21,"to":30,"data":[{"id":7195,"tipo":"Portaria","numero":559,"data_publicacao":"2026-11-16","situacao":
 
 === [cnj] notícias oficiais (modo=base)
     GET https://www.cnj.jus.br/wp-json/wp/v2/posts?per_page=50&_fields=id%2Cdate%2Clink%2Ctitle%2Cexcerpt%2Ctype
-    status=200 ct=application/json; charset=UTF-8 bytes=39765 t=1.48s
+    status=200 ct=application/json; charset=UTF-8 bytes=39765 t=0.85s
     info: {"lista_len": 50}
     amostra: [{"id":438816,"date":"2026-12-07T20:09:40","type":"post","link":"https:\/\/www.cnj.jus.br\/presidente-do-cnj-apresenta-pena-justa-em-evento-com-corte-constitucional-da-colombia\/","title":{"rendered":
 
 === [cnj] notícias oficiais (página 2) (modo=base)
     GET https://www.cnj.jus.br/wp-json/wp/v2/posts?per_page=50&page=2&_fields=id%2Cdate%2Clink%2Ctitle%2Cexcerpt%2Ctype
-    status=200 ct=application/json; charset=UTF-8 bytes=39733 t=1.01s
+    status=200 ct=application/json; charset=UTF-8 bytes=39733 t=0.85s
     info: {"lista_len": 50}
     amostra: [{"id":437862,"date":"2026-11-28T08:00:17","type":"post","link":"https:\/\/www.cnj.jus.br\/jornada-da-leitura-no-carcere-tem-conceicao-evaristo-e-debates-sobre-cidadania-e-clima\/","title":{"rendered"
 
 === [dou] busca por tema (7 dias) :: inteligência artificial (modo=base)
     GET https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom
-    status=502 ct=text/html bytes=2000 t=5.1s
+    status=404 ct=text/html bytes=2000 t=0.97s
     info: {}
-    amostra: <!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <link rel="preconnect" href="https://fonts.googleapis.com
+    amostra:  �     �G����-��FOeC9�`@9笙rN��Vo���n�=��@�$YE��� ��X�m?ޱ���~T��fc����ߊj>������tS�o�����^fG�ߺ)k*p����g{E`�G��{C��, �0��B�0 ���2�$ �p5B�� �J ��>�0�p ̴�D +��  �KVm �p�1��'�&ð��0L� c� �p 
 
 === [dou] busca por tema (7 dias) :: algoritmo (modo=base)
-    GET https://www.in.gov.br/consulta/-/buscar/dou?q=%22algoritmo%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=30-11-2026&publishTo
-    status=502 ct=text/html bytes=2000 t=5.01s
+    GET https://www.in.gov.br/consulta/-/buscar/dou?q=%22algoritmo%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=01-12-2026&publishTo
+    status=404 ct=text/html bytes=2000 t=0.78s
     info: {}
-    amostra: <!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <link rel="preconnect" href="https://fonts.googleapis.com
+    amostra:  �     �G����-��FOeC9�`@9笙rN��Vo���n�=��@�$YE��� ��X�m?ޱ���~T��fc����ߊj>������tS�o�����^fG�ߺ)k*p����g{E`�G��{C��, �0��B�0 ���2�$ �p5B�� �J ��>�0�p ̴�D +��  �KVm �p�1��'�&ð��0L� c� �p 
 
 === [mcti] atos do MCTI por tema (DOU) :: inteligência artificial (modo=base)
     GET https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom
-    status=502 ct=text/html bytes=2000 t=5.05s
+    status=404 ct=text/html bytes=2000 t=0.89s
     info: {}
-    amostra: <!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <link rel="preconnect" href="https://fonts.googleapis.com
+    amostra:  �     �G����-��FOeC9�`@9笙rN��Vo���n�=��@�$YE��� ��X�m?ޱ���~T��fc����ߊj>������tS�o�����^fG�ߺ)k*p����g{E`�G��{C��, �0��B�0 ���2�$ �p5B�� �J ��>�0�p ̴�D +��  �KVm �p�1��'�&ð��0L� c� �p 
 
 === [mcti] atos do MCTI por tema (DOU) :: algoritmo (modo=base)
-    GET https://www.in.gov.br/consulta/-/buscar/dou?q=%22algoritmo%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=07-11-2026&publishTo
-    status=502 ct=text/html bytes=2000 t=4.71s
+    GET https://www.in.gov.br/consulta/-/buscar/dou?q=%22algoritmo%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=08-11-2026&publishTo
+    status=404 ct=text/html bytes=2000 t=0.83s
     info: {}
-    amostra: <!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <link rel="preconnect" href="https://fonts.googleapis.com
+    amostra:  �     �G����-��FOeC9�`@9笙rN��Vo���n�=��@�$YE��� ��X�m?ޱ���~T��fc����ߊj>������tS�o�����^fG�ߺ)k*p����g{E`�G��{C��, �0��B�0 ���2�$ �p5B�� �J ��>�0�p ̴�D +��  �KVm �p�1��'�&ð��0L� c� �p 
 
 === [mcti] notícias institucionais (modo=base)
     GET https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias
-    status=200 ct=text/html;charset=utf-8 bytes=252436 t=1.85s
+    status=200 ct=text/html;charset=utf-8 bytes=254047 t=1.19s
     info: {"bloqueio": "F5-TSPD (desafio JS)", "links": 741}
     amostra: <!DOCTYPE html> <html xmlns="http://www.w3.org/1999/xhtml" lang="pt-br" xml:lang="pt-br"> <head> <script type="text/javascript"> (function(){ window["loaderConfig"] = "/TSPD/?type=20"; })(); <
 
 === [mcti] notícias institucionais (modo=base)
     GET https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias?b_start:int=20
-    status=200 ct=text/html;charset=utf-8 bytes=251926 t=1.66s
+    status=200 ct=text/html;charset=utf-8 bytes=253537 t=1.06s
     info: {"bloqueio": "F5-TSPD (desafio JS)", "links": 741}
     amostra: <!DOCTYPE html> <html xmlns="http://www.w3.org/1999/xhtml" lang="pt-br" xml:lang="pt-br"> <head> <script type="text/javascript"> (function(){ window["loaderConfig"] = "/TSPD/?type=20"; })(); <
 
-=== [mcti] portarias publicadas (modo=base)
-    GET https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/portarias
-    status=200 ct=text/html;charset=utf-8 bytes=185644 t=1.47s
-    info: {"bloqueio": "F5-TSPD (desafio JS)", "links": 684}
+=== [mcti] portarias e atos publicados (Ementário oficial) (modo=base)
+    GET https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/Ementario/
+    status=200 ct=text/html;charset=utf-8 bytes=186031 t=1.07s
+    info: {"bloqueio": "F5-TSPD (desafio JS)", "links": 685}
     amostra: <!DOCTYPE html> <html xmlns="http://www.w3.org/1999/xhtml" lang="pt-br" xml:lang="pt-br"> <head> <script type="text/javascript"> (function(){ window["loaderConfig"] = "/TSPD/?type=20"; })(); <
 
 === [mcti] planos, programas e políticas (modo=base)
     GET https://www.gov.br/mcti/pt-br/acompanhe-o-mcti
-    status=200 ct=text/html;charset=utf-8 bytes=191161 t=1.48s
+    status=200 ct=text/html;charset=utf-8 bytes=192766 t=0.93s
     info: {"bloqueio": "F5-TSPD (desafio JS)", "links": 701}
     amostra: <!DOCTYPE html> <html xmlns="http://www.w3.org/1999/xhtml" lang="pt-br" xml:lang="pt-br"> <head> <script type="text/javascript"> (function(){ window["loaderConfig"] = "/TSPD/?type=20"; })(); <
 
 === [planalto] atos do Poder Legislativo (leis, vetos) :: inteligência artificial (modo=base)
     GET https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom
-    status=502 ct=text/html bytes=2000 t=5.3s
+    status=404 ct=text/html bytes=2000 t=1.12s
     info: {}
-    amostra: <!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <link rel="preconnect" href="https://fonts.googleapis.com
+    amostra:  �     �G����-��FOeC9�`@9笙rN��Vo���n�=��@�$YE��� ��X�m?ޱ���~T��fc����ߊj>������tS�o�����^fG�ߺ)k*p����g{E`�G��{C��, �0��B�0 ���2�$ �p5B�� �J ��>�0�p ̴�D +��  �KVm �p�1��'�&ð��0L� c� �p 
 
 === [planalto] atos do Poder Legislativo (leis, vetos) :: algoritmo (modo=base)
-    GET https://www.in.gov.br/consulta/-/buscar/dou?q=%22algoritmo%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=08-09-2026&publishTo
-    status=502 ct=text/html bytes=2000 t=4.71s
+    GET https://www.in.gov.br/consulta/-/buscar/dou?q=%22algoritmo%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=09-09-2026&publishTo
+    status=404 ct=text/html bytes=2000 t=0.92s
     info: {}
-    amostra: <!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <link rel="preconnect" href="https://fonts.googleapis.com
+    amostra:  �     �G����-��FOeC9�`@9笙rN��Vo���n�=��@�$YE��� ��X�m?ޱ���~T��fc����ߊj>������tS�o�����^fG�ߺ)k*p����g{E`�G��{C��, �0��B�0 ���2�$ �p5B�� �J ��>�0�p ̴�D +��  �KVm �p�1��'�&ð��0L� c� �p 
 
 === [planalto] atos da Presidência (decretos, MPs) :: inteligência artificial (modo=base)
     GET https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom
-    status=502 ct=text/html bytes=2000 t=4.72s
+    status=404 ct=text/html bytes=2000 t=0.97s
     info: {}
-    amostra: <!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <link rel="preconnect" href="https://fonts.googleapis.com
+    amostra:  �     �G����-��FOeC9�`@9笙rN��Vo���n�=��@�$YE��� ��X�m?ޱ���~T��fc����ߊj>������tS�o�����^fG�ߺ)k*p����g{E`�G��{C��, �0��B�0 ���2�$ �p5B�� �J ��>�0�p ̴�D +��  �KVm �p�1��'�&ð��0L� c� �p 
 
 === [planalto] atos da Presidência (decretos, MPs) :: algoritmo (modo=base)
-    GET https://www.in.gov.br/consulta/-/buscar/dou?q=%22algoritmo%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=08-09-2026&publishTo
-    status=502 ct=text/html bytes=2000 t=5.03s
+    GET https://www.in.gov.br/consulta/-/buscar/dou?q=%22algoritmo%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=09-09-2026&publishTo
+    status=404 ct=text/html bytes=2000 t=0.93s
     info: {}
-    amostra: <!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <link rel="preconnect" href="https://fonts.googleapis.com
+    amostra:  �     �G����-��FOeC9�`@9笙rN��Vo���n�=��@�$YE��� ��X�m?ޱ���~T��fc����ߊj>������tS�o�����^fG�ߺ)k*p����g{E`�G��{C��, �0��B�0 ���2�$ �p5B�� �J ��>�0�p ̴�D +��  �KVm �p�1��'�&ð��0L� c� �p 
 
 === [planalto] notícias do Planalto (RSS oficial) (modo=base)
     GET https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS
-    status=200 ct=application/atom+xml; charset=utf-8 bytes=90719 t=0.92s
+    status=200 ct=application/atom+xml; charset=utf-8 bytes=90719 t=0.68s
     info: {}
     amostra: <?xml version="1.0" encoding="utf-8" ?> <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:syn="http://purl.org/rss/1.0/modules/syndicat
 
 === [planalto] notícias do Planalto (página oficial) (modo=base)
     GET https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias
-    status=200 ct=text/html;charset=utf-8 bytes=244998 t=1.47s
+    status=200 ct=text/html;charset=utf-8 bytes=246603 t=0.95s
     info: {"bloqueio": "F5-TSPD (desafio JS)", "links": 583}
     amostra: <!DOCTYPE html> <html xmlns="http://www.w3.org/1999/xhtml" lang="pt-br" xml:lang="pt-br"> <head> <script type="text/javascript"> (function(){ window["loaderConfig"] = "/TSPD/?type=20"; })(); <
 
+=== [tse] atos recentes no Diário da Justiça Eletrônico do TSE (modo=base)
+    GET https://www.tse.jus.br/
+    status=403 ct=text/html bytes=370 t=0.26s
+    info: {"bloqueio": "403"}
+    amostra: <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access "http&#58;&#47;&#47;www&#46;tse&#46;jus&#46;br&#47;" on this server.<P> Reference&#
+
 === [tse] atos normativos (portal oficial) (modo=base)
     GET https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Flegislacao
-    status=403 ct=text/html bytes=412 t=0.39s
+    status=403 ct=text/html bytes=414 t=0.04s
     info: {"bloqueio": "403"}
     amostra: <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access "http&#58;&#47;&#47;www&#46;tse&#46;jus&#46;br&#47;&#43;&#43;api&#43;&#43;&#47;&#64
 
 === [tse] notícias oficiais (portal oficial) (modo=base)
     GET https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=Noticia
-    status=403 ct=text/html bytes=412 t=0.03s
+    status=403 ct=text/html bytes=416 t=0.03s
     info: {"bloqueio": "403"}
     amostra: <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access "http&#58;&#47;&#47;www&#46;tse&#46;jus&#46;br&#47;&#43;&#43;api&#43;&#43;&#47;&#64
 
 === [tse] atos e notícias por tema (portal oficial) :: inteligência artificial (modo=base)
     GET https://www.tse.jus.br/++api++/@search?SearchableText=intelig%C3%AAncia%20artificial&b_size=20&sort_on=effective&sort_order=descending
-    status=403 ct=text/html bytes=412 t=0.04s
+    status=403 ct=text/html bytes=414 t=0.03s
     info: {"bloqueio": "403"}
     amostra: <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access "http&#58;&#47;&#47;www&#46;tse&#46;jus&#46;br&#47;&#43;&#43;api&#43;&#43;&#47;&#64
 
 === [tse] atos e notícias por tema (portal oficial) :: algoritmo (modo=base)
     GET https://www.tse.jus.br/++api++/@search?SearchableText=algoritmo&b_size=20&sort_on=effective&sort_order=descending
-    status=403 ct=text/html bytes=412 t=0.03s
+    status=403 ct=text/html bytes=414 t=0.03s
     info: {"bloqueio": "403"}
     amostra: <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access "http&#58;&#47;&#47;www&#46;tse&#46;jus&#46;br&#47;&#43;&#43;api&#43;&#43;&#47;&#64
 
 === [tse] notícias oficiais (RSS do TSE) (modo=base)
     GET https://www.tse.jus.br/rss
-    status=403 ct=text/html bytes=371 t=0.03s
+    status=403 ct=text/html bytes=373 t=0.04s
     info: {"bloqueio": "403"}
     amostra: <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access "http&#58;&#47;&#47;www&#46;tse&#46;jus&#46;br&#47;rss" on this server.<P> Referenc
 
 === [tse] resoluções compiladas (portal oficial) (modo=base)
     GET https://www.tse.jus.br/legislacao/compilada/res/2026
-    status=403 ct=text/html bytes=411 t=0.03s
+    status=403 ct=text/html bytes=413 t=0.03s
     info: {"bloqueio": "403"}
     amostra: <HTML><HEAD> <TITLE>Access Denied</TITLE> </HEAD><BODY> <H1>Access Denied</H1> You don't have permission to access "http&#58;&#47;&#47;www&#46;tse&#46;jus&#46;br&#47;legislacao&#47;compilada&#47;res
 
 === [tse] atos do TSE por tema (DOU) :: inteligência artificial (modo=base)
     GET https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom
-    status=502 ct=text/html bytes=2000 t=5.03s
+    status=404 ct=text/html bytes=2000 t=0.86s
     info: {}
-    amostra: <!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <link rel="preconnect" href="https://fonts.googleapis.com
+    amostra:  �     �G����-��FOeC9�`@9笙rN��Vo���n�=��@�$YE��� ��X�m?ޱ���~T��fc����ߊj>������tS�o�����^fG�ߺ)k*p����g{E`�G��{C��, �0��B�0 ���2�$ �p5B�� �J ��>�0�p ̴�D +��  �KVm �p�1��'�&ð��0L� c� �p 
 
 === [tse] atos do TSE por tema (DOU) :: algoritmo (modo=base)
-    GET https://www.in.gov.br/consulta/-/buscar/dou?q=%22algoritmo%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=08-09-2026&publishTo
-    status=502 ct=text/html bytes=2000 t=4.97s
+    GET https://www.in.gov.br/consulta/-/buscar/dou?q=%22algoritmo%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=09-09-2026&publishTo
+    status=404 ct=text/html bytes=2000 t=0.91s
     info: {}
-    amostra: <!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <link rel="preconnect" href="https://fonts.googleapis.com
+    amostra:  �     �G����-��FOeC9�`@9笙rN��Vo���n�=��@�$YE��� ��X�m?ޱ���~T��fc����ߊj>������tS�o�����^fG�ߺ)k*p����g{E`�G��{C��, �0��B�0 ���2�$ �p5B�� �J ��>�0�p ̴�D +��  �KVm �p�1��'�&ð��0L� c� �p 
 
 === [tse] resoluções do TSE (DOU, órgão/subórgão) (modo=base)
-    GET https://www.in.gov.br/consulta/-/buscar/dou?q=RESOLU%C3%87%C3%83O&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=08-09-2026&publi
-    status=502 ct=text/html bytes=2000 t=4.7s
+    GET https://www.in.gov.br/consulta/-/buscar/dou?q=RESOLU%C3%87%C3%83O&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=09-09-2026&publi
+    status=404 ct=text/html bytes=2000 t=0.76s
     info: {}
-    amostra: <!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width,initial-scale=1"> <link rel="preconnect" href="https://fonts.googleapis.com
+    amostra:  �     �G����-��FOeC9�`@9笙rN��Vo���n�=��@�$YE��� ��X�m?ޱ���~T��fc����ߊj>������tS�o�����^fG�ߺ)k*p����g{E`�G��{C��, �0��B�0 ���2�$ �p5B�� �J ��>�0�p ̴�D +��  �KVm �p�1��'�&ð��0L� c� �p 
 
---- 20/37 responderam 200 ---
+--- 20/38 responderam 200 ---
