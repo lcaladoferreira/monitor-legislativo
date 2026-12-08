@@ -1,0 +1,25 @@
+name: Validar alternativa oficial do DOU (INLabs)
+on:
+  workflow_dispatch:
+    inputs:
+      data:
+        description: 'Data da edição (AAAA-MM-DD); vazio consulta hoje'
+        required: false
+        type: string
+permissions:
+  contents: read
+jobs:
+  verificar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - name: Confirmar acesso e matérias da Seção 1
+        env:
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_PASSWORD: ${{ secrets.INLABS_PASSWORD }}
+          DATA_EDICAO: ${{ inputs.data }}
+        run: |
+          args=()
+          if [[ -n "$DATA_EDICAO" ]]; then args=(--data "$DATA_EDICAO"); fi
+          python3 scripts/probe_inlabs.py "${args[@]}"
