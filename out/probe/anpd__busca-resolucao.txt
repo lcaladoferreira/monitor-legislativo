@@ -1,13 +1,13 @@
 URL: https://www.gov.br/anpd/++api++/@search?SearchableText=resolu%C3%A7%C3%A3o&portal_type=File&b_size=10&sort_on=effective&sort_order=descending
 STATUS: 200 CT: application/json
-INFO: {"items_total": 293, "items_len": 10, "amostra_titulos": ["TS 05.2026 - Minuta da Resolução Agenda de ARR.pdf|", "T_S_05.2022_Contribuições.pdf|", "T_S_01.2023_Contribuições.pdf|"]}
+INFO: {"items_total": 289, "items_len": 10, "amostra_titulos": ["TS 05.2026 - Minuta da Resolução Agenda de ARR.pdf|", "T_S_05.2022_Contribuições.pdf|", "T_S_01.2023_Contribuições.pdf|"]}
 ---
 {
   "@id": "https://www.gov.br/anpd/@search?SearchableText=resolu%C3%A7%C3%A3o&portal_type=File", 
   "batching": {
     "@id": "https://www.gov.br/anpd/@search?SearchableText=resolu%C3%A7%C3%A3o&portal_type=File&b_size=10&sort_on=effective&sort_order=descending", 
     "first": "https://www.gov.br/anpd/@search?b_start=0&SearchableText=resolu%C3%A7%C3%A3o&portal_type=File&b_size=10&sort_on=effective&sort_order=descending", 
-    "last": "https://www.gov.br/anpd/@search?b_start=290&SearchableText=resolu%C3%A7%C3%A3o&portal_type=File&b_size=10&sort_on=effective&sort_order=descending", 
+    "last": "https://www.gov.br/anpd/@search?b_start=280&SearchableText=resolu%C3%A7%C3%A3o&portal_type=File&b_size=10&sort_on=effective&sort_order=descending", 
     "next": "https://www.gov.br/anpd/@search?b_start=10&SearchableText=resolu%C3%A7%C3%A3o&portal_type=File&b_size=10&sort_on=effective&sort_order=descending"
   }, 
   "items": [
@@ -192,5 +192,5 @@ INFO: {"items_total": 293, "items_len": 10, "amostra_titulos": ["TS 05.2026 - Mi
       "type_title": "Arquivo"
     }
   ], 
-  "items_total": 293
+  "items_total": 289
 }

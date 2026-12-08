@@ -1,149 +1,113 @@
   · fonte 'anpd' (timeout 150s, subprocesso isolado)
-    → status=ok · itens=58 · consultados=294 · canais_ok=8 · canais_falhos=0
+    → status=ok · itens=101 · consultados=346 · canais_ok=8 · canais_falhos=0
   · fonte 'cnj' (timeout 150s, subprocesso isolado)
-    → status=ok · itens=16 · consultados=130 · canais_ok=5 · canais_falhos=0
+    → status=ok · itens=13 · consultados=130 · canais_ok=5 · canais_falhos=0
   · fonte 'tse' (timeout 150s, subprocesso isolado)
-    → status=ok · itens=1 · consultados=6 · canais_ok=2 · canais_falhos=3
+    → status=falha · itens=0 · consultados=0 · canais_ok=0 · canais_falhos=7
   · fonte 'dou' (timeout 150s, subprocesso isolado)
-    → status=ok · itens=102 · consultados=150 · canais_ok=1 · canais_falhos=0
+    → status=falha · itens=0 · consultados=0 · canais_ok=0 · canais_falhos=1
   · fonte 'planalto' (timeout 150s, subprocesso isolado)
-    → status=ok · itens=11 · consultados=68 · canais_ok=4 · canais_falhos=0
+    → status=parcial · itens=2 · consultados=60 · canais_ok=2 · canais_falhos=2
   · fonte 'mcti' (timeout 150s, subprocesso isolado)
-    → status=ok · itens=34 · consultados=103 · canais_ok=3 · canais_falhos=1
+    → status=parcial · itens=32 · consultados=79 · canais_ok=2 · canais_falhos=2
 [anpd] ANPD — Autoridade Nacional de Proteção de Dados
-  status: ok · duração 11.2s
-  itens consultados: 294 · relevantes: 58 · descartados (tema): 154
+  status: ok · duração 10.5s
+  itens consultados: 346 · relevantes: 101 · descartados (tema): 138
   canais ok: notícias recentes, notícias por tema, regulação e normas, consultas públicas, tomada de subsídios, atos normativos (arquivos), fiscalização (pasta oficial), agenda regulatória (pasta oficial)
-    - [2026-09-16] (noticia, forte) ECA Digital completa um ano e é marco na proteção de crianças e adolescentes na internet
-      https://www.gov.br/anpd/pt-br/assuntos/noticias/eca-digital-completa-um-ano-e-e-marco-na-protecao-de-criancas-e-adolescentes-na-internet
-    - [2026-09-16] (noticia, forte) Projeto Sandbox Regulatório de IA da ANPD é finalista de prêmio internacional
-      https://www.gov.br/anpd/pt-br/assuntos/noticias/projeto-sandbox-regulatorio-de-ia-da-anpd-e-finalista-de-premio-internacional
-    - [2026-09-01] (noticia, forte) ANPD abre tomadas de subsídios sobre próxima agenda regulatória e avaliação do resultado regulatório
-      https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-abre-ts-agenda-regulatoria-e-avaliacao-de-resultado-regulatorio
-    - [2026-08-25] (noticia, forte) ANPD multa TikTok em R$ 153,7 milhões por falhas na proteção de dados de crianças e adolescentes
-      https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-multa-tiktok-em-r-153-7-milhoes-por-falhas-na-protecao-de-dados-de-criancas-e-adolescentes
-    - [2026-08-21] (noticia, forte) ANPD avalia como plataformas digitais atuam para prevenir conteúdos criminosos e proteger crianças e mulheres 
-      https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-avalia-como-plataformas-digitais-atuam-para-prevenir-conteudos-criminosos-e-proteger-criancas-e-mulheres-na-internet
-    - [2026-08-21] (noticia, forte) ANPD e PNUD divulgam resultado da seleção de consultores que vão elaborar estudos sobre IA e proteção de dados
-      https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-resultado-da-selecao-para-consultores-que-vao-elaborar-relatorios-em-protecao-de-dados
-    - [2026-08-19] (noticia, forte) ANPD publica metodologia de testagem do Sandbox Regulatório em IA e Proteção de Dados
-      https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-metodologia-de-testagem-do-sandbox-regulatorio-em-inteligencia-artificial-e-protecao-de-dados
-    - [2026-08-18] (noticia, revisar) ANPD publica relatório de acompanhamento e execução da agenda regulatória do 1º semestre deste ano
-      https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-relatorio-de-acompanhamento-e-execucao-da-agenda-regulatoria-no-1o-semestre-deste-ano
-    - [2026-08-14] (noticia, forte) ANPD realiza consulta multissetorial sobre Sandbox Regulatório de Inteligência Artificial
-      https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-realiza-consulta-multissetorial-sobre-sandbox-regulatorio-de-inteligencia-artificial
-    - [2026-08-12] (noticia, forte) ANPD realiza 3º Encontro de Encarregados na próxima quarta
-      https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-realiza-encontro-anpd-de-encarregados-na-proxima-quarta
-    ... (+48 itens)
+    - [2026-12-07] (noticia, forte) ANPD lidera iniciativas visando a cooperação ibero-americana em reunião da RIPD na Argentina
+      https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-lidera-iniciativas-visando-a-cooperacao-ibero-americana-em-reuniao-da-ripd-na-argentina
+    - [2026-12-03] (noticia, forte) ANPD instaura processo sancionador contra Governo do Paraná por coleta de biometria dos estudantes
+      https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-instaura-processo-sancionador-contra-governo-do-parana-por-coleta-de-biometria-dos-estudantes
+    - [2026-11-26] (noticia, forte) ANPD e reguladores de outros 11 países firmam compromisso contra abuso sexual infantil e imagens íntimas gerad
+      https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-e-reguladores-de-outros-11-paises-firmam-compromisso-contra-abuso-sexual-infantil-e-imagens-intimas-geradas-por-ia
+    - [2026-11-25] (noticia, forte) ANPD e CGU lançam guia orientativo sobre a Lei de Acesso à Informação e a Proteção de Dados Pessoais
+      https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-e-cgu-lancam-guia-orientativo-sobre-a-lei-de-acesso-a-informacao-e-a-protecao-de-dados-pessoais
+    - [2026-11-25] (noticia, revisar) ANPD é eleita para vice-presidência da rede global de reguladores de segurança no ambiente digital
+      https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-e-eleita-para-vice-presidencia-da-rede-global-de-reguladores-de-seguranca-no-ambiente-digital
+    - [2026-11-24] (noticia, forte) ANPD traduz para inglês o Guia de Fornecedores do ECA Digital e o Radar Tecnológico de Deepfakes
+      https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-traduz-para-o-ingles-guia-orientativo-e-radar-tecnologico
+    - [2026-11-23] (noticia, forte) ANPD amplia cooperação internacional durante a 48ª Assembleia Global de Privacidade, em Bruxelas
+      https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-amplia-cooperacao-internacional-durante-a-48a-assembleia-global-de-privacidade-em-bruxelas
+    - [2026-11-23] (noticia, forte) ANPD lança programa para intercâmbio de estudantes na Agência
+      https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-lanca-programa-para-intercambio-de-estudantes-na-agencia
+    - [2026-11-19] (noticia, revisar) Conselho Diretor da ANPD rejeita recurso do Discord e mantém interrupção das transmissões ao vivo no Brasil
+      https://www.gov.br/anpd/pt-br/assuntos/noticias/conselho-diretor-da-anpd-rejeita-recurso-do-discord-e-mantem-interrupcao-das-transmissoes-ao-vivo-no-brasil
+    - [2026-11-18] (noticia, forte) Rede Ibero-Americana de Proteção de Dados, presidida pela ANPD, aprova padrões para uso de IA
+      https://www.gov.br/anpd/pt-br/assuntos/noticias/rede-ibero-americana-de-protecao-de-dados-presidida-pela-anpd-aprova-padroes-para-uso-de-ia
+    ... (+91 itens)
 [cnj] CNJ — Conselho Nacional de Justiça
-  status: ok · duração 5.1s
-  itens consultados: 130 · relevantes: 16 · descartados (tema): 112
+  status: ok · duração 5.4s
+  itens consultados: 130 · relevantes: 13 · descartados (tema): 115
   canais ok: atos normativos recentes, atos normativos recentes (página 2), atos normativos recentes (página 3), notícias oficiais, notícias oficiais (página 2)
-    - [2026-09-08] (ato_normativo, revisar) Portaria CNJ nº 420
-      https://atos.cnj.jus.br/atos/detalhar/7034
-    - [2026-08-26] (ato_normativo, revisar) Portaria CNJ nº 404
-      https://atos.cnj.jus.br/atos/detalhar/7016
-    - [2026-09-17] (noticia, revisar) CNJ vai ao território Kalunga, em Goiás, para ouvir comunidade e ampliar acesso à Justiça
-      https://www.cnj.jus.br/cnj-vai-ao-territorio-kalunga-em-goias-para-ouvir-comunidade-e-ampliar-acesso-a-justica/
-    - [2026-09-14] (noticia, forte) Telegram detalha ações contra desinformação em plano para Eleições de 2026
-      https://www.cnj.jus.br/telegram-detalha-acoes-contra-desinformacao-em-plano-para-eleicoes-de-2026/
-    - [2026-09-14] (noticia, forte) Estão abertas as inscrições para reunião sobre trabalho decente nas plataformas digitais
-      https://www.cnj.jus.br/abertas-inscricoes-para-reuniao-sobre-decente-nas-plataformas-digitais/
-    - [2026-09-11] (noticia, forte) Inteligência artificial é tema de debate no Pará
-      https://www.cnj.jus.br/inteligencia-artificial-e-tema-de-debate-no-para/
-    - [2026-09-10] (noticia, revisar) TJPE lança + DJe com navegação mais rápida, novo visual e acesso facilitado
-      https://www.cnj.jus.br/tjpe-lanca-dje-com-navegacao-mais-rapida-novo-visual-e-acesso-facilitado/
-    - [2026-09-10] (noticia, revisar) Debates contribuem para a elaboração de norma sobre processos estruturais
-      https://www.cnj.jus.br/debates-contribuem-para-elaboracao-de-norma-sobre-processos-estruturais/
-    - [2026-09-08] (noticia, revisar) Oficinas buscam soluções inovadoras para tratamento de processos estruturais
-      https://www.cnj.jus.br/oficinas-buscam-solucoes-inovadoras-para-tratamento-de-processos-estruturais/
-    - [2026-09-04] (noticia, revisar) Comunidade quilombola do Amapá ganha ponto de inclusão digital
-      https://www.cnj.jus.br/comunidade-quilombola-do-amapa-ganha-ponto-de-inclusao-digital/
-    ... (+6 itens)
+    - [2026-11-18] (ato_normativo, forte) Portaria CNJ nº 563
+      https://atos.cnj.jus.br/atos/detalhar/7207
+    - [2026-11-16] (ato_normativo, forte) Resolução CNJ nº 706
+      https://atos.cnj.jus.br/atos/detalhar/7200
+    - [2026-12-02] (noticia, revisar) Jus.br completa dois anos com mais de 2,3 milhões de usuários
+      https://www.cnj.jus.br/jus-br-completa-2-anos-com-mais-de-23-milhoes-de-usuarios/
+    - [2026-12-01] (noticia, revisar) Programas do CNJ e do Pnud levam inovação e direitos humanos ao Encontro Nacional do Poder Judiciário
+      https://www.cnj.jus.br/programas-do-cnj-e-do-pnud-levam-inovacao-e-direitos-humanos-ao-encontro-nacional-do-poder-judiciario/
+    - [2026-12-01] (noticia, forte) Em dois anos, IA generativa integra rotina de trabalho de 84% de magistrados consultados pelo CNJ
+      https://www.cnj.jus.br/em-dois-anos-ia-generativa-integra-rotina-de-trabalho-de-84-de-magistrados-consultados-pelo-cnj/
+    - [2026-11-30] (noticia, forte) Conecta disponibiliza solução de IA para apoiar juizados especiais
+      https://www.cnj.jus.br/conecta-disponibiliza-solucao-de-ia-para-apoiar-juizados-especiais/
+    - [2026-11-27] (noticia, revisar) Fórum de memória da Justiça do Trabalho completa 20 anos com projeto de preservação digital
+      https://www.cnj.jus.br/forum-de-memoria-da-justica-do-trabalho-completa-20-anos-com-projeto-de-preservacao-digital/
+    - [2026-11-27] (noticia, forte) Novembro Alerta: novas publicações ajudam a Justiça a se proteger de golpes digitais
+      https://www.cnj.jus.br/novembro-alerta-novas-publicacoes-ajudam-a-justica-a-se-proteger-de-golpes-digitais/
+    - [2026-11-27] (noticia, revisar) Monitor da Violência Contra a Mulher de Mato Grosso do Sul passa a integrar as boas práticas do Poder Judiciár
+      https://www.cnj.jus.br/monitor-da-violencia-contra-a-mulher-de-mato-grosso-do-sul-passa-a-integrar-as-boas-praticas-do-poder-judiciario/
+    - [2026-11-26] (noticia, revisar) Inovação em comunicação pública: iniciativas do CNJ e do Pnud são destaque em atlas global
+      https://www.cnj.jus.br/inovacao-em-comunicacao-publica-iniciativas-do-cnj-e-do-pnud-sao-destaque-em-atlas-global/
+    ... (+3 itens)
 [tse] TSE — Tribunal Superior Eleitoral
-  status: ok · duração 20.1s
-  itens consultados: 6 · relevantes: 1 · descartados (tema): 5
-  canais ok: atos do TSE por tema (DOU), resoluções do TSE (DOU, órgão/subórgão)
-  canais com falha: atos normativos (portal oficial), notícias oficiais (portal oficial), atos e notícias por tema (portal oficial)
+  status: falha · duração 39.9s
+  itens consultados: 0 · relevantes: 0 · descartados (tema): 0
+  canais ok: —
+  canais com falha: atos normativos (portal oficial), notícias oficiais (portal oficial), atos e notícias por tema (portal oficial), notícias oficiais (RSS do TSE), resoluções compiladas (portal oficial), atos do TSE por tema (DOU), resoluções do TSE (DOU, órgão/subórgão)
   erro: atos normativos (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Flegislacao; notícias oficiais (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=Noticia; atos e notícias por tema (portal oficial): JSON indisponível: https://www
-    - [2026-07-14] (ato_normativo, forte) PORTARIA Nº 424, DE 8 DE JULHO DE 2026
-      https://www.in.gov.br/web/dou/-/portaria-n-424-de-8-de-julho-de-2026-718977388
 [dou] DOU — Diário Oficial da União (Imprensa Nacional)
-  status: ok · duração 13.9s
-  itens consultados: 150 · relevantes: 102 · descartados (tema): 34
-  canais ok: busca por tema (7 dias)
-    - [2026-09-17] (publicacao, revisar) PORTARIAS PGJ DE 10 DE SETEMBRO DE 2026
-      https://www.in.gov.br/web/dou/-/portarias-pgj-de-10-de-setembro-de-2026-732363510
-    - [2026-09-17] (publicacao, forte) PORTARIA MRE Nº 689, DE 16 DE SETEMBRO DE 2026
-      https://www.in.gov.br/web/dou/-/portaria-mre-n-689-de-16-de-setembro-de-2026-732326298
-    - [2026-09-17] (publicacao, revisar) PORTARIA SEFIC/MINC Nº 616, DE 16 DE SETEMBRO DE 2026
-      https://www.in.gov.br/web/dou/-/portaria-sefic/minc-n-616-de-16-de-setembro-de-2026-732307581
-    - [2026-09-17] (publicacao, revisar) extrato de acordo
-      https://www.in.gov.br/web/dou/-/extrato-de-acordo-732271066
-    - [2026-09-17] (publicacao, revisar) AVISO DE LICITAÇÃO
-      https://www.in.gov.br/web/dou/-/aviso-de-licitacao-732207899
-    - [2026-09-16] (publicacao, revisar) PORTARIA CJF nº 600, DE 10 DE setembro DE 2026
-      https://www.in.gov.br/web/dou/-/portaria-cjf-n-600-de-10-de-setembro-de-2026-732127850
-    - [2026-09-16] (publicacao, forte) DESPACHO
-      https://www.in.gov.br/web/dou/-/despacho-732103379
-    - [2026-09-16] (publicacao, revisar) EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA
-      https://www.in.gov.br/web/dou/-/extrato-de-acordo-de-cooperacao-tecnica-732073254
-    - [2026-09-16] (publicacao, forte) PORTARIA Nº 5.827/IFSP, DE 15 DE SETEMBRO DE 2026
-      https://www.in.gov.br/web/dou/-/portaria-n-5.827/ifsp-de-15-de-setembro-de-2026-732066376
-    - [2026-09-16] (publicacao, forte) PORTARIA Nº 5.825/IFSP, DE 15 DE SETEMBRO DE 2026
-      https://www.in.gov.br/web/dou/-/portaria-n-5.825/ifsp-de-15-de-setembro-de-2026-732046805
-    ... (+92 itens)
+  status: falha · duração 19.0s
+  itens consultados: 0 · relevantes: 0 · descartados (tema): 0
+  canais ok: —
+  canais com falha: busca por tema (7 dias)
+  erro: busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=30-11-2026&publishTo=07-12-2026 (HTTP 502); nenhum canal respondeu — busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22
 [planalto] Planalto — Presidência da República
-  status: ok · duração 43.9s
-  itens consultados: 68 · relevantes: 11 · descartados (tema): 24
-  canais ok: atos do Poder Legislativo (leis, vetos), atos da Presidência (decretos, MPs), notícias do Planalto (RSS oficial), notícias do Planalto (página oficial)
-    - [2026-09-15] (lei, forte) LEI Nº 15.504, DE 15 DE SETEMBRO DE 2026
-      https://www.in.gov.br/web/dou/-/lei-n-15.504-de-15-de-setembro-de-2026-731892072
-    - [2026-08-07] (lei, forte) LEI Nº 15.487, DE 6 DE AGOSTO DE 2026
-      https://www.in.gov.br/web/dou/-/lei-n-15.487-de-6-de-agosto-de-2026-724081324
-    - [2026-09-14] (lei, forte) LEI Nº 15.503, DE 14 DE SETEMBRO DE 2026
-      https://www.in.gov.br/web/dou/-/lei-n-15.503-de-14-de-setembro-de-2026-731640068
-    - [2026-08-06] (lei, forte) LEI Nº 15.485, DE 5 DE AGOSTO DE 2026
-      https://www.in.gov.br/web/dou/-/lei-n-15.485-de-5-de-agosto-de-2026-723789887
-    - [2026-07-30] (lei, forte) LEI Nº 15.479, DE 29 DE JULHO DE 2026
-      https://www.in.gov.br/web/dou/-/lei-n-15.479-de-29-de-julho-de-2026-722121785
-    - [2026-07-24] (lei, forte) LEI Nº 15.474, DE 23 DE JULHO DE 2026
-      https://www.in.gov.br/web/dou/-/lei-n-15.474-de-23-de-julho-de-2026-722990031
-    - [2026-09-10] (lei, forte) LEI Nº 15.502, DE 10 DE SETEMBRO DE 2026
-      https://www.in.gov.br/web/dou/-/lei-n-15.502-de-10-de-setembro-de-2026-730982911
-    - [2026-08-06] (decreto, forte) DESPACHO DO PRESIDENTE DA REPÚBLICA
-      https://www.in.gov.br/web/dou/-/despacho-do-presidente-da-republica-723734376
-    - [2026-07-11] (noticia, revisar) Visita presidencial ao Instituto Mauá de Tecnologia, em São Caetano do Sul (SP)
-      https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/visita-presidencial-ao-instituto-maua-de-tecnologia-em-sao-caetano-do-sul-sp
+  status: parcial · duração 44.9s
+  itens consultados: 60 · relevantes: 2 · descartados (tema): 58
+  canais ok: notícias do Planalto (RSS oficial), notícias do Planalto (página oficial)
+  canais com falha: atos do Poder Legislativo (leis, vetos), atos da Presidência (decretos, MPs)
+  erro: atos do Poder Legislativo (leis, vetos): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=08-09-2026&publishTo=07-12-2026&orgPrin=Atos%20do%20Poder%20Legislativo (HTTP 502); atos da Presidência (decretos, MPs): HTML indisponível: https://www.in.gov.br/consulta/-/buscar
     - [2026-08-18] (noticia, forte) Visita presidencial ao Parque Tecnológico de Macaíba e anúncios relativos aos supercomputadores e soberania di
       https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/visita-presidencial-ao-parque-tecnologico-de-macaiba-e-anuncios-relativos-aos-supercomputadores-e-soberania-digital
-    ... (+1 itens)
+    - [2026-07-23] (noticia, revisar) Presidente da República participa de encontro com lideranças do sistema de ciência e tecnologia no Brasil
+      https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/presidente-da-republica-participa-de-encontro-com-liderancas-do-sistema-de-ciencia-e-tecnologia-no-brasil
 [mcti] MCTI — Ministério da Ciência, Tecnologia e Inovação
-  status: ok · duração 20.6s
-  itens consultados: 103 · relevantes: 34 · descartados (tema): 33
-  canais ok: atos do MCTI por tema (DOU), notícias institucionais, planos, programas e políticas
-  canais com falha: portarias publicadas
-  erro: portarias publicadas: listagem sem itens reconhecíveis (157956 bytes): https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/portarias
-    - [2026-09-14] (portaria, forte) DESPACHO DE 11 DE SETEMBRO DE 2026
-      https://www.in.gov.br/web/dou/-/despacho-de-11-de-setembro-de-2026-731457497
-    - [2026-09-14] (portaria, forte) DESPACHO DE 10 DE SETEMBRO DE 2026
-      https://www.in.gov.br/web/dou/-/despacho-de-10-de-setembro-de-2026-731410875
-    - [2026-09-09] (portaria, revisar) DESPACHO DE 4 DE SETEMBRO DE 2026
-      https://www.in.gov.br/web/dou/-/despacho-de-4-de-setembro-de-2026-730752779
-    - [2026-09-08] (portaria, revisar) EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA
-      https://www.in.gov.br/web/dou/-/extrato-de-acordo-de-cooperacao-tecnica-730456843
-    - [2026-09-08] (portaria, forte) EXTRATO DE TERMO ADITIVO
-      https://www.in.gov.br/web/dou/-/extrato-de-termo-aditivo-730450194
-    - [2026-09-03] (portaria, forte) AVISO DE CHAMADA PÚBLICA MCTI/CNPQ/ANR Nº 32/2026
-      https://www.in.gov.br/web/dou/-/aviso-de-chamada-publica-mcti/cnpq/anr-n-32/2026-729875159
-    - [2026-09-02] (portaria, revisar) DESPACHO DE 31 DE AGOSTO DE 2026
-      https://www.in.gov.br/web/dou/-/despacho-de-31-de-agosto-de-2026-729462005
-    - [2026-08-26] (portaria, forte) RESULTADO DE JULGAMENTO
-      https://www.in.gov.br/web/dou/-/resultado-de-julgamento-727821785
-    - [2026-08-20] (portaria, forte) DESPACHO DE 18 DE AGOSTO DE 2026
-      https://www.in.gov.br/web/dou/-/despacho-de-18-de-agosto-de-2026-726686638
-    - [2026-08-20] (portaria, revisar) DESPACHO DE 14 DE AGOSTO DE 2026
-      https://www.in.gov.br/web/dou/-/despacho-de-14-de-agosto-de-2026-726678071
-    ... (+24 itens)
+  status: parcial · duração 25.2s
+  itens consultados: 79 · relevantes: 32 · descartados (tema): 37
+  canais ok: notícias institucionais, planos, programas e políticas
+  canais com falha: atos do MCTI por tema (DOU), portarias publicadas
+  erro: atos do MCTI por tema (DOU): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=07-11-2026&publishTo=07-12-2026&orgPrin=Minist%C3%A9rio%20da%20Ci%C3%AAncia%2C%20Tecnologia%20e%20Inova%C3%A7%C3%A3o (HTTP 502); portarias publicadas: listagem sem itens reconhecíveis (184970
+    - [2026-12-05] (noticia, forte) MCTI inaugura infraestrutura de fortalecimento de cibersegurança de instituições de ensino no Piauí
+      https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-inaugura-infraestrutura-de-fortalecimento-de-ciberseguranca-de-instituicoes-de-ensino-no-piaui
+    - [2026-12-03] (noticia, forte) MCTI investe R$ 616 milhões em pesquisa e inovação na Bahia
+      https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-investe-r-616-milhoes-em-pesquisa-e-inovacao-na-bahia
+    - [2026-12-02] (noticia, revisar) Brasil se destaca em fórum científico e prêmio de inovação do Brics, na Índia
+      https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-se-destaca-em-forum-cientifico-e-premio-de-inovacao-do-brics-na-india
+    - [2026-12-02] (noticia, forte) Cid Manso de Mello Vianna assume direção do LNCC com foco na formação de especialistas e na inteligência artif
+      https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/cid-manso-de-mello-vianna-assume-direcao-do-lncc-com-foco-na-formacao-de-especialistas-e-na-inteligencia-artificial
+    - [2026-12-01] (noticia, forte) Brasil e China fortalecem cooperação industrial e tecnológica em reunião no MCTI
+      https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-e-china-fortalecem-cooperacao-industrial-e-tecnologica-em-reuniao-no-mcti
+    - [2026-12-01] (noticia, forte) Brasil assume presidência de conferência ministerial sobre transformação digital na América Latina e no Caribe
+      https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-assume-presidencia-de-conferencia-ministerial-sobre-transformacao-digital-na-america-latina-e-no-caribe
+    - [2026-11-28] (noticia, revisar) Com um Universo inteiro no Sertão, investimentos em ciência ampliam protagonismo científico da Paraíba
+      https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/com-um-universo-inteiro-no-sertao-investimentos-em-ciencia-ampliam-protagonismo-cientifico-da-paraiba
+    - [2026-11-28] (noticia, revisar) Existe pé de pão?: como a curiosidade infantil se tornou projeto de popularização da ciência
+      https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/existe-pe-de-pao-como-a-curiosidade-infantil-se-tornou-projeto-de-popularizacao-da-ciencia
+    - [2026-11-27] (noticia, forte) Brasil fortalece cooperação internacional para enfrentar desafios da informação
+      https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/brasil-fortalece-cooperacao-internacional-para-enfrentar-desafios-da-informacao
+    - [2026-11-27] (noticia, revisar) MCTI integra pacto de 8 anos pela agricultura familiar
+      https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/mcti-integra-pacto-de-8-anos-pela-agricultura-familiar
+    ... (+22 itens)
 
-relatório: out/fontes_reais.json · status global: OK
+relatório: out/fontes_reais.json · status global: PARCIAL

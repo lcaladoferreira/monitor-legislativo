@@ -1,23 +1,23 @@
 URL: https://www.gov.br/anpd/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=News+Item
 STATUS: 200 CT: application/json
-INFO: {"items_total": 91, "items_len": 50, "amostra_titulos": ["ECA Digital completa um ano e é marco na proteção de criança|", "Projeto Sandbox Regulatório de IA da ANPD é finalista de prê|", "ANPD abre inscrições para audiência e inicia consulta públic|"]}
+INFO: {"items_total": 761, "items_len": 50, "amostra_titulos": ["ANPD lidera iniciativas visando a cooperação ibero-americana|", "ANPD recebe visita técnica de encarregados de dados e gerent|", "ANPD instaura processo sancionador contra Governo do Paraná |"]}
 ---
 {
   "@id": "https://www.gov.br/anpd/@search?portal_type=News+Item", 
   "batching": {
     "@id": "https://www.gov.br/anpd/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=News+Item", 
     "first": "https://www.gov.br/anpd/@search?b_start=0&b_size=50&sort_on=effective&sort_order=descending&portal_type=News+Item", 
-    "last": "https://www.gov.br/anpd/@search?b_start=50&b_size=50&sort_on=effective&sort_order=descending&portal_type=News+Item", 
+    "last": "https://www.gov.br/anpd/@search?b_start=750&b_size=50&sort_on=effective&sort_order=descending&portal_type=News+Item", 
     "next": "https://www.gov.br/anpd/@search?b_start=50&b_size=50&sort_on=effective&sort_order=descending&portal_type=News+Item"
   }, 
   "items": [
     {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/eca-digital-completa-um-ano-e-e-marco-na-protecao-de-criancas-e-adolescentes-na-internet", 
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-lidera-iniciativas-visando-a-cooperacao-ibero-americana-em-reuniao-da-ripd-na-argentina", 
       "@type": "News Item", 
-      "description": "Lei abriu caminho para a ANPD regular e fiscalizar plataformas digitais para garantir seguran\u00e7a do p\u00fablico infantojuvenil na internet", 
-      "effective": "2026-09-16T23:27:59+00:00", 
+      "description": "\u00c0 frente da presid\u00eancia da Rede, Ag\u00eancia apresentou resultados do Sandbox de IA e compartilhou experi\u00eancia brasileira em acordo de adequa\u00e7\u00e3o com a Uni\u00e3o Europeia ", 
+      "effective": "2026-12-07T13:42:26+00:00", 
       "end": null, 
-      "getObjSize": "250.0 KB", 
+      "getObjSize": "737.4 KB", 
       "getRemoteUrl": null, 
       "head_title": null, 
       "image_field": "image", 
@@ -25,58 +25,225 @@ INFO: {"items_total": 91, "items_len": 50, "amostra_titulos": ["ECA Digital comp
         "image": [
           {
             "content-type": "image/jpeg", 
-            "download": "@@images/image-1501-69cfda174005140c79068152b43cffe3.jpeg", 
-            "filename": "imagem-mate\u0301ria_aniversa\u0301rio-eca-digital-JPG.jpg", 
-            "height": 501, 
+            "download": "@@images/image-4500-f820cfeaa9cfba6054824e0f12902edf.jpeg", 
+            "filename": "carrossel-Encontro-dos-GTs-da-RIPD-na-Argentina.jpg", 
+            "height": 1500, 
             "scales": {
               "great": {
-                "download": "@@images/image-1200-0753a428ed569eb703fa634906c6832b.jpeg", 
+                "download": "@@images/image-1200-ff93c6071545b9479eeec7846989e88a.jpeg", 
                 "height": 400, 
                 "width": 1200
               }, 
+              "huge": {
+                "download": "@@images/image-1600-50ab6a21d8bfdd3988f6b736009174bd.jpeg", 
+                "height": 533, 
+                "width": 1600
+              }, 
               "icon": {
-                "download": "@@images/image-32-be9327dfbddaa706d10d34f59b9b7feb.jpeg", 
+                "download": "@@images/image-32-421c1b930f3d4b27ce7d1cb0ad8e55f7.jpeg", 
                 "height": 10, 
                 "width": 32
               }, 
               "large": {
-                "download": "@@images/image-800-fc7defe0e90056314901954eae9fb9b2.jpeg", 
+                "download": "@@images/image-800-6187b6d9d8af0f8d448f5a6d61dc8aac.jpeg", 
+                "height": 266, 
+                "width": 800
+              }, 
+              "larger": {
+                "download": "@@images/image-1000-1d2c722fe5d958dc2d2b8a780fb34da1.jpeg", 
+                "height": 333, 
+                "width": 1000
+              }, 
+              "mini": {
+                "download": "@@images/image-200-47e81808be5ed874722b7c3128f20766.jpeg", 
+                "height": 66, 
+                "width": 200
+              }, 
+              "preview": {
+                "download": "@@images/image-400-7a4ac2be35a73be273e4b8eb2bb04377.jpeg", 
+                "height": 133, 
+                "width": 400
+              }, 
+              "teaser": {
+                "download": "@@images/image-600-4359f92ba4b7c5fc9cbc5a5904b59ab1.jpeg", 
+                "height": 200, 
+                "width": 600
+              }, 
+              "thumb": {
+                "download": "@@images/image-128-cb1c6f56bf4903fa2fc68b7f6ce6af49.jpeg", 
+                "height": 42, 
+                "width": 128
+              }, 
+              "tile": {
+                "download": "@@images/image-64-6d2f0c59f60583f75dd09a38cf39b379.jpeg", 
+                "height": 21, 
+                "width": 64
+              }
+            }, 
+            "size": 755113, 
+            "width": 4500
+          }
+        ]
+      }, 
+      "mime_type": "text/plain", 
+      "nav_title": null, 
+      "review_state": "published", 
+      "start": null, 
+      "title": "ANPD lidera iniciativas visando a coopera\u00e7\u00e3o ibero-americana em reuni\u00e3o da RIPD na Argentina", 
+      "type_title": "Not\u00edcia"
+    }, 
+    {
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-recebe-visita-tecnica-de-encarregados-de-dados-e-gerentes-de-integridade-do-sebrae-1", 
+      "@type": "News Item", 
+      "description": "Na ocasi\u00e3o, gestores de quatro superintend\u00eancias da Ag\u00eancia e do Escrit\u00f3rio do Encarregado apresentaram compet\u00eancias, projetos, resultados e perspectivas para 2027  ", 
+      "effective": "2026-12-05T21:56:27+00:00", 
+      "end": null, 
+      "getObjSize": "832.2 KB", 
+      "getRemoteUrl": null, 
+      "head_title": null, 
+      "image_field": "image", 
+      "image_scales": {
+        "image": [
+          {
+            "content-type": "image/jpeg", 
+            "download": "@@images/image-4500-b5099ae07ce60f76462daf4635104a8c.jpeg", 
+            "filename": "carrossel-Visita-T\u00e9cnica-do-Sebrae-\u00e0-ANPD.jpg", 
+            "height": 1500, 
+            "scales": {
+              "great": {
+                "download": "@@images/image-1200-86b29614069063622313a66f4f0b3426.jpeg", 
+                "height": 400, 
+                "width": 1200
+              }, 
+              "huge": {
+                "download": "@@images/image-1600-c710f5a769baf5eef3a6319168f16e63.jpeg", 
+                "height": 533, 
+                "width": 1600
+              }, 
+              "icon": {
+                "download": "@@images/image-32-a27ea64c2c73976f8d1a417939c7a114.jpeg", 
+                "height": 10, 
+                "width": 32
+              }, 
+              "large": {
+                "download": "@@images/image-800-1e1735799405702c176b2f66e53126fd.jpeg", 
+                "height": 266, 
+                "width": 800
+              }, 
+              "larger": {
+                "download": "@@images/image-1000-66c9645263a51927565b74f48415113c.jpeg", 
+                "height": 333, 
+                "width": 1000
+              }, 
+              "mini": {
+                "download": "@@images/image-200-03e9b638ff0abadc7e54843c338ca769.jpeg", 
+                "height": 66, 
+                "width": 200
+              }, 
+              "preview": {
+                "download": "@@images/image-400-59e5e4e96cd961ec4725fe93d27fc2ab.jpeg", 
+                "height": 133, 
+                "width": 400
+              }, 
+              "teaser": {
+                "download": "@@images/image-600-08093855d90a64ccf587855c9c1c4fd5.jpeg", 
+                "height": 200, 
+                "width": 600
+              }, 
+              "thumb": {
+                "download": "@@images/image-128-26c6ea57bfd068e0daff3559b40f8dae.jpeg", 
+                "height": 42, 
+                "width": 128
+              }, 
+              "tile": {
+                "download": "@@images/image-64-6a83cf65babf51fcdc364f96cd704adc.jpeg", 
+                "height": 21, 
+                "width": 64
+              }
+            }, 
+            "size": 852148, 
+            "width": 4500
+          }
+        ]
+      }, 
+      "mime_type": "text/plain", 
+      "nav_title": null, 
+      "review_state": "published", 
+      "start": null, 
+      "title": "ANPD recebe visita t\u00e9cnica de encarregados de dados e gerentes de Integridade do Sebrae", 
+      "type_title": "Not\u00edcia"
+    }, 
+    {
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-instaura-processo-sancionador-contra-governo-do-parana-por-coleta-de-biometria-dos-estudantes", 
+      "@type": "News Item", 
+      "description": "Medida vem ap\u00f3s a Ag\u00eancia suspender a coleta de biometria por reconhecimento facial dos alunos de todas as escolas da rede p\u00fablica para registro de frequ\u00eancia escolar", 
+      "effective": "2026-12-03T16:57:51+00:00", 
+      "end": null, 
+      "getObjSize": "175.0 KB", 
+      "getRemoteUrl": null, 
+      "head_title": null, 
+      "image_field": "image", 
+      "image_scales": {
+        "image": [
+          {
+            "content-type": "image/jpeg", 
+            "download": "@@images/image-1600-116a74bd0f00a25dfd21e5ccb84abbee.jpeg", 
+            "filename": "WhatsApp Image 2026-12-03 at 13.52.50.jpeg", 
+            "height": 534, 
+            "scales": {
+              "great": {
+                "download": "@@images/image-1200-aa54bba1083ff1a483c973f260b933ac.jpeg", 
+                "height": 400, 
+                "width": 1200
+              }, 
+              "huge": {
+                "download": "@@images/image-1600-da45247a0129e23ced9401c9dde15cf6.jpeg", 
+                "height": 534, 
+                "width": 1600
+              }, 
+              "icon": {
+                "download": "@@images/image-32-b4d125613796d0d4214792ccb3396996.jpeg", 
+                "height": 10, 
+                "width": 32
+              }, 
+              "large": {
+                "download": "@@images/image-800-86fbbd82eae97a49c0501f2c6bf2a420.jpeg", 
                 "height": 267, 
                 "width": 800
               }, 
               "larger": {
-                "download": "@@images/image-1000-c2128c3de9b52fb98c9d7c5df778fef7.jpeg", 
+                "download": "@@images/image-1000-4f8f1e98c16f237ec8b5c0bb6dabf1a9.jpeg", 
                 "height": 333, 
                 "width": 1000
               }, 
               "mini": {
-                "download": "@@images/image-200-fb29c4d081906aba063b6ad7700e3205.jpeg", 
+                "download": "@@images/image-200-8ad87fa06e0299ee8e18a3b9fcd8b034.jpeg", 
                 "height": 66, 
                 "width": 200
               }, 
               "preview": {
-                "download": "@@images/image-400-0379b9c88ce314ad5a79f1b85233b78c.jpeg", 
+                "download": "@@images/image-400-27f818b89316069ce5f450ca918d86c3.jpeg", 
                 "height": 133, 
                 "width": 400
               }, 
               "teaser": {
-                "download": "@@images/image-600-658b2ed17dbf251653db00337017ea2c.jpeg", 
+                "download": "@@images/image-600-1d95788cfb065ed40c09c1ace08239d9.jpeg", 
                 "height": 200, 
                 "width": 600
               }, 
               "thumb": {
-                "download": "@@images/image-128-0edb96afab54fb56f0848e55e3a32206.jpeg", 
+                "download": "@@images/image-128-c731ae2a2217d8a1a3db8330da0b5cd6.jpeg", 
                 "height": 42, 
                 "width": 128
               }, 
               "tile": {
-                "download": "@@images/image-64-129dbba7a77c890619ea816943e7c5a2.jpeg", 
+                "download": "@@images/image-64-3ad5dbaa099da15fd27e92d43cbe30f6.jpeg", 
                 "height": 21, 
                 "width": 64
               }
             }, 
-            "size": 256026, 
-            "width": 1501
+            "size": 179248, 
+            "width": 1600
           }
         ]
       }, 
@@ -84,16 +251,16 @@ INFO: {"items_total": 91, "items_len": 50, "amostra_titulos": ["ECA Digital comp
       "nav_title": null, 
       "review_state": "published", 
       "start": null, 
-      "title": "ECA Digital completa um ano e \u00e9 marco na prote\u00e7\u00e3o de crian\u00e7as e adolescentes na internet", 
+      "title": "ANPD instaura processo sancionador contra Governo do Paran\u00e1 por coleta de biometria dos estudantes", 
       "type_title": "Not\u00edcia"
     }, 
     {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/projeto-sandbox-regulatorio-de-ia-da-anpd-e-finalista-de-premio-internacional", 
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-assina-contrato-com-cebraspe-primeiro-concurso", 
       "@type": "News Item", 
-      "description": "Iniciativa pioneira da Ag\u00eancia concorre na edi\u00e7\u00e3o 2026 do Global Privacy and Data Protection Awards e disputa tamb\u00e9m a categoria de voto popular ", 
-      "effective": "2026-09-16T12:19:53+00:00", 
+      "description": "A partir de agora, a comiss\u00e3o organizadora alinhar\u00e1 com a empresa a elabora\u00e7\u00e3o do edital e o cronograma com todas as fases do certame   ", 
+      "effective": "2026-12-01T18:34:00+00:00", 
       "end": null, 
-      "getObjSize": "926.7 KB", 
+      "getObjSize": "634.2 KB", 
       "getRemoteUrl": null, 
       "head_title": null, 
       "image_field": "image", 
@@ -101,63 +268,63 @@ INFO: {"items_total": 91, "items_len": 50, "amostra_titulos": ["ECA Digital comp
         "image": [
           {
             "content-type": "image/jpeg", 
-            "download": "@@images/image-8192-59aa441f0eee89475940867eef16b24f.jpeg", 
-            "filename": "carrossel-Finalistas-do-GPA---Projeto-Sandbox-.jpg", 
-            "height": 2731, 
+            "download": "@@images/image-2025-4ca40ce5220b2e38cf1deb9bd779bddc.jpeg", 
+            "filename": "carrossel-site.jpg", 
+            "height": 675, 
             "scales": {
               "great": {
-                "download": "@@images/image-1200-c6b9bd9479940632ebe13b6b7d7313a0.jpeg", 
+                "download": "@@images/image-1200-bb97266b25ad9218de1040a1ec462c3c.jpeg", 
                 "height": 400, 
                 "width": 1200
               }, 
               "huge": {
-                "download": "@@images/image-1600-e1eac617256286a0f4996980735de732.jpeg", 
+                "download": "@@images/image-1600-0cf8e9b8e111e8e0abb437c7ad5a0a3e.jpeg", 
                 "height": 533, 
                 "width": 1600
               }, 
               "icon": {
-                "download": "@@images/image-32-e6bfd219e5e5beec3577987cc4af71f9.jpeg", 
+                "download": "@@images/image-32-652d2dfa21081be6762c3c73beb21188.jpeg", 
                 "height": 10, 
                 "width": 32
               }, 
               "large": {
-                "download": "@@images/image-800-853f54ddd47c3a35ce83e360ae96d490.jpeg", 
+                "download": "@@images/image-800-eab78e67197a1fda4c5658b1c465be4f.jpeg", 
                 "height": 266, 
                 "width": 800
               }, 
               "larger": {
-                "download": "@@images/image-1000-ef05174939905c4f574f9296d7cd134f.jpeg", 
+                "download": "@@images/image-1000-3df855610b59570101eb8b276e96f9c9.jpeg", 
                 "height": 333, 
                 "width": 1000
               }, 
               "mini": {
-                "download": "@@images/image-200-9034c7e0e502825a76e1b604521f73cc.jpeg", 
+                "download": "@@images/image-200-8658099a23f7d3c73f085d68df6d4954.jpeg", 
                 "height": 66, 
                 "width": 200
               }, 
               "preview": {
-                "download": "@@images/image-400-8f8d03ff113aaf6e144985b5c3c7765c.jpeg", 
+                "download": "@@images/image-400-a1618109cf4fd2a688f685d047fe9427.jpeg", 
                 "height": 133, 
                 "width": 400
               }, 
               "teaser": {
-                "download": "@@images/image-600-eb7b0344fecd99d2911cb9833bbc6c5d.jpeg", 
+                "download": "@@images/image-600-f89988c95e8d5e1960798a6e6356069a.jpeg", 
                 "height": 200, 
                 "width": 600
               }, 
               "thumb": {
-                "download": "@@images/image-128-2d46997c6bb3fa4eea46a513e7ccdf35.jpeg", 
+                "download": "@@images/image-128-24cd1197dd8a25d884681a9e06a12b6a.jpeg", 
                 "height": 42, 
                 "width": 128
               }, 
               "tile": {
-                "download": "@@images/image-64-6f23a48e77babe8bdcaf08830130a4a6.jpeg", 
+                "download": "@@images/image-64-516e37723179dd126985f7176deab31b.jpeg", 
                 "height": 21, 
                 "width": 64
               }
             }, 
-            "size": 948933, 
-            "width": 8192
+            "size": 649453, 
+            "width": 2025
           }
         ]
       }, 
@@ -165,16 +332,16 @@ INFO: {"items_total": 91, "items_len": 50, "amostra_titulos": ["ECA Digital comp
       "nav_title": null, 
       "review_state": "published", 
       "start": null, 
-      "title": "Projeto Sandbox Regulat\u00f3rio de IA da ANPD \u00e9 finalista de pr\u00eamio internacional", 
+      "title": "ANPD assina contrato com Cebraspe e confirma banca como organizadora do 1\u00ba concurso da Ag\u00eancia", 
       "type_title": "Not\u00edcia"
     }, 
     {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-abre-audiencia-consulta-atualizacao-regulamento-fiscalizacao", 
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-debate-conceito-e-aplicacao-da-anonimizacao-durante-a-semana-dados-br-2026", 
       "@type": "News Item", 
-      "description": "As contribui\u00e7\u00f5es podem ser enviadas at\u00e9 26/10, enquanto as inscri\u00e7\u00f5es para a audi\u00eancia virtual do dia 24/09 podem ser feitas at\u00e9 18/09 ", 
-      "effective": "2026-09-09T11:17:00+00:00", 
+      "description": "Em apresenta\u00e7\u00e3o na Enap, a Ag\u00eancia abordou conceitos, t\u00e9cnicas e riscos de reidentifica\u00e7\u00e3o, destacando a import\u00e2ncia da anonimiza\u00e7\u00e3o para garantir a prote\u00e7\u00e3o da privacidade  ", 
+      "effective": "2026-11-27T20:55:51+00:00", 
       "end": null, 
-      "getObjSize": "732.6 KB", 
+      "getObjSize": "848.7 KB", 
       "getRemoteUrl": null, 
       "head_title": null, 
       "image_field": "image", 
@@ -182,62 +349,62 @@ INFO: {"items_total": 91, "items_len": 50, "amostra_titulos": ["ECA Digital comp
         "image": [
           {
             "content-type": "image/jpeg", 
-            "download": "@@images/image-4500-725eb30a1d167ca6e139daafb284b3d6.jpeg", 
-            "filename": "carrossel-CP---Revis\u00e3o-do-Regulamento-de-Fiscaliza\u00e7\u00e3o.jpg", 
+            "download": "@@images/image-4500-be7e3fa50d5395d82e2f64a1ca38af51.jpeg", 
+            "filename": "carrossel-Palestra-Anonimiza\u00e7\u00e3o-de-Dados---Semana-de-Dados-CGU.jpg", 
             "height": 1500, 
             "scales": {
               "great": {
-                "download": "@@images/image-1200-bc3150f50a806d0a59a25087a785d783.jpeg", 
+                "download": "@@images/image-1200-44aa87a2d471c49adcfa88fdc65eb364.jpeg", 
                 "height": 400, 
                 "width": 1200
               }, 
               "huge": {
-                "download": "@@images/image-1600-db61796b4f4952092fec39fdd8572985.jpeg", 
+                "download": "@@images/image-1600-e7e1cec63665ac7ead122aeb1d8766d7.jpeg", 
                 "height": 533, 
                 "width": 1600
               }, 
               "icon": {
-                "download": "@@images/image-32-d31fba601d2919e8501a6db9edfd6134.jpeg", 
+                "download": "@@images/image-32-43df2138b470898192eedd915a9c4db1.jpeg", 
                 "height": 10, 
                 "width": 32
               }, 
               "large": {
-                "download": "@@images/image-800-4724206eeacae5f0a8edba7ce0e3c972.jpeg", 
+                "download": "@@images/image-800-13226cea7ac05b585d501df8c89b5595.jpeg", 
                 "height": 266, 
                 "width": 800
               }, 
               "larger": {
-                "download": "@@images/image-1000-a9099e47dc5246b7d9711bc071e6fe1e.jpeg", 
+                "download": "@@images/image-1000-8e5d04b600b0ce06b2b94daee6b73051.jpeg", 
                 "height": 333, 
                 "width": 1000
               }, 
               "mini": {
-                "download": "@@images/image-200-b0586d3650e03df010e025d5b497230c.jpeg", 
+                "download": "@@images/image-200-e9591929e704cf0dabf5a3f6a79d094f.jpeg", 
                 "height": 66, 
                 "width": 200
               }, 
               "preview": {
-                "download": "@@images/image-400-5c10e519f7738b8d6ac627b69a8b90cf.jpeg", 
+                "download": "@@images/image-400-1e967f2e955b2112ed531766b507f995.jpeg", 
                 "height": 133, 
                 "width": 400
               }, 
               "teaser": {
-                "download": "@@images/image-600-7fa1ac84d74e34f9825e13b628104f2f.jpeg", 
+                "download": "@@images/image-600-056c367a94cbb8ada2c0fb4e65be3d14.jpeg", 
                 "height": 200, 
                 "width": 600
               }, 
               "thumb": {
-                "download": "@@images/image-128-60ace281e23289f75f050387659954dd.jpeg", 
+                "download": "@@images/image-128-33c4a9e939a5667b7d2dcdfbea483870.jpeg", 
                 "height": 42, 
                 "width": 128
               }, 
               "tile": {
-                "download": "@@images/image-64-149c2e3b47c37967bbb59e6ed781f6ca.jpeg", 
+                "download": "@@images/image-64-ba518e6acdd329655b78d4117d3e2bbe.jpeg", 
                 "height": 21, 
                 "width": 64
               }
             }, 
-            "size": 750210, 
+            "size": 869064, 
             "width": 4500
           }
         ]
@@ -246,16 +413,16 @@ INFO: {"items_total": 91, "items_len": 50, "amostra_titulos": ["ECA Digital comp
       "nav_title": null, 
       "review_state": "published", 
       "start": null, 
-      "title": "ANPD abre inscri\u00e7\u00f5es para audi\u00eancia e inicia consulta p\u00fablica para atualiza\u00e7\u00e3o de Regulamento de Fiscaliza\u00e7\u00e3o", 
+      "title": "ANPD debate conceito e aplica\u00e7\u00e3o da anonimiza\u00e7\u00e3o durante a Semana Dados BR 2026", 
       "type_title": "Not\u00edcia"
     }, 
     {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-abre-ts-agenda-regulatoria-e-avaliacao-de-resultado-regulatorio", 
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-e-reguladores-de-outros-11-paises-firmam-compromisso-contra-abuso-sexual-infantil-e-imagens-intimas-geradas-por-ia", 
       "@type": "News Item", 
-      "description": "As contribui\u00e7\u00f5es podem ser enviadas at\u00e9 16/10 e ajudar\u00e3o a orientar a atua\u00e7\u00e3o da Ag\u00eancia em temas como prote\u00e7\u00e3o de crian\u00e7as e adolescentes, IA, biometria e direitos dos titulares de dados ", 
-      "effective": "2026-09-01T11:06:00+00:00", 
+      "description": "Posicionamento conjunto aprovado pela Rede GOSRN defende maior responsabiliza\u00e7\u00e3o das empresas de tecnologia e a\u00e7\u00e3o coordenada entre autoridades  ", 
+      "effective": "2026-11-26T11:28:41+00:00", 
       "end": null, 
-      "getObjSize": "524.4 KB", 
+      "getObjSize": "207.8 KB", 
       "getRemoteUrl": null, 
       "head_title": null, 
       "image_field": "image", 
@@ -263,62 +430,219 @@ INFO: {"items_total": 91, "items_len": 50, "amostra_titulos": ["ECA Digital comp
         "image": [
           {
             "content-type": "image/jpeg", 
-            "download": "@@images/image-4500-9bf6078059557b57c5e0ebb4d285c812.jpeg", 
-            "filename": "carrossel-ts-agenda-regulatoria-e-avalia\u00e7\u00e3o-2027-28-30.jpg", 
-            "height": 1500, 
+            "download": "@@images/image-1600-a806983be4192a6d6915dd53e9ab3be1.jpeg", 
+            "filename": "WhatsApp Image 2026-11-26 at 09.54.35.jpeg", 
+            "height": 533, 
             "scales": {
               "great": {
-                "download": "@@images/image-1200-436036f0f4156a14fbf2c5e0dd9bf21a.jpeg", 
-                "height": 400, 
+                "download": "@@images/image-1200-7c566361c0fbebb33da8c2a1552c1ff0.jpeg", 
+                "height": 399, 
                 "width": 1200
               }, 
               "huge": {
-                "download": "@@images/image-1600-eec617f3b77f0b12595494bc99f59d8a.jpeg", 
+                "download": "@@images/image-1600-c06738c85b38f98db8be7e8e6d203281.jpeg", 
                 "height": 533, 
                 "width": 1600
               }, 
               "icon": {
-                "download": "@@images/image-32-55fed542fb2c5765d36ab22081daa40b.jpeg", 
+                "download": "@@images/image-32-7a016f153b0463b99c19fd9c9804d13f.jpeg", 
                 "height": 10, 
                 "width": 32
               }, 
               "large": {
-                "download": "@@images/image-800-8b673ff105846cc17556ac611ef128d6.jpeg", 
+                "download": "@@images/image-800-d4072450351a1f5e39bd789b815b1045.jpeg", 
                 "height": 266, 
                 "width": 800
               }, 
               "larger": {
-                "download": "@@images/image-1000-4eeb4b46f2ae099c8ece0b68d0229df2.jpeg", 
+                "download": "@@images/image-1000-e01f234609806d246f3aa30c50663cc4.jpeg", 
                 "height": 333, 
                 "width": 1000
               }, 
               "mini": {
-                "download": "@@images/image-200-4fee462f2bff2204bcbe04458968be77.jpeg", 
+                "download": "@@images/image-200-0d66215c2c0d3a56891f70f15f098c22.jpeg", 
                 "height": 66, 
                 "width": 200
               }, 
               "preview": {
-                "download": "@@images/image-400-452e8f1121aa3ff8cdfd059b2918e422.jpeg", 
+                "download": "@@images/image-400-ec54a861dbfeb7419310fac01e804a89.jpeg", 
                 "height": 133, 
                 "width": 400
               }, 
               "teaser": {
-                "download": "@@images/image-600-b8b61d141a24ce0ac103baace9af9b66.jpeg", 
-                "height": 200, 
+                "download": "@@images/image-600-2231e80bfee906ae3d5170477e3920ac.jpeg", 
+                "height": 199, 
                 "width": 600
               }, 
               "thumb": {
-                "download": "@@images/image-128-435177fed92dd22fc0e4ff70f12a5d02.jpeg", 
+                "download": "@@images/image-128-3f8428d19c5bbb82f8b449f5be22ab61.jpeg", 
                 "height": 42, 
                 "width": 128
               }, 
               "tile": {
-                "download": "@@images/image-64-005f77e673a1f119dd5e0bd82bb5e63b.jpeg", 
+                "download": "@@images/image-64-c691177effb6bb33cdfa8bc46af7c813.jpeg", 
                 "height": 21, 
                 "width": 64
               }
             }, 
-            "size": 536954, 
+            "size": 212817, 
+            "width": 1600
+          }
+        ]
+      }, 
+      "mime_type": "text/plain", 
+      "nav_title": null, 
+      "review_state": "published", 
+      "start": null, 
+      "title": "ANPD e reguladores de outros 11 pa\u00edses firmam compromisso contra abuso sexual infantil e imagens \u00edntimas geradas por IA", 
+      "type_title": "Not\u00edcia"
+    }, 
+    {
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-e-cgu-lancam-guia-orientativo-sobre-a-lei-de-acesso-a-informacao-e-a-protecao-de-dados-pessoais", 
+      "@type": "News Item", 
+      "description": "Documento orienta \u00f3rg\u00e3os e entidades do poder executivo federal a aplicar, de forma conjunta, a LAI e a LGPD ", 
+      "effective": "2026-11-25T11:44:51+00:00", 
+      "end": null, 
+      "getObjSize": "120.1 KB", 
+      "getRemoteUrl": null, 
+      "head_title": null, 
+      "image_field": "image", 
+      "image_scales": {
+        "image": [
+          {
+            "content-type": "image/png", 
+            "download": "@@images/image-1506-21a9a468eefd777b85cf376feb7e481c.png", 
+            "filename": "guia-lai_carrossel-site.png", 
+            "height": 506, 
+            "scales": {
+              "great": {
+                "download": "@@images/image-1200-2e7f27d0619045f91108b3d053b5be33.png", 
+                "height": 403, 
+                "width": 1200
+              }, 
+              "icon": {
+                "download": "@@images/image-32-b712b7f1923b4651443bc8a203d47ed0.png", 
+                "height": 10, 
+                "width": 32
+              }, 
+              "large": {
+                "download": "@@images/image-800-65519b46bb5cb7c929382e7c54b7c98e.png", 
+                "height": 268, 
+                "width": 800
+              }, 
+              "larger": {
+                "download": "@@images/image-1000-b64dc1fabac05b7611d477c94406bdfd.png", 
+                "height": 335, 
+                "width": 1000
+              }, 
+              "mini": {
+                "download": "@@images/image-200-73410ce1aaddd0ea42ddf539ea94c8e5.png", 
+                "height": 67, 
+                "width": 200
+              }, 
+              "preview": {
+                "download": "@@images/image-400-c1e03c3f04ba0a3ebcea91986aa315fc.png", 
+                "height": 134, 
+                "width": 400
+              }, 
+              "teaser": {
+                "download": "@@images/image-600-fc39768a5d4591d5848f25a59e791ebf.png", 
+                "height": 201, 
+                "width": 600
+              }, 
+              "thumb": {
+                "download": "@@images/image-128-1e6e360bc1bddaaf0d177d36e64ea2e8.png", 
+                "height": 43, 
+                "width": 128
+              }, 
+              "tile": {
+                "download": "@@images/image-64-f54f3aa7205b883cc9776e894fa4b197.png", 
+                "height": 21, 
+                "width": 64
+              }
+            }, 
+            "size": 122937, 
+            "width": 1506
+          }
+        ]
+      }, 
+      "mime_type": "text/plain", 
+      "nav_title": null, 
+      "review_state": "published", 
+      "start": null, 
+      "title": "ANPD e CGU lan\u00e7am guia orientativo sobre a Lei de Acesso \u00e0 Informa\u00e7\u00e3o e a Prote\u00e7\u00e3o de Dados Pessoais", 
+      "type_title": "Not\u00edcia"
+    }, 
+    {
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-e-eleita-para-vice-presidencia-da-rede-global-de-reguladores-de-seguranca-no-ambiente-digital", 
+      "@type": "News Item", 
+      "description": "Reuni\u00e3o anual da Global Online Safety Regulators Network (GOSRN) acontece em Sydney, na Austr\u00e1lia. Ag\u00eancia levar\u00e1 experi\u00eancia do ECA Digital para membros da rede    ", 
+      "effective": "2026-11-25T11:32:29+00:00", 
+      "end": null, 
+      "getObjSize": "886.8 KB", 
+      "getRemoteUrl": null, 
+      "head_title": null, 
+      "image_field": "image", 
+      "image_scales": {
+        "image": [
+          {
+            "content-type": "image/jpeg", 
+            "download": "@@images/image-4500-eefe90bbf4c15c5e1b405388478395f1.jpeg", 
+            "filename": "carrossel-REUNI\u00c3O-DA-GOSRN---DIRETOR-IAG\u00ca---AUSTR\u00c1LIA.jpg", 
+            "height": 1500, 
+            "scales": {
+              "great": {
+                "download": "@@images/image-1200-7150c237accbaa6da49d804b312d1129.jpeg", 
+                "height": 400, 
+                "width": 1200
+              }, 
+              "huge": {
+                "download": "@@images/image-1600-65a44c3d0f02133f4461338aa8f0cc3d.jpeg", 
+                "height": 533, 
+                "width": 1600
+              }, 
+              "icon": {
+                "download": "@@images/image-32-3079b20f148d17059bbb177183a17eb7.jpeg", 
+                "height": 10, 
+                "width": 32
+              }, 
+              "large": {
+                "download": "@@images/image-800-a626139ec5ad22628a3c029871bf91f1.jpeg", 
+                "height": 266, 
+                "width": 800
+              }, 
+              "larger": {
+                "download": "@@images/image-1000-7f733e167950ab7b58182fd1e4e6588a.jpeg", 
+                "height": 333, 
+                "width": 1000
+              }, 
+              "mini": {
+                "download": "@@images/image-200-02f5e06592322aca6a7ef743c6f3a27d.jpeg", 
+                "height": 66, 
+                "width": 200
+              }, 
+              "preview": {
+                "download": "@@images/image-400-d2f027cfb10bf175f6a9cad14bb3bd2c.jpeg", 
+                "height": 133, 
+                "width": 400
+              }, 
+              "teaser": {
+                "download": "@@images/image-600-3c31a9a27af3735af169bf0bd0bcf06f.jpeg", 
+                "height": 200, 
+                "width": 600
+              }, 
+              "thumb": {
+                "download": "@@images/image-128-e616c2f633e36fc6b9316aac27874704.jpeg", 
+                "height": 42, 
+                "width": 128
+              }, 
+              "tile": {
+                "download": "@@images/image-64-8cd106af96c2c6985ee6f47006b76432.jpeg", 
+                "height": 21, 
+                "width": 64
+              }
+            }, 
+            "size": 908075, 
             "width": 4500
           }
         ]
@@ -327,80 +651,75 @@ INFO: {"items_total": 91, "items_len": 50, "amostra_titulos": ["ECA Digital comp
       "nav_title": null, 
       "review_state": "published", 
       "start": null, 
-      "title": "ANPD abre tomadas de subs\u00eddios sobre pr\u00f3xima agenda regulat\u00f3ria e avalia\u00e7\u00e3o do resultado regulat\u00f3rio", 
+      "title": "ANPD \u00e9 eleita para vice-presid\u00eancia da rede global de reguladores de seguran\u00e7a no ambiente digital", 
       "type_title": "Not\u00edcia"
     }, 
     {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-multa-tiktok-em-r-153-7-milhoes-por-falhas-na-protecao-de-dados-de-criancas-e-adolescentes", 
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-traduz-para-o-ingles-guia-orientativo-e-radar-tecnologico", 
       "@type": "News Item", 
-      "description": "Rede social \u00e9 multada por viola\u00e7\u00f5es \u00e0 LGPD. ByteDance tamb\u00e9m se comprometeu com plano de conformidade para corre\u00e7\u00e3o das irregularidades e melhoria no tratamento de dados  ", 
-      "effective": "2026-08-25T09:00:14+00:00", 
+      "description": "Tradu\u00e7\u00f5es de documentos t\u00e9cnicos sobre o Estatuto e a IA buscam ampliar a transpar\u00eancia regulat\u00f3ria, fortalecer a coopera\u00e7\u00e3o internacional e facilitar o acesso \u00e0s orienta\u00e7\u00f5es brasileiras ", 
+      "effective": "2026-11-24T20:40:00+00:00", 
       "end": null, 
-      "getObjSize": "752.4 KB", 
+      "getObjSize": "556.1 KB", 
       "getRemoteUrl": null, 
       "head_title": null, 
       "image_field": "image", 
       "image_scales": {
         "image": [
           {
-            "content-type": "image/jpeg", 
-            "download": "@@images/image-4500-82c6efe7524218cd4bed0fc180e52945.jpeg", 
-            "filename": "carrossel_tiktok..jpg", 
-            "height": 1500, 
+            "content-type": "image/png", 
+            "download": "@@images/image-1500-bb2b62a2af4bcfc05a81de7cb8f14107.png", 
+            "filename": "post-publica\u00e7\u00f5es-v2_carrossel-site (1).png", 
+            "height": 500, 
             "scales": {
               "great": {
-                "download": "@@images/image-1200-91dc3d1a7dd3c8cd1a34ee64b994e8ff.jpeg", 
+                "download": "@@images/image-1200-bda521cd0c6d0962754e27fd73a8fab2.png", 
                 "height": 400, 
                 "width": 1200
               }, 
-              "huge": {
-                "download": "@@images/image-1600-8a2eeadb67fe3aa6db43d9c5de0746d3.jpeg", 
-                "height": 533, 
-                "width": 1600
-              }, 
               "icon": {
-                "download": "@@images/image-32-cecad719e0fba453bdf972774a0f5fdd.jpeg", 
+                "download": "@@images/image-32-337f019792c9faf1edb1096aadddb0d1.png", 
                 "height": 10, 
                 "width": 32
               }, 
               "large": {
-                "download": "@@images/image-800-966939df9996f91aafc0b39053acd3ce.jpeg", 
+                "download": "@@images/image-800-21b472d61c6dff69c67e5b796480575e.png", 
                 "height": 266, 
                 "width": 800
               }, 
               "larger": {
-                "download": "@@images/image-1000-a6f2a8d4e69bccb0cbdb619065f89676.jpeg", 
+                "download": "@@images/image-1000-6db7cc4a8629b94cc9c3248330b2432f.png", 
                 "height": 333, 
                 "width": 1000
               }, 
               "mini": {
-                "download": "@@images/image-200-b2db809531f71d43fe6ee69be5ee45da.jpeg", 
+                "download": "@@images/image-200-6bbb098fca2bf12d1b04f761f7f9d1ee.png", 
                 "height": 66, 
                 "width": 200
               }, 
               "preview": {
-                "download": "@@images/image-400-126de1c5d9bcff26892e0e7a785422fa.jpeg", 
+                "download": "@@images/image-400-e752e6e863653bbc28a362604150f044.png", 
                 "height": 133, 
                 "width": 400
               }, 
               "teaser": {
-                "download": "@@images/image-600-d92449b7eae815536fbbd2dd0641f663.jpeg", 
+                "download": "@@images/image-600-5fdb9a433ca858bce0b4e17491c23c65.png", 
                 "height": 200, 
                 "width": 600
               }, 
               "thumb": {
-                "download": "@@images/image-128-ceedd0d5996bc42f5effe75e934f9165.jpeg", 
+                "download": "@@images/image-128-b1389ab21b64b5ac23921b60e55e2f87.png", 
                 "height": 42, 
                 "width": 128
               }, 
               "tile": {
-                "download": "@@images/image-64-98e4ad4ae7febc7ba750226c9cb4393f.jpeg", 
+                "download": "@@images/image-64-f08382383342dd5234450a089b4c59cd.png", 
                 "height": 21, 
                 "width": 64
               }
             }, 
-            "size": 770459, 
-            "width": 4500
+            "size": 569483, 
+            "width": 1500
           }
         ]
       }, 
@@ -408,16 +727,16 @@ INFO: {"items_total": 91, "items_len": 50, "amostra_titulos": ["ECA Digital comp
       "nav_title": null, 
       "review_state": "published", 
       "start": null, 
-      "title": "ANPD multa TikTok em R$ 153,7 milh\u00f5es por falhas na prote\u00e7\u00e3o de dados de crian\u00e7as e adolescentes", 
+      "title": "ANPD traduz para ingl\u00eas o Guia de Fornecedores do ECA Digital e o Radar Tecnol\u00f3gico de Deepfakes", 
       "type_title": "Not\u00edcia"
     }, 
     {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-avalia-como-plataformas-digitais-atuam-para-prevenir-conteudos-criminosos-e-proteger-criancas-e-mulheres-na-internet", 
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-amplia-cooperacao-internacional-durante-a-48a-assembleia-global-de-privacidade-em-bruxelas", 
       "@type": "News Item", 
-      "description": "Monitoramento faz parte do planejamento anunciado pela Ag\u00eancia em junho, para avaliar a\u00e7\u00f5es para efetiva\u00e7\u00e3o da atualiza\u00e7\u00e3o do Marco Civil da Internet e do ECA Digital ", 
-      "effective": "2026-08-21T19:34:08+00:00", 
+      "description": "Delega\u00e7\u00e3o da Ag\u00eancia participou de debates sobre IA, interoperabilidade regulat\u00f3ria, reuni\u00f5es com autoridades e empresas de tecnologia, al\u00e9m de premia\u00e7\u00e3o internacional  ", 
+      "effective": "2026-11-23T21:52:45+00:00", 
       "end": null, 
-      "getObjSize": "954.2 KB", 
+      "getObjSize": "996.8 KB", 
       "getRemoteUrl": null, 
       "head_title": null, 
       "image_field": "image", 
@@ -425,323 +744,4 @@ INFO: {"items_total": 91, "items_len": 50, "amostra_titulos": ["ECA Digital comp
         "image": [
           {
             "content-type": "image/jpeg", 
-            "download": "@@images/image-8192-b65989fd8e44c4b83ea0194ed7c7cd22.jpeg", 
-            "filename": "carrossel-monitoramento-de-provedores-.jpg", 
-            "height": 2731, 
-            "scales": {
-              "great": {
-                "download": "@@images/image-1200-30380b31a13ab3c239c5e2b9489c417c.jpeg", 
-                "height": 400, 
-                "width": 1200
-              }, 
-              "huge": {
-                "download": "@@images/image-1600-c23f7fb6b13b1de66174bb560f1f4cae.jpeg", 
-                "height": 533, 
-                "width": 1600
-              }, 
-              "icon": {
-                "download": "@@images/image-32-9877b12359d0b07bc64b21e068c9eee2.jpeg", 
-                "height": 10, 
-                "width": 32
-              }, 
-              "large": {
-                "download": "@@images/image-800-7d00615c1bad505eac8d4e165e178d85.jpeg", 
-                "height": 266, 
-                "width": 800
-              }, 
-              "larger": {
-                "download": "@@images/image-1000-f8e426e89f39900616544e40a14653b4.jpeg", 
-                "height": 333, 
-                "width": 1000
-              }, 
-              "mini": {
-                "download": "@@images/image-200-7df845413a4013a979374fecf0888794.jpeg", 
-                "height": 66, 
-                "width": 200
-              }, 
-              "preview": {
-                "download": "@@images/image-400-b85dfa27ac8161828f54e9b7003cba09.jpeg", 
-                "height": 133, 
-                "width": 400
-              }, 
-              "teaser": {
-                "download": "@@images/image-600-d5feb2709ff72e74bf3a5159eea46d1f.jpeg", 
-                "height": 200, 
-                "width": 600
-              }, 
-              "thumb": {
-                "download": "@@images/image-128-114d3d834970036acb4c366958462ed2.jpeg", 
-                "height": 42, 
-                "width": 128
-              }, 
-              "tile": {
-                "download": "@@images/image-64-94f10dcb3d57b1859134af7386d75f38.jpeg", 
-                "height": 21, 
-                "width": 64
-              }
-            }, 
-            "size": 977134, 
-            "width": 8192
-          }
-        ]
-      }, 
-      "mime_type": "text/plain", 
-      "nav_title": null, 
-      "review_state": "published", 
-      "start": null, 
-      "title": "ANPD avalia como plataformas digitais atuam para prevenir conte\u00fados criminosos e proteger crian\u00e7as e mulheres na internet", 
-      "type_title": "Not\u00edcia"
-    }, 
-    {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-resultado-da-selecao-para-consultores-que-vao-elaborar-relatorios-em-protecao-de-dados", 
-      "@type": "News Item", 
-      "description": "Aprovados ser\u00e3o comunicados por e-mail, mas tamb\u00e9m podem acessar a p\u00e1gina do projeto e conferir o resultado  ", 
-      "effective": "2026-08-21T16:29:29+00:00", 
-      "end": null, 
-      "getObjSize": "551.5 KB", 
-      "getRemoteUrl": null, 
-      "head_title": null, 
-      "image_field": "image", 
-      "image_scales": {
-        "image": [
-          {
-            "content-type": "image/jpeg", 
-            "download": "@@images/image-4500-9d22f1861f83d8878fff20629cb3f404.jpeg", 
-            "filename": "carrossel-ANPD-e-PNUD.jpg", 
-            "height": 1500, 
-            "scales": {
-              "great": {
-                "download": "@@images/image-1200-a4bb5efcca3b699e2e18f8279a5a2bc7.jpeg", 
-                "height": 400, 
-                "width": 1200
-              }, 
-              "huge": {
-                "download": "@@images/image-1600-02b7a71a0c72532c4fd934741edd2cd5.jpeg", 
-                "height": 533, 
-                "width": 1600
-              }, 
-              "icon": {
-                "download": "@@images/image-32-6cd22d4ac5666692763358f9073e0d8f.jpeg", 
-                "height": 10, 
-                "width": 32
-              }, 
-              "large": {
-                "download": "@@images/image-800-bfec2cf104acf42c36416ae23b976c54.jpeg", 
-                "height": 266, 
-                "width": 800
-              }, 
-              "larger": {
-                "download": "@@images/image-1000-be02dbf2f7f0a7715e1f74a19d6b70cc.jpeg", 
-                "height": 333, 
-                "width": 1000
-              }, 
-              "mini": {
-                "download": "@@images/image-200-a5f95fecedde6ad3a21d3f44eabb8a3d.jpeg", 
-                "height": 66, 
-                "width": 200
-              }, 
-              "preview": {
-                "download": "@@images/image-400-0ca70e10390f67a98c93e1d9f4875a21.jpeg", 
-                "height": 133, 
-                "width": 400
-              }, 
-              "teaser": {
-                "download": "@@images/image-600-3ebe6dc04a18d8e401967e3ebed10f88.jpeg", 
-                "height": 200, 
-                "width": 600
-              }, 
-              "thumb": {
-                "download": "@@images/image-128-84e110d38f50527df837c55a533996f9.jpeg", 
-                "height": 42, 
-                "width": 128
-              }, 
-              "tile": {
-                "download": "@@images/image-64-5f3ba1fc64ce50d0cfc1f83a4c193649.jpeg", 
-                "height": 21, 
-                "width": 64
-              }
-            }, 
-            "size": 564750, 
-            "width": 4500
-          }
-        ]
-      }, 
-      "mime_type": "text/plain", 
-      "nav_title": null, 
-      "review_state": "published", 
-      "start": null, 
-      "title": "ANPD e PNUD divulgam resultado da sele\u00e7\u00e3o de consultores que v\u00e3o elaborar estudos sobre IA e prote\u00e7\u00e3o de dados", 
-      "type_title": "Not\u00edcia"
-    }, 
-    {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-metodologia-de-testagem-do-sandbox-regulatorio-em-inteligencia-artificial-e-protecao-de-dados", 
-      "@type": "News Item", 
-      "description": "Documento apresenta as diferentes fases de testes do projeto-piloto e tem o foco na produ\u00e7\u00e3o de evid\u00eancias na gest\u00e3o de riscos e no aprendizado regulat\u00f3rio ", 
-      "effective": "2026-08-19T21:20:16+00:00", 
-      "end": null, 
-      "getObjSize": "609.3 KB", 
-      "getRemoteUrl": null, 
-      "head_title": null, 
-      "image_field": "image", 
-      "image_scales": {
-        "image": [
-          {
-            "content-type": "image/jpeg", 
-            "download": "@@images/image-4500-f6be2b64b84efd76101b37dc34706c3a.jpeg", 
-            "filename": "carrossel_metodologia_sandbox.jpg", 
-            "height": 1500, 
-            "scales": {
-              "great": {
-                "download": "@@images/image-1200-24dee0b695f1cbd1f4d8932976c00c6b.jpeg", 
-                "height": 400, 
-                "width": 1200
-              }, 
-              "huge": {
-                "download": "@@images/image-1600-3efd30faf8518e386be9d4c63120a434.jpeg", 
-                "height": 533, 
-                "width": 1600
-              }, 
-              "icon": {
-                "download": "@@images/image-32-5afd27d947e3d4e934d986e13a34d40d.jpeg", 
-                "height": 10, 
-                "width": 32
-              }, 
-              "large": {
-                "download": "@@images/image-800-b7337b69a8a6ecd7aace899ec54d179e.jpeg", 
-                "height": 266, 
-                "width": 800
-              }, 
-              "larger": {
-                "download": "@@images/image-1000-0ad931cc57b5a36e34f438d69ebf760b.jpeg", 
-                "height": 333, 
-                "width": 1000
-              }, 
-              "mini": {
-                "download": "@@images/image-200-36bec65ddb5f3f6e956cc3c6d7c6ba9e.jpeg", 
-                "height": 66, 
-                "width": 200
-              }, 
-              "preview": {
-                "download": "@@images/image-400-91497165bf6d23502a0de378f1dc6172.jpeg", 
-                "height": 133, 
-                "width": 400
-              }, 
-              "teaser": {
-                "download": "@@images/image-600-dd1221b390cd0d2b8c401d5aa44a5000.jpeg", 
-                "height": 200, 
-                "width": 600
-              }, 
-              "thumb": {
-                "download": "@@images/image-128-f60cd3fbdb557771fe998ba158f7c9cb.jpeg", 
-                "height": 42, 
-                "width": 128
-              }, 
-              "tile": {
-                "download": "@@images/image-64-7c87458aadad1d06bccd7fac329060fa.jpeg", 
-                "height": 21, 
-                "width": 64
-              }
-            }, 
-            "size": 623909, 
-            "width": 4500
-          }
-        ]
-      }, 
-      "mime_type": "text/plain", 
-      "nav_title": null, 
-      "review_state": "published", 
-      "start": null, 
-      "title": "ANPD publica metodologia de testagem do Sandbox Regulat\u00f3rio em IA e Prote\u00e7\u00e3o de Dados", 
-      "type_title": "Not\u00edcia"
-    }, 
-    {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-relatorio-de-acompanhamento-e-execucao-da-agenda-regulatoria-no-1o-semestre-deste-ano", 
-      "@type": "News Item", 
-      "description": "Destaque ficou por conta das a\u00e7\u00f5es voltadas \u00e0 regulamenta\u00e7\u00e3o e implementa\u00e7\u00e3o do ECA Digital e do decreto que atualiza o Marco Civil da Internet", 
-      "effective": "2026-08-18T16:48:29+00:00", 
-      "end": null, 
-      "getObjSize": "495.8 KB", 
-      "getRemoteUrl": null, 
-      "head_title": null, 
-      "image_field": "image", 
-      "image_scales": {
-        "image": [
-          {
-            "content-type": "image/jpeg", 
-            "download": "@@images/image-4500-844bc90b3ae7cb9539c1cebaabaaf5e5.jpeg", 
-            "filename": "carrossel_agenda_regulatoria_primeiro_semestre_2026-AR-2025-2026.jpg", 
-            "height": 1500, 
-            "scales": {
-              "great": {
-                "download": "@@images/image-1200-10caf6714d21ee303567a3cc7a02f0f2.jpeg", 
-                "height": 400, 
-                "width": 1200
-              }, 
-              "huge": {
-                "download": "@@images/image-1600-7e03243618a6cc8280129b435d2ca216.jpeg", 
-                "height": 533, 
-                "width": 1600
-              }, 
-              "icon": {
-                "download": "@@images/image-32-4dcc896fe7ac8a40397f6a73fa566908.jpeg", 
-                "height": 10, 
-                "width": 32
-              }, 
-              "large": {
-                "download": "@@images/image-800-30ed461ba98a7a2a7a3c2d8485671fde.jpeg", 
-                "height": 266, 
-                "width": 800
-              }, 
-              "larger": {
-                "download": "@@images/image-1000-3b4d8d027f5687fe57d42b923b3d45ef.jpeg", 
-                "height": 333, 
-                "width": 1000
-              }, 
-              "mini": {
-                "download": "@@images/image-200-a4e55a68b5bd904253e405faf0808283.jpeg", 
-                "height": 66, 
-                "width": 200
-              }, 
-              "preview": {
-                "download": "@@images/image-400-5621ee43648cf777ebe994c0e10d384d.jpeg", 
-                "height": 133, 
-                "width": 400
-              }, 
-              "teaser": {
-                "download": "@@images/image-600-47ba7dc8d33193ec2952ea9b523fba11.jpeg", 
-                "height": 200, 
-                "width": 600
-              }, 
-              "thumb": {
-                "download": "@@images/image-128-176291b2bb88f4a54a05c27074193146.jpeg", 
-                "height": 42, 
-                "width": 128
-              }, 
-              "tile": {
-                "download": "@@images/image-64-1f979649614f49aba4cf1d4e7a50251a.jpeg", 
-                "height": 21, 
-                "width": 64
-              }
-            }, 
-            "size": 507658, 
-            "width": 4500
-          }
-        ]
-      }, 
-      "mime_type": "text/plain", 
-      "nav_title": null, 
-      "review_state": "published", 
-      "start": null, 
-      "title": "ANPD publica relat\u00f3rio de acompanhamento e execu\u00e7\u00e3o da agenda regulat\u00f3ria do 1\u00ba semestre deste ano", 
-      "type_title": "Not\u00edcia"
-    }, 
-    {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-realiza-consulta-multissetorial-sobre-sandbox-regulatorio-de-inteligencia-artificial", 
-      "@type": "News Item", 
-      "description": "O encontro reuniu especialistas de diferentes \u00e1reas para avaliar e contribuir com o desenvolvimento do projeto", 
-      "effective": "2026-08-14T22:30:31+00:00", 
-      "end": null, 
-      "getObjSize": "986.0 KB", 
-      "getRemoteUrl": null, 
-      "head_title": null, 
-      "image_field"
+            "download": "@@images/image-4500-687e44d027d4cb9d6fac6366f05916d9.j

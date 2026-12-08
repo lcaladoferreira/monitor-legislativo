@@ -1,6 +1,6 @@
 URL: https://www.gov.br/anpd/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Fpt-br%2Fassuntos%2Ffiscalizacao
 STATUS: 200 CT: application/json
-INFO: {"items_total": 121, "items_len": 50, "amostra_titulos": ["BancodadosPainelFISem03.07.2026.xlsx|", "DadosPainelFiscalizacao.xlsx|", "banner-mobile_fiscalização.png|"]}
+INFO: {"items_total": 118, "items_len": 50, "amostra_titulos": ["DadosPainelFiscalizacao_out26|", "banner-mobile_fiscalização.png|", "banner-desktop_fiscalização.png|"]}
 ---
 {
   "@id": "https://www.gov.br/anpd/@search?path=%2Fpt-br%2Fassuntos%2Ffiscalizacao", 
@@ -12,12 +12,12 @@ INFO: {"items_total": 121, "items_len": 50, "amostra_titulos": ["BancodadosPaine
   }, 
   "items": [
     {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/fiscalizacao/saiba-como_fiscalizamos/bancodadospainelfisem03-07-2026.xlsx", 
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/fiscalizacao/saiba-como_fiscalizamos/dadospainelfiscalizacao_out26.xlsx", 
       "@type": "File", 
       "description": "", 
-      "effective": "2026-09-10T18:24:41+00:00", 
+      "effective": "2026-10-14T17:06:56+00:00", 
       "end": null, 
-      "getObjSize": "50.7 KB", 
+      "getObjSize": "50.9 KB", 
       "getRemoteUrl": null, 
       "head_title": null, 
       "image_field": "", 
@@ -26,25 +26,7 @@ INFO: {"items_total": 121, "items_len": 50, "amostra_titulos": ["BancodadosPaine
       "nav_title": null, 
       "review_state": "published", 
       "start": null, 
-      "title": "BancodadosPainelFISem03.07.2026.xlsx", 
-      "type_title": "Arquivo"
-    }, 
-    {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/fiscalizacao/saiba-como_fiscalizamos/dadospainelfiscalizacao.xlsx", 
-      "@type": "File", 
-      "description": "Dados Painel Fiscaliza\u00e7\u00e3o set.26", 
-      "effective": "2026-09-03T14:26:41+00:00", 
-      "end": null, 
-      "getObjSize": "50.7 KB", 
-      "getRemoteUrl": null, 
-      "head_title": null, 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", 
-      "nav_title": null, 
-      "review_state": "published", 
-      "start": null, 
-      "title": "DadosPainelFiscalizacao.xlsx", 
+      "title": "DadosPainelFiscalizacao_out26", 
       "type_title": "Arquivo"
     }, 
     {
@@ -825,4 +807,25 @@ INFO: {"items_total": 121, "items_len": 50, "amostra_titulos": ["BancodadosPaine
       "image_scales": null, 
       "mime_type": "text/plain", 
       "nav_title": null, 
-      "review_state": "pu
+      "review_state": "published", 
+      "start": null, 
+      "title": "Arquivos Processos de Fiscaliza\u00e7\u00e3o Conclu\u00eddos", 
+      "type_title": "P\u00e1gina"
+    }, 
+    {
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/fiscalizacao/saiba-como_fiscalizamos/arquivos", 
+      "@type": "Document", 
+      "description": "", 
+      "effective": "2024-09-20T18:20:58+00:00", 
+      "end": null, 
+      "getObjSize": "0 KB", 
+      "getRemoteUrl": null, 
+      "head_title": null, 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "text/plain", 
+      "nav_title": null, 
+      "review_state": "published", 
+      "start": null, 
+      "title": "Arquivos", 
+      "type_title": "P\u00e1

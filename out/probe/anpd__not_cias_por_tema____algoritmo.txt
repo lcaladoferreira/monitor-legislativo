@@ -1,9 +1,167 @@
 URL: https://www.gov.br/anpd/++api++/@search?SearchableText=algoritmo&portal_type=News%20Item&b_size=20&sort_on=effective&sort_order=descending
 STATUS: 200 CT: application/json
-INFO: {"items_total": 0, "items_len": 0, "amostra_titulos": []}
+INFO: {"items_total": 2, "items_len": 2, "amostra_titulos": ["ANPD publica 3º Relatório Parcial de Monitoramento do Sandbo|", "Diretor-Presidente da ANPD defende papel da Autarquia na reg|"]}
 ---
 {
   "@id": "https://www.gov.br/anpd/@search?SearchableText=algoritmo&portal_type=News+Item", 
-  "items": [], 
-  "items_total": 0
+  "items": [
+    {
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-3o-relatorio-parcial-de-monitoramento-do-sandbox-regulatorio-em-ia", 
+      "@type": "News Item", 
+      "description": "Documento apresenta os resultados dos testes de seguran\u00e7a e prote\u00e7\u00e3o de dados de tr\u00eas solu\u00e7\u00f5es tecnol\u00f3gicas e os pr\u00f3ximos passos do projeto-piloto ", 
+      "effective": "2026-10-16T20:51:02+00:00", 
+      "end": null, 
+      "getObjSize": "609.3 KB", 
+      "getRemoteUrl": null, 
+      "head_title": null, 
+      "image_field": "image", 
+      "image_scales": {
+        "image": [
+          {
+            "content-type": "image/jpeg", 
+            "download": "@@images/image-4500-a3f2bfe93203ee9b4186a5443f6bc7aa.jpeg", 
+            "filename": "Banner sandbox.jpeg", 
+            "height": 1500, 
+            "scales": {
+              "great": {
+                "download": "@@images/image-1200-4d253e923dd313309bb4964fc887e6f7.jpeg", 
+                "height": 400, 
+                "width": 1200
+              }, 
+              "huge": {
+                "download": "@@images/image-1600-70fdfdb16cf458b8dcca22320bff5075.jpeg", 
+                "height": 533, 
+                "width": 1600
+              }, 
+              "icon": {
+                "download": "@@images/image-32-e379b91552bc30b6c464b01d2cecac7a.jpeg", 
+                "height": 10, 
+                "width": 32
+              }, 
+              "large": {
+                "download": "@@images/image-800-7a666807af8eb00d09d118b444c406c2.jpeg", 
+                "height": 266, 
+                "width": 800
+              }, 
+              "larger": {
+                "download": "@@images/image-1000-da9c5a234c4f85bb3ff5bbee300cb9d6.jpeg", 
+                "height": 333, 
+                "width": 1000
+              }, 
+              "mini": {
+                "download": "@@images/image-200-324de46b448934cca044a5951d557aa6.jpeg", 
+                "height": 66, 
+                "width": 200
+              }, 
+              "preview": {
+                "download": "@@images/image-400-9c8fbaad0fa49d8d24ee4671e6d9f714.jpeg", 
+                "height": 133, 
+                "width": 400
+              }, 
+              "teaser": {
+                "download": "@@images/image-600-ecbb204a93231d5b653213a99f772deb.jpeg", 
+                "height": 200, 
+                "width": 600
+              }, 
+              "thumb": {
+                "download": "@@images/image-128-dcb8ab225f14378684657989dcc769e6.jpeg", 
+                "height": 42, 
+                "width": 128
+              }, 
+              "tile": {
+                "download": "@@images/image-64-03a85c94545ca1d48706ac4e480eb361.jpeg", 
+                "height": 21, 
+                "width": 64
+              }
+            }, 
+            "size": 623909, 
+            "width": 4500
+          }
+        ]
+      }, 
+      "mime_type": "text/plain", 
+      "nav_title": null, 
+      "review_state": "published", 
+      "start": null, 
+      "title": "ANPD publica 3\u00ba Relat\u00f3rio Parcial de Monitoramento do Sandbox em IA e prote\u00e7\u00e3o de dados", 
+      "type_title": "Not\u00edcia"
+    }, 
+    {
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/diretor-presidente-da-anpd-defende-papel-da-autarquia-na-regulacao-e-na-governanca-da-inteligencia-artificial-em-evento-em-minas-gerais", 
+      "@type": "News Item", 
+      "description": "Em semin\u00e1rio sobre prote\u00e7\u00e3o de dados e intelig\u00eancia artificial, presidente da ANPD ressaltou a import\u00e2ncia de centralizar a atividade de regula\u00e7\u00e3o sobre o tema", 
+      "effective": "2023-08-10T16:01:00+00:00", 
+      "end": null, 
+      "getObjSize": "243.4 KB", 
+      "getRemoteUrl": null, 
+      "head_title": null, 
+      "image_field": "image", 
+      "image_scales": {
+        "image": [
+          {
+            "content-type": "image/jpeg", 
+            "download": "@@images/image-1501-7962667e353bba8909c185b242d51b0d.jpeg", 
+            "filename": "evento TCEMG.jpg", 
+            "height": 1101, 
+            "scales": {
+              "great": {
+                "download": "@@images/image-1200-9442bfb87206ed64f883e679e09e24f4.jpeg", 
+                "height": 880, 
+                "width": 1200
+              }, 
+              "icon": {
+                "download": "@@images/image-32-174a17964487a1d49582dda4f9ab522c.jpeg", 
+                "height": 23, 
+                "width": 32
+              }, 
+              "large": {
+                "download": "@@images/image-800-b97d8754c6eab9734617e6cede83ef13.jpeg", 
+                "height": 586, 
+                "width": 800
+              }, 
+              "larger": {
+                "download": "@@images/image-1000-dbcf09689203ebc6955800ffd2c0269c.jpeg", 
+                "height": 733, 
+                "width": 1000
+              }, 
+              "mini": {
+                "download": "@@images/image-200-bdbb9ffa1f1267cad96ef129be85dcf9.jpeg", 
+                "height": 146, 
+                "width": 200
+              }, 
+              "preview": {
+                "download": "@@images/image-400-278d014dd794a682c1bb0a55d9bea5c2.jpeg", 
+                "height": 293, 
+                "width": 400
+              }, 
+              "teaser": {
+                "download": "@@images/image-600-3014486d10078525b258f46725612a2b.jpeg", 
+                "height": 440, 
+                "width": 600
+              }, 
+              "thumb": {
+                "download": "@@images/image-128-cde77316717f023bd3cf72860d78a85e.jpeg", 
+                "height": 93, 
+                "width": 128
+              }, 
+              "tile": {
+                "download": "@@images/image-64-b59743c89169cb7235b6082f04fe94c6.jpeg", 
+                "height": 46, 
+                "width": 64
+              }
+            }, 
+            "size": 249220, 
+            "width": 1501
+          }
+        ]
+      }, 
+      "mime_type": "text/plain", 
+      "nav_title": null, 
+      "review_state": "published", 
+      "start": null, 
+      "title": "Diretor-Presidente da ANPD defende papel da Autarquia na regula\u00e7\u00e3o e na governan\u00e7a da intelig\u00eancia artificial", 
+      "type_title": "Not\u00edcia"
+    }
+  ], 
+  "items_total": 2
 }

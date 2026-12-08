@@ -1,13 +1,13 @@
 URL: https://www.gov.br/anpd/++api++/@search?path=/pt-br/assuntos/fiscalizacao&b_size=5
 STATUS: 200 CT: application/json
-INFO: {"items_total": 121, "items_len": 5, "amostra_titulos": ["banner-desktop_fiscalização.png|", "pg_fiscalizacao_portal_topo.jpg|", "pg_fiscalizacao_portal_fig_atuacao_cgf 1.jpg|"]}
+INFO: {"items_total": 118, "items_len": 5, "amostra_titulos": ["banner-desktop_fiscalização.png|", "DadosPainelFiscalizacao_out26|", "pg_fiscalizacao_portal_topo.jpg|"]}
 ---
 {
   "@id": "https://www.gov.br/anpd/@search?path=%2Fpt-br%2Fassuntos%2Ffiscalizacao", 
   "batching": {
     "@id": "https://www.gov.br/anpd/@search?path=/pt-br/assuntos/fiscalizacao&b_size=5", 
     "first": "https://www.gov.br/anpd/@search?b_start=0&path=%2Fpt-br%2Fassuntos%2Ffiscalizacao&b_size=5", 
-    "last": "https://www.gov.br/anpd/@search?b_start=120&path=%2Fpt-br%2Fassuntos%2Ffiscalizacao&b_size=5", 
+    "last": "https://www.gov.br/anpd/@search?b_start=115&path=%2Fpt-br%2Fassuntos%2Ffiscalizacao&b_size=5", 
     "next": "https://www.gov.br/anpd/@search?b_start=5&path=%2Fpt-br%2Fassuntos%2Ffiscalizacao&b_size=5"
   }, 
   "items": [
@@ -91,6 +91,24 @@ INFO: {"items_total": 121, "items_len": 5, "amostra_titulos": ["banner-desktop_f
       "start": null, 
       "title": "banner-desktop_fiscaliza\u00e7\u00e3o.png", 
       "type_title": "Imagem"
+    }, 
+    {
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/fiscalizacao/saiba-como_fiscalizamos/dadospainelfiscalizacao_out26.xlsx", 
+      "@type": "File", 
+      "description": "", 
+      "effective": "2026-10-14T17:06:56+00:00", 
+      "end": null, 
+      "getObjSize": "50.9 KB", 
+      "getRemoteUrl": null, 
+      "head_title": null, 
+      "image_field": "", 
+      "image_scales": null, 
+      "mime_type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet", 
+      "nav_title": null, 
+      "review_state": "published", 
+      "start": null, 
+      "title": "DadosPainelFiscalizacao_out26", 
+      "type_title": "Arquivo"
     }, 
     {
       "@id": "https://www.gov.br/anpd/pt-br/assuntos/fiscalizacao/pg_fiscalizacao_portal_topo.jpg", 
@@ -324,88 +342,7 @@ INFO: {"items_total": 121, "items_len": 5, "amostra_titulos": ["banner-desktop_f
       "start": null, 
       "title": "pg_fiscalizacao_portal_linha_transp.png", 
       "type_title": "Imagem"
-    }, 
-    {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/fiscalizacao/pg_fiscalizacao_portal_fig_agenda_rels.jpg", 
-      "@type": "Image", 
-      "description": "", 
-      "effective": "1969-12-31T03:00:00+00:00", 
-      "end": null, 
-      "getObjSize": "371.4 KB", 
-      "getRemoteUrl": null, 
-      "head_title": null, 
-      "image_field": "image", 
-      "image_scales": {
-        "image": [
-          {
-            "content-type": "image/jpeg", 
-            "download": "@@images/image-1731-7bbafe321d1cb4cbdec9546bbed9bbc4.jpeg", 
-            "filename": "pg_fiscalizacao_portal_fig_agenda_rels.jpg", 
-            "height": 1800, 
-            "scales": {
-              "great": {
-                "download": "@@images/image-1200-4c787824cecd922fba8a915f0616a716.jpeg", 
-                "height": 1247, 
-                "width": 1200
-              }, 
-              "huge": {
-                "download": "@@images/image-1600-6fb0bb25f8075b87fe3e4caffa2627e2.jpeg", 
-                "height": 1663, 
-                "width": 1600
-              }, 
-              "icon": {
-                "download": "@@images/image-32-a22c2a2b257094211e2a3d53871ab131.jpeg", 
-                "height": 32, 
-                "width": 31
-              }, 
-              "large": {
-                "download": "@@images/image-800-6f67d9eeb5df71f46cee21a312a5ec21.jpeg", 
-                "height": 831, 
-                "width": 800
-              }, 
-              "larger": {
-                "download": "@@images/image-1000-9ec75f8a8b6bdea45032e4880281b24c.jpeg", 
-                "height": 1039, 
-                "width": 1000
-              }, 
-              "mini": {
-                "download": "@@images/image-200-5b1df3c223b7659378a01126f1bb8e67.jpeg", 
-                "height": 207, 
-                "width": 200
-              }, 
-              "preview": {
-                "download": "@@images/image-400-9f1974b2a1dfe12d87f7bec7407ac2db.jpeg", 
-                "height": 415, 
-                "width": 400
-              }, 
-              "teaser": {
-                "download": "@@images/image-600-f9f26a8a0f60f4418cf640eb3a362cba.jpeg", 
-                "height": 623, 
-                "width": 600
-              }, 
-              "thumb": {
-                "download": "@@images/image-128-b10d345c72352227bceed2568836a976.jpeg", 
-                "height": 128, 
-                "width": 123
-              }, 
-              "tile": {
-                "download": "@@images/image-64-f29f3bfdcac2a3c155cf91c6fb10681e.jpeg", 
-                "height": 64, 
-                "width": 62
-              }
-            }, 
-            "size": 380316, 
-            "width": 1731
-          }
-        ]
-      }, 
-      "mime_type": "image/jpeg", 
-      "nav_title": null, 
-      "review_state": "published", 
-      "start": null, 
-      "title": "pg_fiscalizacao_portal_fig_agenda_rels.jpg", 
-      "type_title": "Imagem"
     }
   ], 
-  "items_total": 121
+  "items_total": 118
 }

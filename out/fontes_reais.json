@@ -1,20 +1,20 @@
 {
-  "gerado_em": "2026-09-17T19:00:51-03:00",
-  "status_global": "OK",
+  "gerado_em": "2026-12-07T21:31:46-03:00",
+  "status_global": "PARCIAL",
   "fontes": {
     "anpd": {
       "nome": "ANPD — Autoridade Nacional de Proteção de Dados",
       "status": "ok",
-      "ultima_tentativa": "2026-09-17T18:58:55-03:00",
+      "ultima_tentativa": "2026-12-07T21:29:21-03:00",
       "ultima_execucao_ok": null,
-      "itens_consultados": 294,
-      "itens_relevantes": 58,
-      "itens_descartados": 154,
-      "itens_duplicados": 82,
-      "revisao_pendente": 13,
+      "itens_consultados": 346,
+      "itens_relevantes": 101,
+      "itens_descartados": 138,
+      "itens_duplicados": 107,
+      "revisao_pendente": 29,
       "novidades": 0,
       "erros": 0,
-      "duracao_segundos": 11.2,
+      "duracao_segundos": 10.5,
       "endpoints": [
         "https://www.gov.br/anpd/++api++/@search",
         "https://www.gov.br/anpd/++api++/@search",
@@ -44,19 +44,19 @@
           "url": "https://www.gov.br/anpd/++api++/@search",
           "itens_brutos": 50,
           "amostra_hierarquia": [],
-          "itens_relevantes": 36
+          "itens_relevantes": 35
         },
         {
           "canal": "notícias por tema",
           "url": "https://www.gov.br/anpd/++api++/@search",
-          "itens_brutos": 59,
+          "itens_brutos": 104,
           "amostra_hierarquia": [],
-          "itens_relevantes": 0
+          "itens_relevantes": 28
         },
         {
           "canal": "regulação e normas",
           "url": "https://www.gov.br/anpd/++api++/@search",
-          "itens_brutos": 30,
+          "itens_brutos": 33,
           "amostra_hierarquia": [],
           "itens_relevantes": 0
         },
@@ -65,14 +65,14 @@
           "url": "https://www.gov.br/anpd/++api++/@search",
           "itens_brutos": 47,
           "amostra_hierarquia": [],
-          "itens_relevantes": 6
+          "itens_relevantes": 18
         },
         {
           "canal": "tomada de subsídios",
           "url": "https://www.gov.br/anpd/++api++/@search",
-          "itens_brutos": 45,
+          "itens_brutos": 50,
           "amostra_hierarquia": [],
-          "itens_relevantes": 16
+          "itens_relevantes": 20
         },
         {
           "canal": "atos normativos (arquivos)",
@@ -84,7 +84,7 @@
         {
           "canal": "fiscalização (pasta oficial)",
           "url": "https://www.gov.br/anpd/++api++/@search",
-          "itens_brutos": 13,
+          "itens_brutos": 12,
           "amostra_hierarquia": [],
           "itens_relevantes": 0
         },
@@ -101,102 +101,102 @@
         "chamadas": 17,
         "falhas": 0,
         "cache": 0,
-        "tempo_total": 11.16,
+        "tempo_total": 10.46,
         "por_endpoint": {
           "gov.br/anpd/++api++/@search": {
             "chamadas": 17,
             "falhas": 0,
-            "tempo_total": 11.13
+            "tempo_total": 10.47
           }
         }
       },
       "erro_fatal": null,
       "amostra": [
         {
-          "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_eca_digital_completa_um_ano_e_e_marco_na_protecao_de_criancas_e_adolescent",
+          "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_lidera_iniciativas_visando_a_cooperacao_ibero_americana_em_reuniao_da",
           "tipo": "noticia",
-          "titulo": "ECA Digital completa um ano e é marco na proteção de crianças e adolescentes na internet",
-          "data": "2026-09-16",
-          "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/eca-digital-completa-um-ano-e-e-marco-na-protecao-de-criancas-e-adolescentes-na-internet",
+          "titulo": "ANPD lidera iniciativas visando a cooperação ibero-americana em reunião da RIPD na Argentina",
+          "data": "2026-12-07",
+          "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-lidera-iniciativas-visando-a-cooperacao-ibero-americana-em-reuniao-da-ripd-na-argentina",
           "relevancia": "forte",
           "revisao_pendente": false,
           "hierarquia": null,
           "situacao": null
         },
         {
-          "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_projeto_sandbox_regulatorio_de_ia_da_anpd_e_finalista_de_premio_internacio",
+          "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_instaura_processo_sancionador_contra_governo_do_parana_por_coleta_de_",
           "tipo": "noticia",
-          "titulo": "Projeto Sandbox Regulatório de IA da ANPD é finalista de prêmio internacional",
-          "data": "2026-09-16",
-          "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/projeto-sandbox-regulatorio-de-ia-da-anpd-e-finalista-de-premio-internacional",
+          "titulo": "ANPD instaura processo sancionador contra Governo do Paraná por coleta de biometria dos estudantes",
+          "data": "2026-12-03",
+          "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-instaura-processo-sancionador-contra-governo-do-parana-por-coleta-de-biometria-dos-estudantes",
           "relevancia": "forte",
           "revisao_pendente": false,
           "hierarquia": null,
           "situacao": null
         },
         {
-          "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_abre_ts_agenda_regulatoria_e_avaliacao_de_resultado_regulatorio",
+          "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_e_reguladores_de_outros_11_paises_firmam_compromisso_contra_abuso_sex",
           "tipo": "noticia",
-          "titulo": "ANPD abre tomadas de subsídios sobre próxima agenda regulatória e avaliação do resultado regulatório",
-          "data": "2026-09-01",
-          "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-abre-ts-agenda-regulatoria-e-avaliacao-de-resultado-regulatorio",
+          "titulo": "ANPD e reguladores de outros 11 países firmam compromisso contra abuso sexual infantil e imagens íntimas geradas por IA",
+          "data": "2026-11-26",
+          "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-e-reguladores-de-outros-11-paises-firmam-compromisso-contra-abuso-sexual-infantil-e-imagens-intimas-geradas-por-ia",
           "relevancia": "forte",
           "revisao_pendente": false,
           "hierarquia": null,
           "situacao": null
         },
         {
-          "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_multa_tiktok_em_r_153_7_milhoes_por_falhas_na_protecao_de_dados_de_cr",
+          "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_e_cgu_lancam_guia_orientativo_sobre_a_lei_de_acesso_a_informacao_e_a_",
           "tipo": "noticia",
-          "titulo": "ANPD multa TikTok em R$ 153,7 milhões por falhas na proteção de dados de crianças e adolescentes",
-          "data": "2026-08-25",
-          "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-multa-tiktok-em-r-153-7-milhoes-por-falhas-na-protecao-de-dados-de-criancas-e-adolescentes",
+          "titulo": "ANPD e CGU lançam guia orientativo sobre a Lei de Acesso à Informação e a Proteção de Dados Pessoais",
+          "data": "2026-11-25",
+          "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-e-cgu-lancam-guia-orientativo-sobre-a-lei-de-acesso-a-informacao-e-a-protecao-de-dados-pessoais",
           "relevancia": "forte",
           "revisao_pendente": false,
           "hierarquia": null,
           "situacao": null
         },
         {
-          "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_avalia_como_plataformas_digitais_atuam_para_prevenir_conteudos_crimin",
+          "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_e_eleita_para_vice_presidencia_da_rede_global_de_reguladores_de_segur",
           "tipo": "noticia",
-          "titulo": "ANPD avalia como plataformas digitais atuam para prevenir conteúdos criminosos e proteger crianças e mulheres na internet",
-          "data": "2026-08-21",
-          "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-avalia-como-plataformas-digitais-atuam-para-prevenir-conteudos-criminosos-e-proteger-criancas-e-mulheres-na-internet",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": null,
-          "situacao": null
-        },
-        {
-          "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_resultado_da_selecao_para_consultores_que_vao_elaborar_relato",
-          "tipo": "noticia",
-          "titulo": "ANPD e PNUD divulgam resultado da seleção de consultores que vão elaborar estudos sobre IA e proteção de dados",
-          "data": "2026-08-21",
-          "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-resultado-da-selecao-para-consultores-que-vao-elaborar-relatorios-em-protecao-de-dados",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": null,
-          "situacao": null
-        },
-        {
-          "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_metodologia_de_testagem_do_sandbox_regulatorio_em_inteligenci",
-          "tipo": "noticia",
-          "titulo": "ANPD publica metodologia de testagem do Sandbox Regulatório em IA e Proteção de Dados",
-          "data": "2026-08-19",
-          "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-metodologia-de-testagem-do-sandbox-regulatorio-em-inteligencia-artificial-e-protecao-de-dados",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": null,
-          "situacao": null
-        },
-        {
-          "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_relatorio_de_acompanhamento_e_execucao_da_agenda_regulatoria_",
-          "tipo": "noticia",
-          "titulo": "ANPD publica relatório de acompanhamento e execução da agenda regulatória do 1º semestre deste ano",
-          "data": "2026-08-18",
-          "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-relatorio-de-acompanhamento-e-execucao-da-agenda-regulatoria-no-1o-semestre-deste-ano",
+          "titulo": "ANPD é eleita para vice-presidência da rede global de reguladores de segurança no ambiente digital",
+          "data": "2026-11-25",
+          "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-e-eleita-para-vice-presidencia-da-rede-global-de-reguladores-de-seguranca-no-ambiente-digital",
           "relevancia": "revisar",
           "revisao_pendente": true,
+          "hierarquia": null,
+          "situacao": null
+        },
+        {
+          "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_traduz_para_o_ingles_guia_orientativo_e_radar_tecnologico",
+          "tipo": "noticia",
+          "titulo": "ANPD traduz para inglês o Guia de Fornecedores do ECA Digital e o Radar Tecnológico de Deepfakes",
+          "data": "2026-11-24",
+          "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-traduz-para-o-ingles-guia-orientativo-e-radar-tecnologico",
+          "relevancia": "forte",
+          "revisao_pendente": false,
+          "hierarquia": null,
+          "situacao": null
+        },
+        {
+          "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_amplia_cooperacao_internacional_durante_a_48a_assembleia_global_de_pr",
+          "tipo": "noticia",
+          "titulo": "ANPD amplia cooperação internacional durante a 48ª Assembleia Global de Privacidade, em Bruxelas",
+          "data": "2026-11-23",
+          "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-amplia-cooperacao-internacional-durante-a-48a-assembleia-global-de-privacidade-em-bruxelas",
+          "relevancia": "forte",
+          "revisao_pendente": false,
+          "hierarquia": null,
+          "situacao": null
+        },
+        {
+          "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_lanca_programa_para_intercambio_de_estudantes_na_agencia",
+          "tipo": "noticia",
+          "titulo": "ANPD lança programa para intercâmbio de estudantes na Agência",
+          "data": "2026-11-23",
+          "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-lanca-programa-para-intercambio-de-estudantes-na-agencia",
+          "relevancia": "forte",
+          "revisao_pendente": false,
           "hierarquia": null,
           "situacao": null
         }
@@ -205,16 +205,16 @@
     "cnj": {
       "nome": "CNJ — Conselho Nacional de Justiça",
       "status": "ok",
-      "ultima_tentativa": "2026-09-17T18:59:07-03:00",
+      "ultima_tentativa": "2026-12-07T21:29:32-03:00",
       "ultima_execucao_ok": null,
       "itens_consultados": 130,
-      "itens_relevantes": 16,
-      "itens_descartados": 112,
+      "itens_relevantes": 13,
+      "itens_descartados": 115,
       "itens_duplicados": 2,
-      "revisao_pendente": 10,
+      "revisao_pendente": 7,
       "novidades": 0,
       "erros": 0,
-      "duracao_segundos": 5.1,
+      "duracao_segundos": 5.4,
       "endpoints": [
         "https://atos.cnj.jus.br/api/atos",
         "https://atos.cnj.jus.br/api/atos",
@@ -238,14 +238,14 @@
           "url": "https://atos.cnj.jus.br/api/atos",
           "itens_brutos": 10,
           "amostra_hierarquia": [],
-          "itens_relevantes": 1
+          "itens_relevantes": 0
         },
         {
           "canal": "atos normativos recentes (página 2)",
           "url": "https://atos.cnj.jus.br/api/atos",
           "itens_brutos": 10,
           "amostra_hierarquia": [],
-          "itens_relevantes": 0
+          "itens_relevantes": 1
         },
         {
           "canal": "atos normativos recentes (página 3)",
@@ -259,7 +259,7 @@
           "url": "https://www.cnj.jus.br/wp-json/wp/v2/posts",
           "itens_brutos": 50,
           "amostra_hierarquia": [],
-          "itens_relevantes": 7
+          "itens_relevantes": 4
         },
         {
           "canal": "notícias oficiais (página 2)",
@@ -274,107 +274,107 @@
         "chamadas": 5,
         "falhas": 0,
         "cache": 0,
-        "tempo_total": 5.05,
+        "tempo_total": 5.39,
         "por_endpoint": {
           "atos.cnj.jus.br/api/atos": {
             "chamadas": 3,
             "falhas": 0,
-            "tempo_total": 2.71
+            "tempo_total": 2.12
           },
           "cnj.jus.br/wp-json/wp/v2/posts": {
             "chamadas": 2,
             "falhas": 0,
-            "tempo_total": 2.33
+            "tempo_total": 3.27
           }
         }
       },
       "erro_fatal": null,
       "amostra": [
         {
-          "id": "cnj_atos_cnj_jus_br_atos_detalhar_7034",
+          "id": "cnj_atos_cnj_jus_br_atos_detalhar_7207",
           "tipo": "ato_normativo",
-          "titulo": "Portaria CNJ nº 420",
-          "data": "2026-09-08",
-          "url_oficial": "https://atos.cnj.jus.br/atos/detalhar/7034",
-          "relevancia": "revisar",
-          "revisao_pendente": true,
+          "titulo": "Portaria CNJ nº 563",
+          "data": "2026-11-18",
+          "url_oficial": "https://atos.cnj.jus.br/atos/detalhar/7207",
+          "relevancia": "forte",
+          "revisao_pendente": false,
           "hierarquia": null,
           "situacao": "Vigente"
         },
         {
-          "id": "cnj_atos_cnj_jus_br_atos_detalhar_7016",
+          "id": "cnj_atos_cnj_jus_br_atos_detalhar_7200",
           "tipo": "ato_normativo",
-          "titulo": "Portaria CNJ nº 404",
-          "data": "2026-08-26",
-          "url_oficial": "https://atos.cnj.jus.br/atos/detalhar/7016",
-          "relevancia": "revisar",
-          "revisao_pendente": true,
+          "titulo": "Resolução CNJ nº 706",
+          "data": "2026-11-16",
+          "url_oficial": "https://atos.cnj.jus.br/atos/detalhar/7200",
+          "relevancia": "forte",
+          "revisao_pendente": false,
           "hierarquia": null,
           "situacao": "Vigente"
         },
         {
-          "id": "cnj_cnj_jus_br_cnj_vai_ao_territorio_kalunga_em_goias_para_ouvir_comunidade_e_ampliar_acesso_a_justica",
+          "id": "cnj_cnj_jus_br_jus_br_completa_2_anos_com_mais_de_23_milhoes_de_usuarios",
           "tipo": "noticia",
-          "titulo": "CNJ vai ao território Kalunga, em Goiás, para ouvir comunidade e ampliar acesso à Justiça",
-          "data": "2026-09-17",
-          "url_oficial": "https://www.cnj.jus.br/cnj-vai-ao-territorio-kalunga-em-goias-para-ouvir-comunidade-e-ampliar-acesso-a-justica/",
+          "titulo": "Jus.br completa dois anos com mais de 2,3 milhões de usuários",
+          "data": "2026-12-02",
+          "url_oficial": "https://www.cnj.jus.br/jus-br-completa-2-anos-com-mais-de-23-milhoes-de-usuarios/",
           "relevancia": "revisar",
           "revisao_pendente": true,
           "hierarquia": null,
           "situacao": null
         },
         {
-          "id": "cnj_cnj_jus_br_telegram_detalha_acoes_contra_desinformacao_em_plano_para_eleicoes_de_2026",
+          "id": "cnj_cnj_jus_br_programas_do_cnj_e_do_pnud_levam_inovacao_e_direitos_humanos_ao_encontro_nacional_do_poder_judiciar",
           "tipo": "noticia",
-          "titulo": "Telegram detalha ações contra desinformação em plano para Eleições de 2026",
-          "data": "2026-09-14",
-          "url_oficial": "https://www.cnj.jus.br/telegram-detalha-acoes-contra-desinformacao-em-plano-para-eleicoes-de-2026/",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": null,
-          "situacao": null
-        },
-        {
-          "id": "cnj_cnj_jus_br_abertas_inscricoes_para_reuniao_sobre_decente_nas_plataformas_digitais",
-          "tipo": "noticia",
-          "titulo": "Estão abertas as inscrições para reunião sobre trabalho decente nas plataformas digitais",
-          "data": "2026-09-14",
-          "url_oficial": "https://www.cnj.jus.br/abertas-inscricoes-para-reuniao-sobre-decente-nas-plataformas-digitais/",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": null,
-          "situacao": null
-        },
-        {
-          "id": "cnj_cnj_jus_br_inteligencia_artificial_e_tema_de_debate_no_para",
-          "tipo": "noticia",
-          "titulo": "Inteligência artificial é tema de debate no Pará",
-          "data": "2026-09-11",
-          "url_oficial": "https://www.cnj.jus.br/inteligencia-artificial-e-tema-de-debate-no-para/",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": null,
-          "situacao": null
-        },
-        {
-          "id": "cnj_cnj_jus_br_tjpe_lanca_dje_com_navegacao_mais_rapida_novo_visual_e_acesso_facilitado",
-          "tipo": "noticia",
-          "titulo": "TJPE lança + DJe com navegação mais rápida, novo visual e acesso facilitado",
-          "data": "2026-09-10",
-          "url_oficial": "https://www.cnj.jus.br/tjpe-lanca-dje-com-navegacao-mais-rapida-novo-visual-e-acesso-facilitado/",
+          "titulo": "Programas do CNJ e do Pnud levam inovação e direitos humanos ao Encontro Nacional do Poder Judiciário",
+          "data": "2026-12-01",
+          "url_oficial": "https://www.cnj.jus.br/programas-do-cnj-e-do-pnud-levam-inovacao-e-direitos-humanos-ao-encontro-nacional-do-poder-judiciario/",
           "relevancia": "revisar",
           "revisao_pendente": true,
           "hierarquia": null,
           "situacao": null
         },
         {
-          "id": "cnj_cnj_jus_br_debates_contribuem_para_elaboracao_de_norma_sobre_processos_estruturais",
+          "id": "cnj_cnj_jus_br_em_dois_anos_ia_generativa_integra_rotina_de_trabalho_de_84_de_magistrados_consultados_pelo_cnj",
           "tipo": "noticia",
-          "titulo": "Debates contribuem para a elaboração de norma sobre processos estruturais",
-          "data": "2026-09-10",
-          "url_oficial": "https://www.cnj.jus.br/debates-contribuem-para-elaboracao-de-norma-sobre-processos-estruturais/",
+          "titulo": "Em dois anos, IA generativa integra rotina de trabalho de 84% de magistrados consultados pelo CNJ",
+          "data": "2026-12-01",
+          "url_oficial": "https://www.cnj.jus.br/em-dois-anos-ia-generativa-integra-rotina-de-trabalho-de-84-de-magistrados-consultados-pelo-cnj/",
+          "relevancia": "forte",
+          "revisao_pendente": false,
+          "hierarquia": null,
+          "situacao": null
+        },
+        {
+          "id": "cnj_cnj_jus_br_conecta_disponibiliza_solucao_de_ia_para_apoiar_juizados_especiais",
+          "tipo": "noticia",
+          "titulo": "Conecta disponibiliza solução de IA para apoiar juizados especiais",
+          "data": "2026-11-30",
+          "url_oficial": "https://www.cnj.jus.br/conecta-disponibiliza-solucao-de-ia-para-apoiar-juizados-especiais/",
+          "relevancia": "forte",
+          "revisao_pendente": false,
+          "hierarquia": null,
+          "situacao": null
+        },
+        {
+          "id": "cnj_cnj_jus_br_forum_de_memoria_da_justica_do_trabalho_completa_20_anos_com_projeto_de_preservacao_digital",
+          "tipo": "noticia",
+          "titulo": "Fórum de memória da Justiça do Trabalho completa 20 anos com projeto de preservação digital",
+          "data": "2026-11-27",
+          "url_oficial": "https://www.cnj.jus.br/forum-de-memoria-da-justica-do-trabalho-completa-20-anos-com-projeto-de-preservacao-digital/",
           "relevancia": "revisar",
           "revisao_pendente": true,
+          "hierarquia": null,
+          "situacao": null
+        },
+        {
+          "id": "cnj_cnj_jus_br_novembro_alerta_novas_publicacoes_ajudam_a_justica_a_se_proteger_de_golpes_digitais",
+          "tipo": "noticia",
+          "titulo": "Novembro Alerta: novas publicações ajudam a Justiça a se proteger de golpes digitais",
+          "data": "2026-11-27",
+          "url_oficial": "https://www.cnj.jus.br/novembro-alerta-novas-publicacoes-ajudam-a-justica-a-se-proteger-de-golpes-digitais/",
+          "relevancia": "forte",
+          "revisao_pendente": false,
           "hierarquia": null,
           "situacao": null
         }
@@ -382,246 +382,135 @@
     },
     "tse": {
       "nome": "TSE — Tribunal Superior Eleitoral",
-      "status": "ok",
-      "ultima_tentativa": "2026-09-17T18:59:12-03:00",
+      "status": "falha",
+      "ultima_tentativa": "2026-12-07T21:29:37-03:00",
       "ultima_execucao_ok": null,
-      "itens_consultados": 6,
-      "itens_relevantes": 1,
-      "itens_descartados": 5,
+      "itens_consultados": 0,
+      "itens_relevantes": 0,
+      "itens_descartados": 0,
       "itens_duplicados": 0,
       "revisao_pendente": 0,
       "novidades": 0,
-      "erros": 3,
-      "duracao_segundos": 20.1,
+      "erros": 8,
+      "duracao_segundos": 39.9,
       "endpoints": [
         "https://www.tse.jus.br/++api++/@search",
         "https://www.tse.jus.br/++api++/@search",
         "https://www.tse.jus.br/++api++/@search",
+        "https://www.tse.jus.br/rss",
+        "https://www.tse.jus.br/legislacao/compilada/res/",
         "https://www.in.gov.br/consulta/-/buscar/dou",
         "https://www.in.gov.br/consulta/-/buscar/dou"
       ],
-      "canais_ok": [
-        "atos do TSE por tema (DOU)",
-        "resoluções do TSE (DOU, órgão/subórgão)"
-      ],
+      "canais_ok": [],
       "canais_falhos": [
         "atos normativos (portal oficial)",
         "notícias oficiais (portal oficial)",
-        "atos e notícias por tema (portal oficial)"
+        "atos e notícias por tema (portal oficial)",
+        "notícias oficiais (RSS do TSE)",
+        "resoluções compiladas (portal oficial)",
+        "atos do TSE por tema (DOU)",
+        "resoluções do TSE (DOU, órgão/subórgão)"
       ],
-      "canais_falhos_obrigatorios": [],
+      "canais_falhos_obrigatorios": [
+        "atos do TSE por tema (DOU)",
+        "resoluções do TSE (DOU, órgão/subórgão)"
+      ],
       "canais_opcionais_falhos": [
         "atos normativos (portal oficial)",
         "notícias oficiais (portal oficial)",
-        "atos e notícias por tema (portal oficial)"
+        "atos e notícias por tema (portal oficial)",
+        "notícias oficiais (RSS do TSE)",
+        "resoluções compiladas (portal oficial)"
       ],
-      "canais_detalhe": [
-        {
-          "canal": "atos do TSE por tema (DOU)",
-          "url": "https://www.in.gov.br/consulta/-/buscar/dou",
-          "itens_brutos": 6,
-          "amostra_hierarquia": [
-            "Poder Judiciário/Tribunal Superior Eleitoral",
-            "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do T"
-          ],
-          "itens_relevantes": 1
-        },
-        {
-          "canal": "resoluções do TSE (DOU, órgão/subórgão)",
-          "url": "https://www.in.gov.br/consulta/-/buscar/dou",
-          "itens_brutos": 0,
-          "amostra_hierarquia": [],
-          "itens_relevantes": 0
-        }
-      ],
-      "erro_detalhe": "atos normativos (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Flegislacao; notícias oficiais (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=Noticia; atos e notícias por tema (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?SearchableText=intelig%C3%AAncia%20artificial&b_size=20&sort_on=effective&sort_order=descending",
+      "canais_detalhe": [],
+      "erro_detalhe": "atos normativos (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Flegislacao; notícias oficiais (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=Noticia; atos e notícias por tema (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?SearchableText=intelig%C3%AAncia%20artificial&b_size=20&sort_on=effective&sort_order=descending; notícias oficiais (RSS do TSE): RSS indisponível: https://www.tse.jus.br/rss (HTTP 403)",
       "http": {
-        "chamadas": 14,
-        "falhas": 3,
+        "chamadas": 11,
+        "falhas": 11,
         "cache": 0,
-        "tempo_total": 20.1,
+        "tempo_total": 30.86,
         "por_endpoint": {
           "in.gov.br/consulta/-/buscar/dou": {
-            "chamadas": 11,
-            "falhas": 0,
-            "tempo_total": 19.68
+            "chamadas": 6,
+            "falhas": 6,
+            "tempo_total": 30.44
           },
           "tse.jus.br/++api++/@search": {
             "chamadas": 3,
             "falhas": 3,
-            "tempo_total": 0.42
+            "tempo_total": 0.34
+          },
+          "tse.jus.br/legislacao/compilada/res/2026": {
+            "chamadas": 1,
+            "falhas": 1,
+            "tempo_total": 0.04
+          },
+          "tse.jus.br/rss": {
+            "chamadas": 1,
+            "falhas": 1,
+            "tempo_total": 0.03
           }
         }
       },
-      "erro_fatal": null,
-      "amostra": [
-        {
-          "id": "tse_in_gov_br_web_dou_portaria_n_424_de_8_de_julho_de_2026_718977388",
-          "tipo": "ato_normativo",
-          "titulo": "PORTARIA Nº 424, DE 8 DE JULHO DE 2026",
-          "data": "2026-07-14",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-n-424-de-8-de-julho-de-2026-718977388",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": "Poder Judiciário/Tribunal Superior Eleitoral",
-          "situacao": null
-        }
-      ]
+      "erro_fatal": "nenhum canal respondeu — atos normativos (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Flegislacao; notícias oficiais (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=Noticia; atos e notícias por tema (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?SearchableText=intelig%C3%AAncia%20artificial&b_size=20&sort_on=effective&sort_order=descending; notícias oficiais (RSS do TSE): RSS indisponível: https://www.tse.jus.br/rss (HTTP 403)",
+      "amostra": []
     },
     "dou": {
       "nome": "DOU — Diário Oficial da União (Imprensa Nacional)",
-      "status": "ok",
-      "ultima_tentativa": "2026-09-17T18:59:32-03:00",
+      "status": "falha",
+      "ultima_tentativa": "2026-12-07T21:30:17-03:00",
       "ultima_execucao_ok": null,
-      "itens_consultados": 150,
-      "itens_relevantes": 102,
-      "itens_descartados": 34,
-      "itens_duplicados": 14,
-      "revisao_pendente": 28,
+      "itens_consultados": 0,
+      "itens_relevantes": 0,
+      "itens_descartados": 0,
+      "itens_duplicados": 0,
+      "revisao_pendente": 0,
       "novidades": 0,
-      "erros": 0,
-      "duracao_segundos": 13.9,
+      "erros": 2,
+      "duracao_segundos": 19.0,
       "endpoints": [
         "https://www.in.gov.br/consulta/-/buscar/dou"
       ],
-      "canais_ok": [
+      "canais_ok": [],
+      "canais_falhos": [
         "busca por tema (7 dias)"
       ],
-      "canais_falhos": [],
-      "canais_falhos_obrigatorios": [],
-      "canais_opcionais_falhos": [],
-      "canais_detalhe": [
-        {
-          "canal": "busca por tema (7 dias)",
-          "url": "https://www.in.gov.br/consulta/-/buscar/dou",
-          "itens_brutos": 150,
-          "amostra_hierarquia": [
-            "Atos do Poder Legislativo",
-            "Conselho Nacional do Ministério Público/Secretaria-Geral",
-            "Editais e Avisos/Ministério da Educação"
-          ],
-          "itens_relevantes": 102
-        }
+      "canais_falhos_obrigatorios": [
+        "busca por tema (7 dias)"
       ],
-      "erro_detalhe": null,
+      "canais_opcionais_falhos": [],
+      "canais_detalhe": [],
+      "erro_detalhe": "busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=30-11-2026&publishTo=07-12-2026 (HTTP 502); nenhum canal respondeu — busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=30-11-2026&publishTo=07-12-2026 (HTTP 502)",
       "http": {
-        "chamadas": 10,
-        "falhas": 0,
+        "chamadas": 3,
+        "falhas": 3,
         "cache": 0,
-        "tempo_total": 13.86,
+        "tempo_total": 14.47,
         "por_endpoint": {
           "in.gov.br/consulta/-/buscar/dou": {
-            "chamadas": 10,
-            "falhas": 0,
-            "tempo_total": 13.85
+            "chamadas": 3,
+            "falhas": 3,
+            "tempo_total": 14.47
           }
         }
       },
-      "erro_fatal": null,
-      "amostra": [
-        {
-          "id": "dou_in_gov_br_web_dou_portarias_pgj_de_10_de_setembro_de_2026_732363510",
-          "tipo": "publicacao",
-          "titulo": "PORTARIAS PGJ DE 10 DE SETEMBRO DE 2026",
-          "data": "2026-09-17",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/portarias-pgj-de-10-de-setembro-de-2026-732363510",
-          "relevancia": "revisar",
-          "revisao_pendente": true,
-          "hierarquia": "Ministério Público da União/Ministério Público do Distrito Federal e Territórios/Procuradoria-Geral de Justiça",
-          "situacao": null
-        },
-        {
-          "id": "dou_in_gov_br_web_dou_portaria_mre_n_689_de_16_de_setembro_de_2026_732326298",
-          "tipo": "publicacao",
-          "titulo": "PORTARIA MRE Nº 689, DE 16 DE SETEMBRO DE 2026",
-          "data": "2026-09-17",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-mre-n-689-de-16-de-setembro-de-2026-732326298",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": "Ministério das Relações Exteriores/Gabinete do Ministro",
-          "situacao": null
-        },
-        {
-          "id": "dou_in_gov_br_web_dou_portaria_sefic_minc_n_616_de_16_de_setembro_de_2026_732307581",
-          "tipo": "publicacao",
-          "titulo": "PORTARIA SEFIC/MINC Nº 616, DE 16 DE SETEMBRO DE 2026",
-          "data": "2026-09-17",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-sefic/minc-n-616-de-16-de-setembro-de-2026-732307581",
-          "relevancia": "revisar",
-          "revisao_pendente": true,
-          "hierarquia": "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura",
-          "situacao": null
-        },
-        {
-          "id": "dou_in_gov_br_web_dou_extrato_de_acordo_732271066",
-          "tipo": "publicacao",
-          "titulo": "extrato de acordo",
-          "data": "2026-09-17",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/extrato-de-acordo-732271066",
-          "relevancia": "revisar",
-          "revisao_pendente": true,
-          "hierarquia": "Ministério da Educação/Universidade Tecnológica Federal do Paraná/Câmpus Santa Helena/Diretoria de Relações Empresariais e Comunitárias-SH",
-          "situacao": null
-        },
-        {
-          "id": "dou_in_gov_br_web_dou_aviso_de_licitacao_732207899",
-          "tipo": "publicacao",
-          "titulo": "AVISO DE LICITAÇÃO",
-          "data": "2026-09-17",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/aviso-de-licitacao-732207899",
-          "relevancia": "revisar",
-          "revisao_pendente": true,
-          "hierarquia": "Conselho Nacional do Ministério Público/Secretaria-Geral",
-          "situacao": null
-        },
-        {
-          "id": "dou_in_gov_br_web_dou_portaria_cjf_n_600_de_10_de_setembro_de_2026_732127850",
-          "tipo": "publicacao",
-          "titulo": "PORTARIA CJF nº 600, DE 10 DE setembro DE 2026",
-          "data": "2026-09-16",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-cjf-n-600-de-10-de-setembro-de-2026-732127850",
-          "relevancia": "revisar",
-          "revisao_pendente": true,
-          "hierarquia": "Poder Judiciário/Superior Tribunal de Justiça/Conselho da Justiça Federal/Diretoria-Geral",
-          "situacao": null
-        },
-        {
-          "id": "dou_in_gov_br_web_dou_despacho_732103379",
-          "tipo": "publicacao",
-          "titulo": "DESPACHO",
-          "data": "2026-09-16",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/despacho-732103379",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": "Ministério da Fazenda/Secretaria Executiva",
-          "situacao": null
-        },
-        {
-          "id": "dou_in_gov_br_web_dou_extrato_de_acordo_de_cooperacao_tecnica_732073254",
-          "tipo": "publicacao",
-          "titulo": "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA",
-          "data": "2026-09-16",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/extrato-de-acordo-de-cooperacao-tecnica-732073254",
-          "relevancia": "revisar",
-          "revisao_pendente": true,
-          "hierarquia": "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Ceará",
-          "situacao": null
-        }
-      ]
+      "erro_fatal": "nenhum canal respondeu — busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=30-11-2026&publishTo=07-12-2026 (HTTP 502)",
+      "amostra": []
     },
     "planalto": {
       "nome": "Planalto — Presidência da República",
-      "status": "ok",
-      "ultima_tentativa": "2026-09-17T18:59:46-03:00",
+      "status": "parcial",
+      "ultima_tentativa": "2026-12-07T21:30:36-03:00",
       "ultima_execucao_ok": null,
-      "itens_consultados": 68,
-      "itens_relevantes": 11,
-      "itens_descartados": 24,
-      "itens_duplicados": 33,
-      "revisao_pendente": 2,
+      "itens_consultados": 60,
+      "itens_relevantes": 2,
+      "itens_descartados": 58,
+      "itens_duplicados": 0,
+      "revisao_pendente": 1,
       "novidades": 0,
-      "erros": 0,
-      "duracao_segundos": 43.9,
+      "erros": 2,
+      "duracao_segundos": 44.9,
       "endpoints": [
         "https://www.in.gov.br/consulta/-/buscar/dou",
         "https://www.in.gov.br/consulta/-/buscar/dou",
@@ -629,177 +518,97 @@
         "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias"
       ],
       "canais_ok": [
-        "atos do Poder Legislativo (leis, vetos)",
-        "atos da Presidência (decretos, MPs)",
         "notícias do Planalto (RSS oficial)",
         "notícias do Planalto (página oficial)"
       ],
-      "canais_falhos": [],
-      "canais_falhos_obrigatorios": [],
+      "canais_falhos": [
+        "atos do Poder Legislativo (leis, vetos)",
+        "atos da Presidência (decretos, MPs)"
+      ],
+      "canais_falhos_obrigatorios": [
+        "atos do Poder Legislativo (leis, vetos)",
+        "atos da Presidência (decretos, MPs)"
+      ],
       "canais_opcionais_falhos": [],
       "canais_detalhe": [
         {
-          "canal": "atos do Poder Legislativo (leis, vetos)",
-          "url": "https://www.in.gov.br/consulta/-/buscar/dou",
-          "itens_brutos": 15,
-          "amostra_hierarquia": [
-            "Atos do Poder Legislativo"
-          ],
-          "itens_relevantes": 7
-        },
-        {
-          "canal": "atos da Presidência (decretos, MPs)",
-          "url": "https://www.in.gov.br/consulta/-/buscar/dou",
-          "itens_brutos": 1,
-          "amostra_hierarquia": [
-            "Presidência da República"
-          ],
-          "itens_relevantes": 1
-        },
-        {
           "canal": "notícias do Planalto (RSS oficial)",
           "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS",
-          "itens_brutos": 26,
+          "itens_brutos": 30,
           "amostra_hierarquia": [],
-          "itens_relevantes": 3
+          "itens_relevantes": 2
         },
         {
           "canal": "notícias do Planalto (página oficial)",
           "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias",
-          "itens_brutos": 26,
+          "itens_brutos": 30,
           "amostra_hierarquia": [],
           "itens_relevantes": 0
         }
       ],
-      "erro_detalhe": null,
+      "erro_detalhe": "atos do Poder Legislativo (leis, vetos): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=08-09-2026&publishTo=07-12-2026&orgPrin=Atos%20do%20Poder%20Legislativo (HTTP 502); atos da Presidência (decretos, MPs): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=08-09-2026&publishTo=07-12-2026&orgPrin=Presid%C3%AAncia%20da%20Rep%C3%BAblica (HTTP 502)",
       "http": {
-        "chamadas": 22,
-        "falhas": 0,
+        "chamadas": 8,
+        "falhas": 6,
         "cache": 0,
-        "tempo_total": 43.87,
+        "tempo_total": 35.84,
         "por_endpoint": {
           "gov.br/planalto/pt-br/acompanhe-o-planalto/noticias": {
             "chamadas": 1,
             "falhas": 0,
-            "tempo_total": 1.79
+            "tempo_total": 2.04
           },
           "gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS": {
             "chamadas": 1,
             "falhas": 0,
-            "tempo_total": 1.19
+            "tempo_total": 1.29
           },
           "in.gov.br/consulta/-/buscar/dou": {
-            "chamadas": 20,
-            "falhas": 0,
-            "tempo_total": 40.91
+            "chamadas": 6,
+            "falhas": 6,
+            "tempo_total": 32.5
           }
         }
       },
       "erro_fatal": null,
       "amostra": [
         {
-          "id": "planalto_in_gov_br_web_dou_lei_n_15_504_de_15_de_setembro_de_2026_731892072",
-          "tipo": "lei",
-          "titulo": "LEI Nº 15.504, DE 15 DE SETEMBRO DE 2026",
-          "data": "2026-09-15",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/lei-n-15.504-de-15-de-setembro-de-2026-731892072",
+          "id": "planalto_gov_br_planalto_pt_br_acompanhe_o_planalto_noticias_visita_presidencial_ao_parque_tecnologico_de_macaiba_e_anu",
+          "tipo": "noticia",
+          "titulo": "Visita presidencial ao Parque Tecnológico de Macaíba e anúncios relativos aos supercomputadores e soberania digital",
+          "data": "2026-08-18",
+          "url_oficial": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/visita-presidencial-ao-parque-tecnologico-de-macaiba-e-anuncios-relativos-aos-supercomputadores-e-soberania-digital",
           "relevancia": "forte",
           "revisao_pendente": false,
-          "hierarquia": "Atos do Poder Legislativo",
+          "hierarquia": null,
           "situacao": null
         },
         {
-          "id": "planalto_in_gov_br_web_dou_lei_n_15_487_de_6_de_agosto_de_2026_724081324",
-          "tipo": "lei",
-          "titulo": "LEI Nº 15.487, DE 6 DE AGOSTO DE 2026",
-          "data": "2026-08-07",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/lei-n-15.487-de-6-de-agosto-de-2026-724081324",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": "Atos do Poder Legislativo",
-          "situacao": null
-        },
-        {
-          "id": "planalto_in_gov_br_web_dou_lei_n_15_503_de_14_de_setembro_de_2026_731640068",
-          "tipo": "lei",
-          "titulo": "LEI Nº 15.503, DE 14 DE SETEMBRO DE 2026",
-          "data": "2026-09-14",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/lei-n-15.503-de-14-de-setembro-de-2026-731640068",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": "Atos do Poder Legislativo",
-          "situacao": null
-        },
-        {
-          "id": "planalto_in_gov_br_web_dou_lei_n_15_485_de_5_de_agosto_de_2026_723789887",
-          "tipo": "lei",
-          "titulo": "LEI Nº 15.485, DE 5 DE AGOSTO DE 2026",
-          "data": "2026-08-06",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/lei-n-15.485-de-5-de-agosto-de-2026-723789887",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": "Atos do Poder Legislativo",
-          "situacao": null
-        },
-        {
-          "id": "planalto_in_gov_br_web_dou_lei_n_15_479_de_29_de_julho_de_2026_722121785",
-          "tipo": "lei",
-          "titulo": "LEI Nº 15.479, DE 29 DE JULHO DE 2026",
-          "data": "2026-07-30",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/lei-n-15.479-de-29-de-julho-de-2026-722121785",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": "Atos do Poder Legislativo",
-          "situacao": null
-        },
-        {
-          "id": "planalto_in_gov_br_web_dou_lei_n_15_474_de_23_de_julho_de_2026_722990031",
-          "tipo": "lei",
-          "titulo": "LEI Nº 15.474, DE 23 DE JULHO DE 2026",
-          "data": "2026-07-24",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/lei-n-15.474-de-23-de-julho-de-2026-722990031",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": "Atos do Poder Legislativo",
-          "situacao": null
-        },
-        {
-          "id": "planalto_in_gov_br_web_dou_lei_n_15_502_de_10_de_setembro_de_2026_730982911",
-          "tipo": "lei",
-          "titulo": "LEI Nº 15.502, DE 10 DE SETEMBRO DE 2026",
-          "data": "2026-09-10",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/lei-n-15.502-de-10-de-setembro-de-2026-730982911",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": "Atos do Poder Legislativo",
-          "situacao": null
-        },
-        {
-          "id": "planalto_in_gov_br_web_dou_despacho_do_presidente_da_republica_723734376",
-          "tipo": "decreto",
-          "titulo": "DESPACHO DO PRESIDENTE DA REPÚBLICA",
-          "data": "2026-08-06",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/despacho-do-presidente-da-republica-723734376",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": "Presidência da República",
+          "id": "planalto_gov_br_planalto_pt_br_acompanhe_o_planalto_noticias_presidente_da_republica_participa_de_encontro_com_lideranc",
+          "tipo": "noticia",
+          "titulo": "Presidente da República participa de encontro com lideranças do sistema de ciência e tecnologia no Brasil",
+          "data": "2026-07-23",
+          "url_oficial": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/presidente-da-republica-participa-de-encontro-com-liderancas-do-sistema-de-ciencia-e-tecnologia-no-brasil",
+          "relevancia": "revisar",
+          "revisao_pendente": true,
+          "hierarquia": null,
           "situacao": null
         }
       ]
     },
     "mcti": {
       "nome": "MCTI — Ministério da Ciência, Tecnologia e Inovação",
-      "status": "ok",
-      "ultima_tentativa": "2026-09-17T19:00:30-03:00",
+      "status": "parcial",
+      "ultima_tentativa": "2026-12-07T21:31:21-03:00",
       "ultima_execucao_ok": null,
-      "itens_consultados": 103,
-      "itens_relevantes": 34,
-      "itens_descartados": 33,
-      "itens_duplicados": 36,
+      "itens_consultados": 79,
+      "itens_relevantes": 32,
+      "itens_descartados": 37,
+      "itens_duplicados": 10,
       "revisao_pendente": 17,
       "novidades": 0,
-      "erros": 1,
-      "duracao_segundos": 20.6,
+      "erros": 2,
+      "duracao_segundos": 25.2,
       "endpoints": [
         "https://www.in.gov.br/consulta/-/buscar/dou",
         "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias",
@@ -807,161 +616,152 @@
         "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti"
       ],
       "canais_ok": [
-        "atos do MCTI por tema (DOU)",
         "notícias institucionais",
         "planos, programas e políticas"
       ],
       "canais_falhos": [
+        "atos do MCTI por tema (DOU)",
         "portarias publicadas"
       ],
-      "canais_falhos_obrigatorios": [],
+      "canais_falhos_obrigatorios": [
+        "atos do MCTI por tema (DOU)"
+      ],
       "canais_opcionais_falhos": [
         "portarias publicadas"
       ],
       "canais_detalhe": [
         {
-          "canal": "atos do MCTI por tema (DOU)",
-          "url": "https://www.in.gov.br/consulta/-/buscar/dou",
-          "itens_brutos": 17,
-          "amostra_hierarquia": [
-            "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacion",
-            "Ministério da Ciência, Tecnologia e Inovação/Gabinete da Min",
-            "Ministério da Ciência, Tecnologia e Inovação/Instituto Nacio"
-          ],
-          "itens_relevantes": 15
-        },
-        {
           "canal": "notícias institucionais",
           "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias",
-          "itens_brutos": 68,
+          "itens_brutos": 59,
           "amostra_hierarquia": [],
-          "itens_relevantes": 8
+          "itens_relevantes": 21
         },
         {
           "canal": "planos, programas e políticas",
           "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti",
-          "itens_brutos": 18,
+          "itens_brutos": 20,
           "amostra_hierarquia": [],
           "itens_relevantes": 11
         }
       ],
-      "erro_detalhe": "portarias publicadas: listagem sem itens reconhecíveis (157956 bytes): https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/portarias",
+      "erro_detalhe": "atos do MCTI por tema (DOU): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=07-11-2026&publishTo=07-12-2026&orgPrin=Minist%C3%A9rio%20da%20Ci%C3%AAncia%2C%20Tecnologia%20e%20Inova%C3%A7%C3%A3o (HTTP 502); portarias publicadas: listagem sem itens reconhecíveis (184970 bytes): https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/portarias",
       "http": {
-        "chamadas": 14,
-        "falhas": 0,
+        "chamadas": 7,
+        "falhas": 3,
         "cache": 0,
-        "tempo_total": 20.58,
+        "tempo_total": 20.62,
         "por_endpoint": {
           "gov.br/mcti/pt-br/acesso-a-informacao/legislacao/portarias": {
             "chamadas": 1,
             "falhas": 0,
-            "tempo_total": 1.18
+            "tempo_total": 1.48
           },
           "gov.br/mcti/pt-br/acompanhe-o-mcti": {
             "chamadas": 1,
             "falhas": 0,
-            "tempo_total": 1.38
+            "tempo_total": 1.3
           },
           "gov.br/mcti/pt-br/acompanhe-o-mcti/noticias": {
             "chamadas": 2,
             "falhas": 0,
-            "tempo_total": 4.51
+            "tempo_total": 3.16
           },
           "in.gov.br/consulta/-/buscar/dou": {
-            "chamadas": 10,
-            "falhas": 0,
-            "tempo_total": 13.5
+            "chamadas": 3,
+            "falhas": 3,
+            "tempo_total": 14.67
           }
         }
       },
       "erro_fatal": null,
       "amostra": [
         {
-          "id": "mcti_in_gov_br_web_dou_despacho_de_11_de_setembro_de_2026_731457497",
-          "tipo": "portaria",
-          "titulo": "DESPACHO DE 11 DE SETEMBRO DE 2026",
-          "data": "2026-09-14",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/despacho-de-11-de-setembro-de-2026-731457497",
+          "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_mcti_inaugura_infraestrutura_de_fortalecimento_de_ciberseg",
+          "tipo": "noticia",
+          "titulo": "MCTI inaugura infraestrutura de fortalecimento de cibersegurança de instituições de ensino no Piauí",
+          "data": "2026-12-05",
+          "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-inaugura-infraestrutura-de-fortalecimento-de-ciberseguranca-de-instituicoes-de-ensino-no-piaui",
           "relevancia": "forte",
           "revisao_pendente": false,
-          "hierarquia": "Ministério da Ciência, Tecnologia e Inovação/Gabinete da Ministra",
+          "hierarquia": null,
           "situacao": null
         },
         {
-          "id": "mcti_in_gov_br_web_dou_despacho_de_10_de_setembro_de_2026_731410875",
-          "tipo": "portaria",
-          "titulo": "DESPACHO DE 10 DE SETEMBRO DE 2026",
-          "data": "2026-09-14",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/despacho-de-10-de-setembro-de-2026-731410875",
+          "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_mcti_investe_r_616_milhoes_em_pesquisa_e_inovacao_na_bahia",
+          "tipo": "noticia",
+          "titulo": "MCTI investe R$ 616 milhões em pesquisa e inovação na Bahia",
+          "data": "2026-12-03",
+          "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-investe-r-616-milhoes-em-pesquisa-e-inovacao-na-bahia",
           "relevancia": "forte",
           "revisao_pendente": false,
-          "hierarquia": "Ministério da Ciência, Tecnologia e Inovação/Gabinete da Ministra",
+          "hierarquia": null,
           "situacao": null
         },
         {
-          "id": "mcti_in_gov_br_web_dou_despacho_de_4_de_setembro_de_2026_730752779",
-          "tipo": "portaria",
-          "titulo": "DESPACHO DE 4 DE SETEMBRO DE 2026",
-          "data": "2026-09-09",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/despacho-de-4-de-setembro-de-2026-730752779",
+          "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_brasil_se_destaca_em_forum_cientifico_e_premio_de_inovacao",
+          "tipo": "noticia",
+          "titulo": "Brasil se destaca em fórum científico e prêmio de inovação do Brics, na Índia",
+          "data": "2026-12-02",
+          "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-se-destaca-em-forum-cientifico-e-premio-de-inovacao-do-brics-na-india",
           "relevancia": "revisar",
           "revisao_pendente": true,
-          "hierarquia": "Ministério da Ciência, Tecnologia e Inovação/Gabinete da Ministra",
+          "hierarquia": null,
           "situacao": null
         },
         {
-          "id": "mcti_in_gov_br_web_dou_extrato_de_acordo_de_cooperacao_tecnica_730456843",
-          "tipo": "portaria",
-          "titulo": "EXTRATO DE ACORDO DE COOPERAÇÃO TÉCNICA",
-          "data": "2026-09-08",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/extrato-de-acordo-de-cooperacao-tecnica-730456843",
+          "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_cid_manso_de_mello_vianna_assume_direcao_do_lncc_com_foco_",
+          "tipo": "noticia",
+          "titulo": "Cid Manso de Mello Vianna assume direção do LNCC com foco na formação de especialistas e na inteligência artificial",
+          "data": "2026-12-02",
+          "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/cid-manso-de-mello-vianna-assume-direcao-do-lncc-com-foco-na-formacao-de-especialistas-e-na-inteligencia-artificial",
+          "relevancia": "forte",
+          "revisao_pendente": false,
+          "hierarquia": null,
+          "situacao": null
+        },
+        {
+          "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_brasil_e_china_fortalecem_cooperacao_industrial_e_tecnolog",
+          "tipo": "noticia",
+          "titulo": "Brasil e China fortalecem cooperação industrial e tecnológica em reunião no MCTI",
+          "data": "2026-12-01",
+          "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-e-china-fortalecem-cooperacao-industrial-e-tecnologica-em-reuniao-no-mcti",
+          "relevancia": "forte",
+          "revisao_pendente": false,
+          "hierarquia": null,
+          "situacao": null
+        },
+        {
+          "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_brasil_assume_presidencia_de_conferencia_ministerial_sobre",
+          "tipo": "noticia",
+          "titulo": "Brasil assume presidência de conferência ministerial sobre transformação digital na América Latina e no Caribe",
+          "data": "2026-12-01",
+          "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-assume-presidencia-de-conferencia-ministerial-sobre-transformacao-digital-na-america-latina-e-no-caribe",
+          "relevancia": "forte",
+          "revisao_pendente": false,
+          "hierarquia": null,
+          "situacao": null
+        },
+        {
+          "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_com_um_universo_inteiro_no_sertao_investimentos_em_ciencia",
+          "tipo": "noticia",
+          "titulo": "Com um Universo inteiro no Sertão, investimentos em ciência ampliam protagonismo científico da Paraíba",
+          "data": "2026-11-28",
+          "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/com-um-universo-inteiro-no-sertao-investimentos-em-ciencia-ampliam-protagonismo-cientifico-da-paraiba",
           "relevancia": "revisar",
           "revisao_pendente": true,
-          "hierarquia": "Ministério da Ciência, Tecnologia e Inovação/Gabinete da Ministra",
+          "hierarquia": null,
           "situacao": null
         },
         {
-          "id": "mcti_in_gov_br_web_dou_extrato_de_termo_aditivo_730450194",
-          "tipo": "portaria",
-          "titulo": "EXTRATO DE TERMO ADITIVO",
-          "data": "2026-09-08",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/extrato-de-termo-aditivo-730450194",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": "Ministério da Ciência, Tecnologia e Inovação/Secretaria de Ciência e Tecnologia para Transformação Digital",
-          "situacao": null
-        },
-        {
-          "id": "mcti_in_gov_br_web_dou_aviso_de_chamada_publica_mcti_cnpq_anr_n_32_2026_729875159",
-          "tipo": "portaria",
-          "titulo": "AVISO DE CHAMADA PÚBLICA MCTI/CNPQ/ANR Nº 32/2026",
-          "data": "2026-09-03",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/aviso-de-chamada-publica-mcti/cnpq/anr-n-32/2026-729875159",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico",
-          "situacao": null
-        },
-        {
-          "id": "mcti_in_gov_br_web_dou_despacho_de_31_de_agosto_de_2026_729462005",
-          "tipo": "portaria",
-          "titulo": "DESPACHO DE 31 DE AGOSTO DE 2026",
-          "data": "2026-09-02",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/despacho-de-31-de-agosto-de-2026-729462005",
+          "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_existe_pe_de_pao_como_a_curiosidade_infantil_se_tornou_pro",
+          "tipo": "noticia",
+          "titulo": "Existe pé de pão?: como a curiosidade infantil se tornou projeto de popularização da ciência",
+          "data": "2026-11-28",
+          "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/existe-pe-de-pao-como-a-curiosidade-infantil-se-tornou-projeto-de-popularizacao-da-ciencia",
           "relevancia": "revisar",
           "revisao_pendente": true,
-          "hierarquia": "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico",
-          "situacao": null
-        },
-        {
-          "id": "mcti_in_gov_br_web_dou_resultado_de_julgamento_727821785",
-          "tipo": "portaria",
-          "titulo": "RESULTADO DE JULGAMENTO",
-          "data": "2026-08-26",
-          "url_oficial": "https://www.in.gov.br/web/dou/-/resultado-de-julgamento-727821785",
-          "relevancia": "forte",
-          "revisao_pendente": false,
-          "hierarquia": "Ministério da Ciência, Tecnologia e Inovação/Conselho Nacional de Desenvolvimento Científico e Tecnológico/Diretoria Científica",
+          "hierarquia": null,
           "situacao": null
         }
       ]

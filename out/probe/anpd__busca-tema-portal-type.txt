@@ -1,16 +1,411 @@
 URL: https://www.gov.br/anpd/++api++/@search?SearchableText=intelig%C3%AAncia%20artificial&portal_type=News%20Item&b_size=10
 STATUS: 200 CT: application/json
-INFO: {"items_total": 23, "items_len": 10, "amostra_titulos": ["ANPD publica metodologia de testagem do Sandbox Regulatório |", "ANPD realiza consulta multissetorial sobre Sandbox Regulatór|", "ANPD debate proteção de dados na educação municipal durante |"]}
+INFO: {"items_total": 228, "items_len": 10, "amostra_titulos": ["Após recursos, ANPD divulga resultado final do projeto Sandb|", "ANPD fará evento online sobre Regulação de Inteligência Arti|", "Diretor-Presidente da ANPD defende papel da Autarquia na reg|"]}
 ---
 {
   "@id": "https://www.gov.br/anpd/@search?SearchableText=intelig%C3%AAncia+artificial&portal_type=News+Item", 
   "batching": {
     "@id": "https://www.gov.br/anpd/@search?SearchableText=intelig%C3%AAncia%20artificial&portal_type=News%20Item&b_size=10", 
     "first": "https://www.gov.br/anpd/@search?b_start=0&SearchableText=intelig%C3%AAncia+artificial&portal_type=News+Item&b_size=10", 
-    "last": "https://www.gov.br/anpd/@search?b_start=20&SearchableText=intelig%C3%AAncia+artificial&portal_type=News+Item&b_size=10", 
+    "last": "https://www.gov.br/anpd/@search?b_start=220&SearchableText=intelig%C3%AAncia+artificial&portal_type=News+Item&b_size=10", 
     "next": "https://www.gov.br/anpd/@search?b_start=10&SearchableText=intelig%C3%AAncia+artificial&portal_type=News+Item&b_size=10"
   }, 
   "items": [
+    {
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/apos-recursos-anpd-divulga-resultado-definitivo-do-projeto-sandbox-regulatorio", 
+      "@type": "News Item", 
+      "description": "Pr\u00f3xima etapa \u00e9 a capacita\u00e7\u00e3o dos participantes nas \u00e1reas de regula\u00e7\u00e3o, IA, e em ambiente regulat\u00f3rio experimental. A iniciativa tem como foco a experimenta\u00e7\u00e3o de t\u00e9cnicas e tecnologias de Intelig\u00eancia Artificial", 
+      "effective": "2025-10-14T11:53:00+00:00", 
+      "end": null, 
+      "getObjSize": "80.8 KB", 
+      "getRemoteUrl": null, 
+      "head_title": null, 
+      "image_field": "image", 
+      "image_scales": {
+        "image": [
+          {
+            "content-type": "image/jpeg", 
+            "download": "@@images/image-1920-4ed8d121e9390868e8e367c7ea70292c.jpeg", 
+            "filename": "carrossel_sandbox_resultado_preliminar.jpg", 
+            "height": 640, 
+            "scales": {
+              "great": {
+                "download": "@@images/image-1200-a5438c41df30ca2e8ea64038bd6b94af.jpeg", 
+                "height": 400, 
+                "width": 1200
+              }, 
+              "huge": {
+                "download": "@@images/image-1600-1e0cabc4f2c2818634dad4384bc10a24.jpeg", 
+                "height": 533, 
+                "width": 1600
+              }, 
+              "icon": {
+                "download": "@@images/image-32-5804c45b95e1bc383e1716ff128d0d81.jpeg", 
+                "height": 10, 
+                "width": 32
+              }, 
+              "large": {
+                "download": "@@images/image-800-63f87cbbddec3b7ac9f19eacaa427172.jpeg", 
+                "height": 266, 
+                "width": 800
+              }, 
+              "larger": {
+                "download": "@@images/image-1000-d21fef175419e245e252d9a140fd4fd1.jpeg", 
+                "height": 333, 
+                "width": 1000
+              }, 
+              "mini": {
+                "download": "@@images/image-200-96cceadb6a58f37fce94fc192c5a7f2a.jpeg", 
+                "height": 66, 
+                "width": 200
+              }, 
+              "preview": {
+                "download": "@@images/image-400-a73c83bceccf37f9beca977dc56dfd99.jpeg", 
+                "height": 133, 
+                "width": 400
+              }, 
+              "teaser": {
+                "download": "@@images/image-600-c547eb257e4cb222a3bba3249e39dda6.jpeg", 
+                "height": 200, 
+                "width": 600
+              }, 
+              "thumb": {
+                "download": "@@images/image-128-729f9e53ac6f1b3e60d843dfa229e884.jpeg", 
+                "height": 42, 
+                "width": 128
+              }, 
+              "tile": {
+                "download": "@@images/image-64-27755ea609a0a9e72257c7cf6fd38022.jpeg", 
+                "height": 21, 
+                "width": 64
+              }
+            }, 
+            "size": 82763, 
+            "width": 1920
+          }
+        ]
+      }, 
+      "mime_type": "text/plain", 
+      "nav_title": null, 
+      "review_state": "published", 
+      "start": null, 
+      "title": "Ap\u00f3s recursos, ANPD divulga resultado final do projeto Sandbox Regulat\u00f3rio", 
+      "type_title": "Not\u00edcia"
+    }, 
+    {
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-fara-evento-online-sobre-regulacao-de-inteligencia-artificial", 
+      "@type": "News Item", 
+      "description": "Evento contar\u00e1 com convidados no painel \u201cInterfaces entre a regula\u00e7\u00e3o de IA e a prote\u00e7\u00e3o de dados pessoais\"", 
+      "effective": "2023-06-30T17:35:00+00:00", 
+      "end": null, 
+      "getObjSize": "1.2 MB", 
+      "getRemoteUrl": null, 
+      "head_title": null, 
+      "image_field": "image", 
+      "image_scales": {
+        "image": [
+          {
+            "content-type": "image/jpeg", 
+            "download": "@@images/image-1500-ad1ecf2f0ce821d0e21366c484fb3d26.jpeg", 
+            "filename": "carrossel_portal_webinario_ia_anpd.jpg", 
+            "height": 1100, 
+            "scales": {
+              "great": {
+                "download": "@@images/image-1200-f39e7f83a21e8350c4964c66cba3c76e.jpeg", 
+                "height": 879, 
+                "width": 1199
+              }, 
+              "icon": {
+                "download": "@@images/image-32-e318f636ce43d7b58fe0c0b8bd7b6ed2.jpeg", 
+                "height": 23, 
+                "width": 32
+              }, 
+              "large": {
+                "download": "@@images/image-800-86a137959dfc6611ad39bdd838494932.jpeg", 
+                "height": 586, 
+                "width": 800
+              }, 
+              "larger": {
+                "download": "@@images/image-1000-4fa7a7a83086dfca302a583319b5eb20.jpeg", 
+                "height": 733, 
+                "width": 1000
+              }, 
+              "mini": {
+                "download": "@@images/image-200-2318b82507d9739353d2b0b524a64225.jpeg", 
+                "height": 146, 
+                "width": 200
+              }, 
+              "preview": {
+                "download": "@@images/image-400-1ea1be1cf94d0a8543b181b11ade2492.jpeg", 
+                "height": 293, 
+                "width": 400
+              }, 
+              "teaser": {
+                "download": "@@images/image-600-07ac4639c322d7ff8f12192c8e105894.jpeg", 
+                "height": 439, 
+                "width": 599
+              }, 
+              "thumb": {
+                "download": "@@images/image-128-4bd73517bb10762f8a9ef3fd931d781a.jpeg", 
+                "height": 93, 
+                "width": 128
+              }, 
+              "tile": {
+                "download": "@@images/image-64-73a383bbe59f30528832eaf566477f55.jpeg", 
+                "height": 46, 
+                "width": 64
+              }
+            }, 
+            "size": 1303050, 
+            "width": 1500
+          }
+        ]
+      }, 
+      "mime_type": "text/plain", 
+      "nav_title": null, 
+      "review_state": "published", 
+      "start": null, 
+      "title": "ANPD far\u00e1 evento online sobre Regula\u00e7\u00e3o de Intelig\u00eancia Artificial", 
+      "type_title": "Not\u00edcia"
+    }, 
+    {
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/diretor-presidente-da-anpd-defende-papel-da-autarquia-na-regulacao-e-na-governanca-da-inteligencia-artificial-em-evento-em-minas-gerais", 
+      "@type": "News Item", 
+      "description": "Em semin\u00e1rio sobre prote\u00e7\u00e3o de dados e intelig\u00eancia artificial, presidente da ANPD ressaltou a import\u00e2ncia de centralizar a atividade de regula\u00e7\u00e3o sobre o tema", 
+      "effective": "2023-08-10T16:01:00+00:00", 
+      "end": null, 
+      "getObjSize": "243.4 KB", 
+      "getRemoteUrl": null, 
+      "head_title": null, 
+      "image_field": "image", 
+      "image_scales": {
+        "image": [
+          {
+            "content-type": "image/jpeg", 
+            "download": "@@images/image-1501-7962667e353bba8909c185b242d51b0d.jpeg", 
+            "filename": "evento TCEMG.jpg", 
+            "height": 1101, 
+            "scales": {
+              "great": {
+                "download": "@@images/image-1200-9442bfb87206ed64f883e679e09e24f4.jpeg", 
+                "height": 880, 
+                "width": 1200
+              }, 
+              "icon": {
+                "download": "@@images/image-32-174a17964487a1d49582dda4f9ab522c.jpeg", 
+                "height": 23, 
+                "width": 32
+              }, 
+              "large": {
+                "download": "@@images/image-800-b97d8754c6eab9734617e6cede83ef13.jpeg", 
+                "height": 586, 
+                "width": 800
+              }, 
+              "larger": {
+                "download": "@@images/image-1000-dbcf09689203ebc6955800ffd2c0269c.jpeg", 
+                "height": 733, 
+                "width": 1000
+              }, 
+              "mini": {
+                "download": "@@images/image-200-bdbb9ffa1f1267cad96ef129be85dcf9.jpeg", 
+                "height": 146, 
+                "width": 200
+              }, 
+              "preview": {
+                "download": "@@images/image-400-278d014dd794a682c1bb0a55d9bea5c2.jpeg", 
+                "height": 293, 
+                "width": 400
+              }, 
+              "teaser": {
+                "download": "@@images/image-600-3014486d10078525b258f46725612a2b.jpeg", 
+                "height": 440, 
+                "width": 600
+              }, 
+              "thumb": {
+                "download": "@@images/image-128-cde77316717f023bd3cf72860d78a85e.jpeg", 
+                "height": 93, 
+                "width": 128
+              }, 
+              "tile": {
+                "download": "@@images/image-64-b59743c89169cb7235b6082f04fe94c6.jpeg", 
+                "height": 46, 
+                "width": 64
+              }
+            }, 
+            "size": 249220, 
+            "width": 1501
+          }
+        ]
+      }, 
+      "mime_type": "text/plain", 
+      "nav_title": null, 
+      "review_state": "published", 
+      "start": null, 
+      "title": "Diretor-Presidente da ANPD defende papel da Autarquia na regula\u00e7\u00e3o e na governan\u00e7a da intelig\u00eancia artificial", 
+      "type_title": "Not\u00edcia"
+    }, 
+    {
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/na-camara-dos-deputados-audiencia-publica-debate-desafios-da-regulamentacao-da-inteligencia-artificial", 
+      "@type": "News Item", 
+      "description": "Presidente da ANPD defende papel da Autoridade Nacional como \u00f3rg\u00e3o central do sistema. \u201cEstamos preparados para assumir esse papel em coordena\u00e7\u00e3o com as ag\u00eancias reguladoras setoriais\u201d, afirma", 
+      "effective": "2025-08-06T19:59:37+00:00", 
+      "end": null, 
+      "getObjSize": "2.4 MB", 
+      "getRemoteUrl": null, 
+      "head_title": null, 
+      "image_field": "image", 
+      "image_scales": {
+        "image": [
+          {
+            "content-type": "image/jpeg", 
+            "download": "@@images/image-4500-3e2dffecb392da17f1b2c3afdfe37843.jpeg", 
+            "filename": "carrossel-audiencia-publica-.jpg", 
+            "height": 1500, 
+            "scales": {
+              "great": {
+                "download": "@@images/image-1200-1c6222a0f9f52d076447b5062bb88136.jpeg", 
+                "height": 400, 
+                "width": 1200
+              }, 
+              "huge": {
+                "download": "@@images/image-1600-c1285b6a67bc050c0fac72aa4f2502e5.jpeg", 
+                "height": 533, 
+                "width": 1600
+              }, 
+              "icon": {
+                "download": "@@images/image-32-48b843931964767d8b2bd07f0d5f0741.jpeg", 
+                "height": 10, 
+                "width": 32
+              }, 
+              "large": {
+                "download": "@@images/image-800-1860bd3e7fa4fc1f4a4e8ba424869ba4.jpeg", 
+                "height": 266, 
+                "width": 800
+              }, 
+              "larger": {
+                "download": "@@images/image-1000-cc96ad68547733258ccd974b86abad76.jpeg", 
+                "height": 333, 
+                "width": 1000
+              }, 
+              "mini": {
+                "download": "@@images/image-200-a4604b96a587e54e9dba8d5d53b3bcf9.jpeg", 
+                "height": 66, 
+                "width": 200
+              }, 
+              "preview": {
+                "download": "@@images/image-400-aa65e32ad748c0dfca7909e0a1c854ee.jpeg", 
+                "height": 133, 
+                "width": 400
+              }, 
+              "teaser": {
+                "download": "@@images/image-600-52a65a2242de7fbaa18b8428c0d53114.jpeg", 
+                "height": 200, 
+                "width": 600
+              }, 
+              "thumb": {
+                "download": "@@images/image-128-48c1710d62f9a18ba287e448c5ea4dd1.jpeg", 
+                "height": 42, 
+                "width": 128
+              }, 
+              "tile": {
+                "download": "@@images/image-64-8725895e27fa50dd8806ad1aecf30685.jpeg", 
+                "height": 21, 
+                "width": 64
+              }
+            }, 
+            "size": 2486051, 
+            "width": 4500
+          }
+        ]
+      }, 
+      "mime_type": "text/plain", 
+      "nav_title": null, 
+      "review_state": "published", 
+      "start": null, 
+      "title": "Na C\u00e2mara dos Deputados, Audi\u00eancia P\u00fablica debate desafios da regulamenta\u00e7\u00e3o da intelig\u00eancia artificial", 
+      "type_title": "Not\u00edcia"
+    }, 
+    {
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-participa-de-encontro-na-colombia-para-atualizacao-de-padroes-ibero-americanos-de-protecao-de-dados", 
+      "@type": "News Item", 
+      "description": "Evento foi promovido pela Rede Ibero-Americana de Prote\u00e7\u00e3o de Dados e discutiu desafios relacionados \u00e0 intelig\u00eancia artificial, neurodados, prote\u00e7\u00e3o de crian\u00e7as e adolescentes e transfer\u00eancias internacionais de dados  ", 
+      "effective": "2026-06-02T17:16:49+00:00", 
+      "end": null, 
+      "getObjSize": "999.7 KB", 
+      "getRemoteUrl": null, 
+      "head_title": null, 
+      "image_field": "image", 
+      "image_scales": {
+        "image": [
+          {
+            "content-type": "image/jpeg", 
+            "download": "@@images/image-4500-7289779c589b55845dcd48ec54c161a1.jpeg", 
+            "filename": "carrossel-RIPD-2026.jpg", 
+            "height": 1500, 
+            "scales": {
+              "great": {
+                "download": "@@images/image-1200-7e6ba371a124b44f51a6469ffe23d4e9.jpeg", 
+                "height": 400, 
+                "width": 1200
+              }, 
+              "huge": {
+                "download": "@@images/image-1600-4f9fbfa527381334c3f0320598b63ee7.jpeg", 
+                "height": 533, 
+                "width": 1600
+              }, 
+              "icon": {
+                "download": "@@images/image-32-6163ee0ac29f17843c8d0334dfa66256.jpeg", 
+                "height": 10, 
+                "width": 32
+              }, 
+              "large": {
+                "download": "@@images/image-800-16bf2699824b0eba0bf83c5a46b619fb.jpeg", 
+                "height": 266, 
+                "width": 800
+              }, 
+              "larger": {
+                "download": "@@images/image-1000-857efdd5bd3137c9f8393f43d4dab1c4.jpeg", 
+                "height": 333, 
+                "width": 1000
+              }, 
+              "mini": {
+                "download": "@@images/image-200-2cff395e6f69d5601e6dce09cc768e9f.jpeg", 
+                "height": 66, 
+                "width": 200
+              }, 
+              "preview": {
+                "download": "@@images/image-400-144884cdb7d2eee602828564b5e7bc78.jpeg", 
+                "height": 133, 
+                "width": 400
+              }, 
+              "teaser": {
+                "download": "@@images/image-600-77f280a8b748a63114f0998eb2312e31.jpeg", 
+                "height": 200, 
+                "width": 600
+              }, 
+              "thumb": {
+                "download": "@@images/image-128-e4e797baa1b09a55013d0670ca17e096.jpeg", 
+                "height": 42, 
+                "width": 128
+              }, 
+              "tile": {
+                "download": "@@images/image-64-22cbb7e0084c1eb81abd1af678905200.jpeg", 
+                "height": 21, 
+                "width": 64
+              }
+            }, 
+            "size": 1023690, 
+            "width": 4500
+          }
+        ]
+      }, 
+      "mime_type": "text/plain", 
+      "nav_title": null, 
+      "review_state": "published", 
+      "start": null, 
+      "title": "ANPD participa de encontro na Col\u00f4mbia para atualiza\u00e7\u00e3o de padr\u00f5es ibero-americanos de prote\u00e7\u00e3o de dados", 
+      "type_title": "Not\u00edcia"
+    }, 
     {
       "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-metodologia-de-testagem-do-sandbox-regulatorio-em-inteligencia-artificial-e-protecao-de-dados", 
       "@type": "News Item", 
@@ -93,76 +488,71 @@ INFO: {"items_total": 23, "items_len": 10, "amostra_titulos": ["ANPD publica met
       "type_title": "Not\u00edcia"
     }, 
     {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-realiza-consulta-multissetorial-sobre-sandbox-regulatorio-de-inteligencia-artificial", 
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-tem-seu-primeiro-estande-em-evento-de-tecnologia-1", 
       "@type": "News Item", 
-      "description": "O encontro reuniu especialistas de diferentes \u00e1reas para avaliar e contribuir com o desenvolvimento do projeto", 
-      "effective": "2026-08-14T22:30:31+00:00", 
+      "description": "Primeiro dia do evento teve como prioridade o tema intelig\u00eancia artificial. Servidores da ANPD trataram de assuntos como inova\u00e7\u00e3o \u00e9tica e aplica\u00e7\u00f5es da tecnologia envolvendo o tratamento de dados pessoais", 
+      "effective": "2023-10-03T23:36:41+00:00", 
       "end": null, 
-      "getObjSize": "986.0 KB", 
+      "getObjSize": "1.3 MB", 
       "getRemoteUrl": null, 
       "head_title": null, 
       "image_field": "image", 
       "image_scales": {
         "image": [
           {
-            "content-type": "image/jpeg", 
-            "download": "@@images/image-4500-257ed6c63946bdab44f13f60292da55d.jpeg", 
-            "filename": "carrossel-consulta-multissetorial-sandbox-regulato\u0301rio.jpg", 
-            "height": 1500, 
+            "content-type": "image/png", 
+            "download": "@@images/image-1501-0af174a2eac6444bd41863bc76854c35.png", 
+            "filename": "Futurecom 1\u00ba dia.png", 
+            "height": 1101, 
             "scales": {
               "great": {
-                "download": "@@images/image-1200-00c29cfc3e53c9be776e556b7d6a228e.jpeg", 
-                "height": 400, 
+                "download": "@@images/image-1200-eaf663eece43f9c118d9d73ffccd90e5.png", 
+                "height": 880, 
                 "width": 1200
               }, 
-              "huge": {
-                "download": "@@images/image-1600-a0abb0b4fa28f3a35672af7ce7a1c3b7.jpeg", 
-                "height": 533, 
-                "width": 1600
-              }, 
               "icon": {
-                "download": "@@images/image-32-d8ec99ae0f2cea0c03805719c36d3701.jpeg", 
-                "height": 10, 
+                "download": "@@images/image-32-6ee04526971618a36468f55280444745.png", 
+                "height": 23, 
                 "width": 32
               }, 
               "large": {
-                "download": "@@images/image-800-eed2417c4a0b36f5d918e9dbcbaa9461.jpeg", 
-                "height": 266, 
+                "download": "@@images/image-800-64220f33521f5ab6cc8b9bbc397ee7a4.png", 
+                "height": 586, 
                 "width": 800
               }, 
               "larger": {
-                "download": "@@images/image-1000-02d68a779af641223a35e90bb093cb82.jpeg", 
-                "height": 333, 
+                "download": "@@images/image-1000-af0f187066cbbea1ba27f650ea1f56b1.png", 
+                "height": 733, 
                 "width": 1000
               }, 
               "mini": {
-                "download": "@@images/image-200-ce84cbc3d41ebbca905fbc1ba0c8a317.jpeg", 
-                "height": 66, 
+                "download": "@@images/image-200-663e244c4fc23c7b4d93214bec6d6af1.png", 
+                "height": 146, 
                 "width": 200
               }, 
               "preview": {
-                "download": "@@images/image-400-9453633d0c7127e05beb7d63f1f0029d.jpeg", 
-                "height": 133, 
+                "download": "@@images/image-400-7b636814dc8233d0fc4940f818686511.png", 
+                "height": 293, 
                 "width": 400
               }, 
               "teaser": {
-                "download": "@@images/image-600-427c6f26fc6dc0ca585c83f17efe4eae.jpeg", 
-                "height": 200, 
+                "download": "@@images/image-600-0703e80636fe82f597245a2aea4a1ad5.png", 
+                "height": 440, 
                 "width": 600
               }, 
               "thumb": {
-                "download": "@@images/image-128-2e085b698ec1d87fb11749ac7209db49.jpeg", 
-                "height": 42, 
+                "download": "@@images/image-128-05ec4645d16a8e2745e7e8ac09cb6df5.png", 
+                "height": 93, 
                 "width": 128
               }, 
               "tile": {
-                "download": "@@images/image-64-05aa51bce3c5147e3e63f5478935d7e8.jpeg", 
-                "height": 21, 
+                "download": "@@images/image-64-86009f161b3ec0e25bccb72604f275ed.png", 
+                "height": 46, 
                 "width": 64
               }
             }, 
-            "size": 1009630, 
-            "width": 4500
+            "size": 1397594, 
+            "width": 1501
           }
         ]
       }, 
@@ -170,80 +560,75 @@ INFO: {"items_total": 23, "items_len": 10, "amostra_titulos": ["ANPD publica met
       "nav_title": null, 
       "review_state": "published", 
       "start": null, 
-      "title": "ANPD realiza consulta multissetorial sobre Sandbox Regulat\u00f3rio de Intelig\u00eancia Artificial", 
+      "title": "ANPD tem seu primeiro estande em evento de tecnologia", 
       "type_title": "Not\u00edcia"
     }, 
     {
-      "@id": "https://www.gov.br/anpd/pt-br/anpd-debate-protecao-de-dados-na-educacao-municipal-durante-marcha-dos-prefeitos", 
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/brasil-e-uniao-europeia-trocam-experiencias-sobre-regulamentacao-de-inteligencia-artificial-e-de-servicos-digitais", 
       "@type": "News Item", 
-      "description": "Diretor-presidente Waldemar Gon\u00e7alves abordou desafios relacionados \u00e0 LGPD, ao uso de tecnologias educacionais, \u00e0s redes sociais e ao ECA Digital.  ", 
-      "effective": "2026-05-20T20:37:41+00:00", 
+      "description": "Durante Di\u00e1logo Bilateral sobre Economia Digital, brasileiros e europeus trocaram informa\u00e7\u00f5es sobre avan\u00e7os t\u00e9cnicos e institucionais", 
+      "effective": "2024-03-20T18:07:04+00:00", 
       "end": null, 
-      "getObjSize": "806.2 KB", 
+      "getObjSize": "145.6 KB", 
       "getRemoteUrl": null, 
       "head_title": null, 
       "image_field": "image", 
       "image_scales": {
         "image": [
           {
-            "content-type": "image/jpeg", 
-            "download": "@@images/image-4500-9dc73c2adae9d1a446d530e9cbd10a61.jpeg", 
-            "filename": "carrossel-XXVII-marcha-a-Bras\u00edlia-em-defesa-dos-munic\u00edpios.jpg", 
-            "height": 1500, 
+            "content-type": "image/png", 
+            "download": "@@images/image-1280-b51884d542e26dfec801ce71b10bca68.png", 
+            "filename": "Miriam Wimmer.png", 
+            "height": 960, 
             "scales": {
               "great": {
-                "download": "@@images/image-1200-52cbd52518886e22a3d5f06bea1e883b.jpeg", 
-                "height": 400, 
+                "download": "@@images/image-1200-9cc2766c941cf72149ceedfdff0cdeda.jpeg", 
+                "height": 900, 
                 "width": 1200
               }, 
-              "huge": {
-                "download": "@@images/image-1600-a87dac38a15aa1e563d2b67ee03afced.jpeg", 
-                "height": 533, 
-                "width": 1600
-              }, 
               "icon": {
-                "download": "@@images/image-32-0aab9315a181820852df577b1fe9f0c3.jpeg", 
-                "height": 10, 
+                "download": "@@images/image-32-bc2df2d70dd18af8fa9f9c31b096d046.jpeg", 
+                "height": 24, 
                 "width": 32
               }, 
               "large": {
-                "download": "@@images/image-800-e74bbfed28f37f1a1dc885c0256b16c6.jpeg", 
-                "height": 266, 
+                "download": "@@images/image-800-cb03f7b118f3907eebaac6f62edd1e3f.jpeg", 
+                "height": 600, 
                 "width": 800
               }, 
               "larger": {
-                "download": "@@images/image-1000-eb6b04929afc88e2ceee66616dd825a3.jpeg", 
-                "height": 333, 
+                "download": "@@images/image-1000-53bb708c3de5ef5fd10e78a3d4e2587a.jpeg", 
+                "height": 750, 
                 "width": 1000
               }, 
               "mini": {
-                "download": "@@images/image-200-31ed8e1085a55777281e6308c0cf58dc.jpeg", 
-                "height": 66, 
+                "download": "@@images/image-200-c4cbe8464157a459bb4f3ac7adbac0f4.jpeg", 
+                "height": 150, 
                 "width": 200
               }, 
               "preview": {
-                "download": "@@images/image-400-e44a5635f40cb70876adc78d390a0944.jpeg", 
-                "height": 133, 
+                "download": "@@images/image-400-e56a378ac3977a57a305f8c483aa4a46.jpeg", 
+                "height": 300, 
                 "width": 400
               }, 
               "teaser": {
-                "download": "@@images/image-600-1deddba0acd37c7b3247807416e5318a.jpeg", 
-                "height": 200, 
+                "download": "@@images/image-600-ae8071f0f5cc3a2c27c1038d212a7979.jpeg", 
+                "height": 450, 
                 "width": 600
               }, 
               "thumb": {
-                "download": "@@images/image-128-2e24b42f946817dfad101ec2915ed3f9.jpeg", 
-                "height": 42, 
+                "download": "@@images/image-128-541b5bb548009c160e7c3ba7845ac6d7.jpeg", 
+                "height": 96, 
                 "width": 128
               }, 
               "tile": {
-                "download": "@@images/image-64-638870b5363c068221ce87ff89ac1c24.jpeg", 
-                "height": 21, 
+                "download": "@@images/image-64-9ff384028419fb7bb2cd5a3c830aa521.jpeg", 
+                "height": 48, 
                 "width": 64
               }
             }, 
-            "size": 825569, 
-            "width": 4500
+            "size": 149091, 
+            "width": 1280
           }
         ]
       }, 
@@ -251,80 +636,75 @@ INFO: {"items_total": 23, "items_len": 10, "amostra_titulos": ["ANPD publica met
       "nav_title": null, 
       "review_state": "published", 
       "start": null, 
-      "title": "ANPD debate prote\u00e7\u00e3o de dados na educa\u00e7\u00e3o municipal durante Marcha dos Prefeitos", 
+      "title": "Brasil e Uni\u00e3o Europeia trocam experi\u00eancias sobre regulamenta\u00e7\u00e3o de intelig\u00eancia artificial e de servi\u00e7os digitais", 
       "type_title": "Not\u00edcia"
     }, 
     {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/publicados-primeiros-resultados-do-sandbox-regulatorio-em-inteligencia-artificial", 
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/comissao-temporaria-de-ia-debate-os-efeitos-da-inteligencia-artificial-nos-direitos-fundamentais-do-titular-de-dados-pessoais", 
       "@type": "News Item", 
-      "description": "Projeto-piloto da ANPD acompanha tr\u00eas empresas de tecnologia para testar projetos inovadores em ambiente regulado  ", 
-      "effective": "2026-07-02T12:47:00+00:00", 
+      "description": "Gerente de projetos da ANPD trouxe quest\u00f5es importantes sobre a necessidade da regulamenta\u00e7\u00e3o de IA ter uma abordagem equilibrada, harm\u00f4nica e coerente com a LGPD", 
+      "effective": "2023-10-19T21:18:32+00:00", 
       "end": null, 
-      "getObjSize": "609.3 KB", 
+      "getObjSize": "1.1 MB", 
       "getRemoteUrl": null, 
       "head_title": null, 
       "image_field": "image", 
       "image_scales": {
         "image": [
           {
-            "content-type": "image/jpeg", 
-            "download": "@@images/image-4500-68826ff1cad6f0193f7769ba224f0e59.jpeg", 
-            "filename": "carrossel_sandbox_relatorio_monitoramento.jpg", 
-            "height": 1500, 
+            "content-type": "image/png", 
+            "download": "@@images/image-1501-588270cdb7141ba23a97e25bf4c58581.png", 
+            "filename": "AP Senado IA 19.10.23.png", 
+            "height": 1101, 
             "scales": {
               "great": {
-                "download": "@@images/image-1200-93292c1a928c57ed31cd371ca2eddfea.jpeg", 
-                "height": 400, 
+                "download": "@@images/image-1200-f72c1ced8d2a40f988ba1214d57d6778.png", 
+                "height": 880, 
                 "width": 1200
               }, 
-              "huge": {
-                "download": "@@images/image-1600-1eca9f1a4ad6980a6ae4c1b62b9bca28.jpeg", 
-                "height": 533, 
-                "width": 1600
-              }, 
               "icon": {
-                "download": "@@images/image-32-a5983437519ec85e5203c59d697947c9.jpeg", 
-                "height": 10, 
+                "download": "@@images/image-32-1cf0b3f6ab0f2bf37086beb897d52660.png", 
+                "height": 23, 
                 "width": 32
               }, 
               "large": {
-                "download": "@@images/image-800-4741e85186984716e1c2a37f2b936580.jpeg", 
-                "height": 266, 
+                "download": "@@images/image-800-b0e7d80e34b400fb86986304c6cb9bc9.png", 
+                "height": 586, 
                 "width": 800
               }, 
               "larger": {
-                "download": "@@images/image-1000-2b0b7dde033b3c8a97b49e127f70c1ef.jpeg", 
-                "height": 333, 
+                "download": "@@images/image-1000-9f8904ed924a2297a6354f2e2e1f1f77.png", 
+                "height": 733, 
                 "width": 1000
               }, 
               "mini": {
-                "download": "@@images/image-200-1e82affb12898142ed0ab9311881460a.jpeg", 
-                "height": 66, 
+                "download": "@@images/image-200-b585a05ac43a150aaf1cd3cea2ebbed4.png", 
+                "height": 146, 
                 "width": 200
               }, 
               "preview": {
-                "download": "@@images/image-400-7e5c04cac841b6f51a30726362dd665b.jpeg", 
-                "height": 133, 
+                "download": "@@images/image-400-ad638ba069ac40a4e2501ab13b15cdb3.png", 
+                "height": 293, 
                 "width": 400
               }, 
               "teaser": {
-                "download": "@@images/image-600-a0ded7fd30f54dd1c348cc79a227d62d.jpeg", 
-                "height": 200, 
+                "download": "@@images/image-600-98816eada19f7a6a1b1ed9ed0023a958.png", 
+                "height": 440, 
                 "width": 600
               }, 
               "thumb": {
-                "download": "@@images/image-128-f9c7e7b86910833b8848664f3f4bf189.jpeg", 
-                "height": 42, 
+                "download": "@@images/image-128-45eafc95c0a013fa70be6124d021adec.png", 
+                "height": 93, 
                 "width": 128
               }, 
               "tile": {
-                "download": "@@images/image-64-12b95c6851c5f39c34b0d2b0b06a1071.jpeg", 
-                "height": 21, 
+                "download": "@@images/image-64-834a2326b902e549374fd1f6e95db012.png", 
+                "height": 46, 
                 "width": 64
               }
             }, 
-            "size": 623909, 
-            "width": 4500
+            "size": 1147348, 
+            "width": 1501
           }
         ]
       }, 
@@ -332,427 +712,32 @@ INFO: {"items_total": 23, "items_len": 10, "amostra_titulos": ["ANPD publica met
       "nav_title": null, 
       "review_state": "published", 
       "start": null, 
-      "title": "Publicados primeiros resultados do Sandbox Regulat\u00f3rio em Intelig\u00eancia Artificial", 
+      "title": "Comiss\u00e3o tempor\u00e1ria de IA debate os efeitos da intelig\u00eancia artificial nos direitos fundamentais do titular de dados pessoais", 
       "type_title": "Not\u00edcia"
     }, 
     {
-      "@id": "https://www.gov.br/anpd/pt-br/turma-da-monica-leva-as-criancas-informacoes-sobre-protecao-de-dados-e-inteligencia-artificial", 
+      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-segunda-analise-do-projeto-de-lei-sobre-inteligencia-artificial", 
       "@type": "News Item", 
-      "description": "Exposi\u00e7\u00e3o no Senado Federal visa usar quadrinhos para popularizar, entre o publico infantil, pais e respons\u00e1veis, a necessidade de se proteger em ambiente digital.", 
-      "effective": "2023-11-27T19:24:00+00:00", 
+      "description": "Autoridade elenca contribui\u00e7\u00f5es legislativas concretas ao Projeto de Lei n\u00ba 2338/2023 e prop\u00f5e modelo institucional de regula\u00e7\u00e3o com quatro inst\u00e2ncias complementares", 
+      "effective": "2023-10-24T18:52:50+00:00", 
       "end": null, 
-      "getObjSize": "1.5 MB", 
+      "getObjSize": "2.1 MB", 
       "getRemoteUrl": null, 
       "head_title": null, 
       "image_field": "image", 
       "image_scales": {
         "image": [
           {
-            "content-type": "image/jpeg", 
-            "download": "@@images/image-4434-7c5795a85ef03c3bace3912e285f2359.jpeg", 
-            "filename": "IMG_1026.jpg", 
-            "height": 2956, 
+            "content-type": "image/png", 
+            "download": "@@images/image-1501-0ebb575e22d90718b9ea6f2239f32c0d.png", 
+            "filename": "NT 2 IA 24.10.23.png", 
+            "height": 1101, 
             "scales": {
               "great": {
-                "download": "@@images/image-1200-3e3638f94764c7760eda7892f614a31b.jpeg", 
-                "height": 800, 
-                "width": 1200
-              }, 
-              "huge": {
-                "download": "@@images/image-1600-780314016584124216f58e01490676e6.jpeg", 
-                "height": 1066, 
-                "width": 1600
-              }, 
-              "icon": {
-                "download": "@@images/image-32-d3dc44759d4678916cd1631bf40ece06.jpeg", 
-                "height": 21, 
-                "width": 32
-              }, 
-              "large": {
-                "download": "@@images/image-800-446f93c074928bd34dec8b0bb064bc63.jpeg", 
-                "height": 533, 
-                "width": 800
-              }, 
-              "larger": {
-                "download": "@@images/image-1000-010d66ec5d44ce871d2058056ff1c1cb.jpeg", 
-                "height": 666, 
-                "width": 1000
-              }, 
-              "mini": {
-                "download": "@@images/image-200-4f0b840c60b39829f9dc22d7e32e8a71.jpeg", 
-                "height": 133, 
-                "width": 200
-              }, 
-              "preview": {
-                "download": "@@images/image-400-20b0af9fa7327a6bc1981b108c33a343.jpeg", 
-                "height": 266, 
-                "width": 400
-              }, 
-              "teaser": {
-                "download": "@@images/image-600-17007531f77886ec7bf32a0e0647d4ac.jpeg", 
-                "height": 400, 
-                "width": 600
-              }, 
-              "thumb": {
-                "download": "@@images/image-128-0fc91eef83deea2d2d29d5d16bc5af87.jpeg", 
-                "height": 85, 
-                "width": 128
-              }, 
-              "tile": {
-                "download": "@@images/image-64-7d2a1202f04ee56dc2f9330c52c7f943.jpeg", 
-                "height": 42, 
-                "width": 64
-              }
-            }, 
-            "size": 1520905, 
-            "width": 4434
-          }
-        ]
-      }, 
-      "mime_type": "text/plain", 
-      "nav_title": null, 
-      "review_state": "published", 
-      "start": null, 
-      "title": "Turma da M\u00f4nica leva \u00e0s crian\u00e7as informa\u00e7\u00f5es sobre prote\u00e7\u00e3o de dados e intelig\u00eancia artificial", 
-      "type_title": "Not\u00edcia"
-    }, 
-    {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-radar-tecnologico-sobre-deepfakes", 
-      "@type": "News Item", 
-      "description": "Estudo analisa o funcionamento, as aplica\u00e7\u00f5es e os desafios desta tecnologia para a prote\u00e7\u00e3o de dados e a constru\u00e7\u00e3o de ambientes digitais seguros", 
-      "effective": "2026-07-29T11:34:02+00:00", 
-      "end": null, 
-      "getObjSize": "593.9 KB", 
-      "getRemoteUrl": null, 
-      "head_title": null, 
-      "image_field": "image", 
-      "image_scales": {
-        "image": [
-          {
-            "content-type": "image/jpeg", 
-            "download": "@@images/image-1521-02808b306ff71d2378dbb6e7f1d9bad5.jpeg", 
-            "filename": "IMG_0453.jpeg", 
-            "height": 521, 
-            "scales": {
-              "great": {
-                "download": "@@images/image-1200-7567a1064c5ac54de298fbeab80b1a41.jpeg", 
-                "height": 411, 
+                "download": "@@images/image-1200-5f30810878c674cb6b42e75b895b5762.png", 
+                "height": 880, 
                 "width": 1200
               }, 
               "icon": {
-                "download": "@@images/image-32-5be1d1de1a4af79117cf0c434f0f4819.jpeg", 
-                "height": 10, 
-                "width": 32
-              }, 
-              "large": {
-                "download": "@@images/image-800-a5106aa831927785887c27c9ceff6467.jpeg", 
-                "height": 274, 
-                "width": 800
-              }, 
-              "larger": {
-                "download": "@@images/image-1000-facf21fdff96d6dee06246e00c3859d1.jpeg", 
-                "height": 342, 
-                "width": 1000
-              }, 
-              "mini": {
-                "download": "@@images/image-200-a7b27f5dcfd34a325ed6b9c6c1e76acc.jpeg", 
-                "height": 68, 
-                "width": 200
-              }, 
-              "preview": {
-                "download": "@@images/image-400-89474deff5132bb0b3d7aebd7f3dbd91.jpeg", 
-                "height": 137, 
-                "width": 400
-              }, 
-              "teaser": {
-                "download": "@@images/image-600-a7e8936b154fd35b10b75acd689a357a.jpeg", 
-                "height": 205, 
-                "width": 600
-              }, 
-              "thumb": {
-                "download": "@@images/image-128-25e48732938ba86828b904202ca7fdae.jpeg", 
-                "height": 43, 
-                "width": 128
-              }, 
-              "tile": {
-                "download": "@@images/image-64-1d8206fada3ae8d1ff135ae3d58ddee0.jpeg", 
-                "height": 21, 
-                "width": 64
-              }
-            }, 
-            "size": 608190, 
-            "width": 1521
-          }
-        ]
-      }, 
-      "mime_type": "text/plain", 
-      "nav_title": null, 
-      "review_state": "published", 
-      "start": null, 
-      "title": "ANPD publica Radar Tecnol\u00f3gico sobre deepfakes", 
-      "type_title": "Not\u00edcia"
-    }, 
-    {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/projeto-sandbox-regulatorio-de-ia-da-anpd-e-finalista-de-premio-internacional", 
-      "@type": "News Item", 
-      "description": "Iniciativa pioneira da Ag\u00eancia concorre na edi\u00e7\u00e3o 2026 do Global Privacy and Data Protection Awards e disputa tamb\u00e9m a categoria de voto popular ", 
-      "effective": "2026-09-16T12:19:53+00:00", 
-      "end": null, 
-      "getObjSize": "926.7 KB", 
-      "getRemoteUrl": null, 
-      "head_title": null, 
-      "image_field": "image", 
-      "image_scales": {
-        "image": [
-          {
-            "content-type": "image/jpeg", 
-            "download": "@@images/image-8192-59aa441f0eee89475940867eef16b24f.jpeg", 
-            "filename": "carrossel-Finalistas-do-GPA---Projeto-Sandbox-.jpg", 
-            "height": 2731, 
-            "scales": {
-              "great": {
-                "download": "@@images/image-1200-c6b9bd9479940632ebe13b6b7d7313a0.jpeg", 
-                "height": 400, 
-                "width": 1200
-              }, 
-              "huge": {
-                "download": "@@images/image-1600-e1eac617256286a0f4996980735de732.jpeg", 
-                "height": 533, 
-                "width": 1600
-              }, 
-              "icon": {
-                "download": "@@images/image-32-e6bfd219e5e5beec3577987cc4af71f9.jpeg", 
-                "height": 10, 
-                "width": 32
-              }, 
-              "large": {
-                "download": "@@images/image-800-853f54ddd47c3a35ce83e360ae96d490.jpeg", 
-                "height": 266, 
-                "width": 800
-              }, 
-              "larger": {
-                "download": "@@images/image-1000-ef05174939905c4f574f9296d7cd134f.jpeg", 
-                "height": 333, 
-                "width": 1000
-              }, 
-              "mini": {
-                "download": "@@images/image-200-9034c7e0e502825a76e1b604521f73cc.jpeg", 
-                "height": 66, 
-                "width": 200
-              }, 
-              "preview": {
-                "download": "@@images/image-400-8f8d03ff113aaf6e144985b5c3c7765c.jpeg", 
-                "height": 133, 
-                "width": 400
-              }, 
-              "teaser": {
-                "download": "@@images/image-600-eb7b0344fecd99d2911cb9833bbc6c5d.jpeg", 
-                "height": 200, 
-                "width": 600
-              }, 
-              "thumb": {
-                "download": "@@images/image-128-2d46997c6bb3fa4eea46a513e7ccdf35.jpeg", 
-                "height": 42, 
-                "width": 128
-              }, 
-              "tile": {
-                "download": "@@images/image-64-6f23a48e77babe8bdcaf08830130a4a6.jpeg", 
-                "height": 21, 
-                "width": 64
-              }
-            }, 
-            "size": 948933, 
-            "width": 8192
-          }
-        ]
-      }, 
-      "mime_type": "text/plain", 
-      "nav_title": null, 
-      "review_state": "published", 
-      "start": null, 
-      "title": "Projeto Sandbox Regulat\u00f3rio de IA da ANPD \u00e9 finalista de pr\u00eamio internacional", 
-      "type_title": "Not\u00edcia"
-    }, 
-    {
-      "@id": "https://www.gov.br/anpd/pt-br/cnpd/cnpd-encaminha-contribuicoes-prioritarias-para-a-agenda-regulatoria-da-anpd-2027-2028", 
-      "@type": "News Item", 
-      "description": "", 
-      "effective": "2026-07-09T13:00:00+00:00", 
-      "end": null, 
-      "getObjSize": "0 KB", 
-      "getRemoteUrl": null, 
-      "head_title": null, 
-      "image_field": "", 
-      "image_scales": null, 
-      "mime_type": "text/plain", 
-      "nav_title": null, 
-      "review_state": "published", 
-      "start": null, 
-      "title": "CNPD encaminha contribui\u00e7\u00f5es priorit\u00e1rias para a Agenda Regulat\u00f3ria da ANPD (2027\u20132028)", 
-      "type_title": "Not\u00edcia"
-    }, 
-    {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-lanca-versao-ingles-rt-ingles", 
-      "@type": "News Item", 
-      "description": "Tradu\u00e7\u00e3o do terceiro volume da s\u00e9rie amplia o conhecimento t\u00e9cnico produzido pela Ag\u00eancia para a comunidade internacional de prote\u00e7\u00e3o de dados ", 
-      "effective": "2026-07-23T21:32:00+00:00", 
-      "end": null, 
-      "getObjSize": "617.7 KB", 
-      "getRemoteUrl": null, 
-      "head_title": null, 
-      "image_field": "image", 
-      "image_scales": {
-        "image": [
-          {
-            "content-type": "image/jpeg", 
-            "download": "@@images/image-4500-010ea82b2b629480f99e02f686abac31.jpeg", 
-            "filename": "carrossel-redes_rt-ia-generativa_ingl\u00eas.jpg", 
-            "height": 1500, 
-            "scales": {
-              "great": {
-                "download": "@@images/image-1200-c279d18ab6b31d4a0979e55a8dc51bc6.jpeg", 
-                "height": 400, 
-                "width": 1200
-              }, 
-              "huge": {
-                "download": "@@images/image-1600-9eacb5a4a2a7754d6f71700a4b0c3ea4.jpeg", 
-                "height": 533, 
-                "width": 1600
-              }, 
-              "icon": {
-                "download": "@@images/image-32-641af216d1600c098aeed60ab736002e.jpeg", 
-                "height": 10, 
-                "width": 32
-              }, 
-              "large": {
-                "download": "@@images/image-800-8a09f5b79f2a462605cf8aaa47a0ac73.jpeg", 
-                "height": 266, 
-                "width": 800
-              }, 
-              "larger": {
-                "download": "@@images/image-1000-aebaa81cd05dee8424e1c6025cd810d2.jpeg", 
-                "height": 333, 
-                "width": 1000
-              }, 
-              "mini": {
-                "download": "@@images/image-200-0e2b0811cfdf8edb481a3ad652a23366.jpeg", 
-                "height": 66, 
-                "width": 200
-              }, 
-              "preview": {
-                "download": "@@images/image-400-810f267537de704794f77b731216ebad.jpeg", 
-                "height": 133, 
-                "width": 400
-              }, 
-              "teaser": {
-                "download": "@@images/image-600-c4535ba3771e7b87c4b6546837ce9831.jpeg", 
-                "height": 200, 
-                "width": 600
-              }, 
-              "thumb": {
-                "download": "@@images/image-128-3e79d8d305748c045771e6834000311f.jpeg", 
-                "height": 42, 
-                "width": 128
-              }, 
-              "tile": {
-                "download": "@@images/image-64-e15ee63683d56d5a49b0516c0d83379e.jpeg", 
-                "height": 21, 
-                "width": 64
-              }
-            }, 
-            "size": 632507, 
-            "width": 4500
-          }
-        ]
-      }, 
-      "mime_type": "text/plain", 
-      "nav_title": null, 
-      "review_state": "published", 
-      "start": null, 
-      "title": "ANPD lan\u00e7a vers\u00e3o em ingl\u00eas do Radar Tecnol\u00f3gico sobre Intelig\u00eancia Artificial Generativa", 
-      "type_title": "Not\u00edcia"
-    }, 
-    {
-      "@id": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-resultado-da-selecao-para-consultores-que-vao-elaborar-relatorios-em-protecao-de-dados", 
-      "@type": "News Item", 
-      "description": "Aprovados ser\u00e3o comunicados por e-mail, mas tamb\u00e9m podem acessar a p\u00e1gina do projeto e conferir o resultado  ", 
-      "effective": "2026-08-21T16:29:29+00:00", 
-      "end": null, 
-      "getObjSize": "551.5 KB", 
-      "getRemoteUrl": null, 
-      "head_title": null, 
-      "image_field": "image", 
-      "image_scales": {
-        "image": [
-          {
-            "content-type": "image/jpeg", 
-            "download": "@@images/image-4500-9d22f1861f83d8878fff20629cb3f404.jpeg", 
-            "filename": "carrossel-ANPD-e-PNUD.jpg", 
-            "height": 1500, 
-            "scales": {
-              "great": {
-                "download": "@@images/image-1200-a4bb5efcca3b699e2e18f8279a5a2bc7.jpeg", 
-                "height": 400, 
-                "width": 1200
-              }, 
-              "huge": {
-                "download": "@@images/image-1600-02b7a71a0c72532c4fd934741edd2cd5.jpeg", 
-                "height": 533, 
-                "width": 1600
-              }, 
-              "icon": {
-                "download": "@@images/image-32-6cd22d4ac5666692763358f9073e0d8f.jpeg", 
-                "height": 10, 
-                "width": 32
-              }, 
-              "large": {
-                "download": "@@images/image-800-bfec2cf104acf42c36416ae23b976c54.jpeg", 
-                "height": 266, 
-                "width": 800
-              }, 
-              "larger": {
-                "download": "@@images/image-1000-be02dbf2f7f0a7715e1f74a19d6b70cc.jpeg", 
-                "height": 333, 
-                "width": 1000
-              }, 
-              "mini": {
-                "download": "@@images/image-200-a5f95fecedde6ad3a21d3f44eabb8a3d.jpeg", 
-                "height": 66, 
-                "width": 200
-              }, 
-              "preview": {
-                "download": "@@images/image-400-0ca70e10390f67a98c93e1d9f4875a21.jpeg", 
-                "height": 133, 
-                "width": 400
-              }, 
-              "teaser": {
-                "download": "@@images/image-600-3ebe6dc04a18d8e401967e3ebed10f88.jpeg", 
-                "height": 200, 
-                "width": 600
-              }, 
-              "thumb": {
-                "download": "@@images/image-128-84e110d38f50527df837c55a533996f9.jpeg", 
-                "height": 42, 
-                "width": 128
-              }, 
-              "tile": {
-                "download": "@@images/image-64-5f3ba1fc64ce50d0cfc1f83a4c193649.jpeg", 
-                "height": 21, 
-                "width": 64
-              }
-            }, 
-            "size": 564750, 
-            "width": 4500
-          }
-        ]
-      }, 
-      "mime_type": "text/plain", 
-      "nav_title": null, 
-      "review_state": "published", 
-      "start": null, 
-      "title": "ANPD e PNUD divulgam resultado da sele\u00e7\u00e3o de consultores que v\u00e3o elaborar estudos sobre IA e prote\u00e7\u00e3o de dados", 
-      "type_title": "Not\u00edcia"
-    }
-  ], 
-  "items_total": 23
-}
+                "download": "@@images/image-32-c0e56063fc69242d67092a088af41df0.png", 
+                "height": 2
