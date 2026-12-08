@@ -33,6 +33,7 @@ import re
 from datetime import timedelta
 from urllib.parse import urljoin
 
+from . import tse_dje
 from .base import (
     BRT, Canal, Fonte, FonteIndisponivel, TOPICOS_BUSCA, data_iso, datetime, limpar_texto,
     normalizar, registrar,
@@ -113,6 +114,9 @@ class TSE(Fonte):
     nome = "TSE — Tribunal Superior Eleitoral"
     obrigatoria = True
     canais = [
+        Canal("atos recentes no Diário da Justiça Eletrônico do TSE",
+              tse_dje.INDEX, formato="html", parser="tse_dje", tipo_padrao="ato_normativo",
+              obrigatorio=False, opcoes={"coleta_complementar": True}),
         # ------------------------------------------------- API do portal (JSON)
         Canal(
             "atos normativos (portal oficial)", API, formato="json",
@@ -162,7 +166,25 @@ class TSE(Fonte):
         ),
     ]
 
+    def id_item(self, item):
+        if item.get("id_publicacao"):
+            return "tse_dje_" + item["id_publicacao"]
+        return super().id_item(item)
+
     def _coletar_html(self, ctx, canal):
+        if canal.parser == "tse_dje":
+            ctx.checar(5)
+            index = ctx.cliente.get(canal.url, timeout=12)
+            hoje = datetime.now(BRT).date().isoformat()
+            edicoes = [(url, stamp) for url, stamp in tse_dje.editions(index.texto)
+                       if stamp <= hoje] if index.ok else []
+            if not edicoes:
+                raise FonteIndisponivel(f"índice do DJE indisponível: {index.erro or 'sem edições'}")
+            itens = []
+            for url, stamp in edicoes:
+                ctx.checar(28)
+                itens.extend(tse_dje.acts(tse_dje.download(url), url, stamp))
+            return self._pos_processar(itens, canal)
         if canal.parser != "tse_compilada":
             return super()._coletar_html(ctx, canal)
         itens = []

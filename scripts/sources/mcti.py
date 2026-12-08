@@ -27,11 +27,53 @@ Evidência das sondas (CI, 17/09/2026): o RSS do portal do MCTI não existe
 gov.br responde 404 neste portal — por isso o MCTI não tem canal RSS e usa o
 DOU (fonte primária dos atos) + as páginas oficiais do portal.
 """
-from .base import (Canal, Fonte, TOPICOS_BUSCA, normalizar, registrar)
+import re
+from hashlib import sha256
+from datetime import timedelta
+from urllib.parse import urlsplit
+
+from .base import (BRT, Canal, Fonte, FonteIndisponivel, TOPICOS_BUSCA, data_iso,
+                   datetime, limpar_texto, normalizar, registrar)
 
 BUSCA = "https://www.in.gov.br/consulta/-/buscar/dou"
 ORGAO_MCTI = "Ministério da Ciência, Tecnologia e Inovação"
 PORTAL = "https://www.gov.br/mcti/pt-br"
+EMENTARIO = PORTAL + "/acesso-a-informacao/legislacao/Ementario/"
+_MESES = "Jan Fev Mar Abr Maio Jun Jul Ago Set Out Nov Dez".split()
+_EMENTARIO_HOSTS = {"sophiaweb.mctic.gov.br", "sophiaweb.mcti.gov.br",
+                   "pesquisa.in.gov.br", "www.in.gov.br", "www.gov.br"}
+
+
+def parse_ementario(html):
+    """Lê a data de publicação e a ementa da tabela oficial de atos."""
+    tabelas = re.findall(r'<table\b[^>]*summary="Ementario"[^>]*>(.*?)</table>',
+                         html, re.I | re.S)
+    if not tabelas:
+        raise FonteIndisponivel("ementário sem tabela oficial de atos")
+    itens = []
+    for tabela in tabelas:
+        for linha in re.findall(r"<tr\b[^>]*>(.*?)</tr>", tabela, re.I | re.S):
+            cols = re.findall(r"<td\b[^>]*>(.*?)</td>", linha, re.I | re.S)
+            if len(cols) != 2:
+                continue
+            data = data_iso(limpar_texto(cols[0], 150))
+            a = re.search(r'<a\b[^>]*href="([^"]+)"[^>]*>(.*?)</a>', cols[1], re.I | re.S)
+            if not a or not data:
+                continue
+            url = limpar_texto(a[1], 1000)
+            destino = urlsplit(url)
+            if destino.scheme != "https" or destino.hostname not in _EMENTARIO_HOSTS:
+                continue
+            titulo = limpar_texto(a[2], 300)
+            if not titulo:
+                continue
+            tipo = titulo.split()[0]
+            descricao = limpar_texto(cols[1][a.end():], 1000).lstrip("-–— ")
+            # Certos destinos são identificados pela query (Sophia, edição/página do DOU).
+            chave = sha256((url + "|" + normalizar(titulo)).encode()).hexdigest()[:24]
+            itens.append({"titulo": titulo, "descricao": descricao, "data": data,
+                          "link": url, "tipo": normalizar(tipo), "tipo_ato": tipo, "id_publicacao": chave})
+    return itens
 
 
 def _filtro_mcti(item):
@@ -64,11 +106,9 @@ class MCTI(Fonte):
                          r"(?:\d{4}/(?:0[1-9]|1[0-2])/)?[a-z0-9-]{8,}/?$"),
         ),
         Canal(
-            "portarias publicadas", PORTAL + "/acesso-a-informacao/legislacao/portarias",
-            formato="html", parser="plone_html", obrigatorio=False,
-            tipo_padrao="portaria",
-            padrao_href=(r"gov\.br/mcti/pt-br/acesso-a-informacao/legislacao/"
-                         r"(portarias|outros-atos-normativos)/[a-z0-9-]{5,}"),
+            "portarias e atos publicados (Ementário oficial)", EMENTARIO,
+            formato="html", parser="mcti_ementario", obrigatorio=False,
+            tipo_padrao="portaria", opcoes={"coleta_complementar": True},
         ),
         Canal(
             # Página "Assuntos" do MCTI: PBIA (Plano Brasileiro de IA),
@@ -82,3 +122,35 @@ class MCTI(Fonte):
                          r"|grandes-programas|lei-de-tics|lei-do-bem|padis|indicadores)"),
         ),
     ]
+
+
+    def _coletar_html(self, ctx, canal):
+        if canal.parser != "mcti_ementario":
+            return super()._coletar_html(ctx, canal)
+        hoje = datetime.now(BRT).date()
+        anterior = (hoje.replace(day=1) - timedelta(days=1))
+        paginas = {}
+        itens = []
+        for data in (hoje, anterior):
+            ano = EMENTARIO + str(data.year)
+            if ano not in paginas:
+                ctx.checar(5)
+                resp = ctx.cliente.get(ano)
+                if not resp.ok:
+                    raise FonteIndisponivel(f"índice do Ementário indisponível: {resp.erro}")
+                paginas[ano] = dict(re.findall(
+                    r'data-id="([^"]+)"\s+data-url="([^"]+)"', resp.texto))
+            url = paginas[ano].get(_MESES[data.month - 1], "")
+            if not re.fullmatch(re.escape(ano) + r"/[a-z_0-9-]+/?", url):
+                raise FonteIndisponivel(f"aba mensal oficial ausente no Ementário: {data:%Y-%m}")
+            ctx.checar(5)
+            resp = ctx.cliente.get(url)
+            if not resp.ok:
+                raise FonteIndisponivel(f"aba mensal indisponível: {resp.erro}")
+            itens.extend(parse_ementario(resp.texto))
+        return self._pos_processar(itens, canal)
+
+    def id_item(self, item):
+        if item.get("id_publicacao"):
+            return "mcti_ementario_" + item["id_publicacao"]
+        return super().id_item(item)
