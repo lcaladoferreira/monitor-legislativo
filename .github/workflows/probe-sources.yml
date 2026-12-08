@@ -15,10 +15,8 @@ on:
     branches: ["arena/**", "main"]
     paths:
       - ".github/probe-trigger"
-      - "scripts/probe_sources.py"
-      - "scripts/update_sources.py"
-      - "scripts/sources/**"
-      - ".github/workflows/probe-sources.yml"
+      # Diagnóstico só quando solicitado; em main a produção já consulta
+      # as mesmas fontes e não deve disputar os limites dos portais.
 
 permissions:
   contents: write

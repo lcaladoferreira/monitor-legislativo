@@ -128,13 +128,6 @@ class TSE(Fonte):
             parser="plone_search", tipo_padrao="noticia", obrigatorio=False,
             opcoes={"params": dict(NOTICIAS_NO_PORTAL)},
         ),
-        Canal(
-            "atos e notícias por tema (portal oficial)", API, formato="json",
-            parser="plone_search", tipo_padrao="ato_normativo",
-            obrigatorio=False, topicos=TOPICOS_BUSCA,
-            url_template=(API + "?SearchableText={topico}&b_size=20"
-                                "&sort_on=effective&sort_order=descending"),
-        ),
         # Superfícies oficiais complementares. O sucesso delas não substitui
         # consultas que falharam ao acervo, especialmente as do DOU.
         Canal("notícias oficiais (RSS do TSE)", RSS_OFICIAL,
@@ -146,6 +139,19 @@ class TSE(Fonte):
               opcoes={"coleta_complementar": True}),
         # ----------------------------------------------------------- DOU (HTML)
         Canal(
+            "resoluções do TSE (DOU, órgão/subórgão)", BUSCA, formato="html",
+            parser="dou_embutido", tipo_padrao="resolucao", dias=90,
+            filtro_tema=_filtro_resolucao_tse, padrao_href=r"/web/dou/-/",
+            url_template=(BUSCA + "?q=RESOLU%C3%87%C3%83O&s=todos"
+                                  "&exactDate=personalizado&sortType=0&delta=50"
+                                  "&currentPage=1&publishFrom={from}&publishTo={to}"
+                                  "&orgPrin=Poder%20Judici%C3%A1rio"
+                                  "&orgSub=Tribunal%20Superior%20Eleitoral"),
+        ),
+        # Consultas em lote por tema ficam por último: cada termo adiciona
+        # uma requisição. Assim um tema lento não impede RSS, compilação ou
+        # a consulta direta de resoluções no DOU.
+        Canal(
             "atos do TSE por tema (DOU)", BUSCA, formato="html", parser="dou_embutido",
             tipo_padrao="ato_normativo", topicos=TOPICOS_BUSCA, dias=90,
             filtro_tema=_filtro_tse, padrao_href=r"/web/dou/-/",
@@ -155,14 +161,11 @@ class TSE(Fonte):
                                   "Poder%20Judici%C3%A1rio"),
         ),
         Canal(
-            "resoluções do TSE (DOU, órgão/subórgão)", BUSCA, formato="html",
-            parser="dou_embutido", tipo_padrao="resolucao", dias=90,
-            filtro_tema=_filtro_resolucao_tse, padrao_href=r"/web/dou/-/",
-            url_template=(BUSCA + "?q=RESOLU%C3%87%C3%83O&s=todos"
-                                  "&exactDate=personalizado&sortType=0&delta=50"
-                                  "&currentPage=1&publishFrom={from}&publishTo={to}"
-                                  "&orgPrin=Poder%20Judici%C3%A1rio"
-                                  "&orgSub=Tribunal%20Superior%20Eleitoral"),
+            "atos e notícias por tema (portal oficial)", API, formato="json",
+            parser="plone_search", tipo_padrao="ato_normativo",
+            obrigatorio=False, topicos=TOPICOS_BUSCA,
+            url_template=(API + "?SearchableText={topico}&b_size=20"
+                                "&sort_on=effective&sort_order=descending"),
         ),
     ]
 

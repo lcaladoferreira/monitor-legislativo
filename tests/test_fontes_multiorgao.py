@@ -220,6 +220,15 @@ class RecuperacaoFontesTests(unittest.TestCase):
         self.assertTrue(any(c.formato == "rss" and c.url.endswith("/rss") for c in suplementos))
         self.assertRegex(list(next(c for c in suplementos if c.parser == "tse_compilada").urls())[0][1], r"/[0-9]{4}$")
 
+    def test_tse_consulta_rotas_diretas_antes_das_buscas_em_lote(self):
+        canais = instanciar("tse").canais
+        primeiro_lote = next(i for i, c in enumerate(canais) if c.topicos)
+        self.assertTrue(all(not c.topicos for c in canais[:primeiro_lote]))
+        diretos = canais[:primeiro_lote]
+        self.assertTrue(any(c.parser == "rss" for c in diretos))
+        self.assertTrue(any(c.parser == "tse_compilada" for c in diretos))
+        self.assertTrue(any(c.parser == "dou_embutido" and c.obrigatorio for c in diretos))
+
     def test_ficha_camara_repete_falha_transitoria(self):
         import update_legislation as monitor
 
