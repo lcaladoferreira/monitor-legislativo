@@ -17683,6 +17683,46 @@
       "selection_reason": "incorporado na criação do artigo",
       "processed_at": "2026-12-08T04:44:47-03:00",
       "run_id": null
+    },
+    "chg_9ca91fe36325923d": {
+      "change_id": "chg_9ca91fe36325923d",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-portaria-setad-mcti-n-10-645-de-26-de-novembro-de-2026-ea19a205",
+      "selection_reason": "ato tipo=Portaria órgão=mcti peso=10 → abaixo do limiar de novo artigo",
+      "processed_at": "2026-12-08T06:55:07-03:00",
+      "run_id": null
+    },
+    "chg_beb55cb693ae2c1f": {
+      "change_id": "chg_beb55cb693ae2c1f",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-portaria-setad-mcti-n-10-593-de-10-de-novembro-de-2026-c4483e40",
+      "selection_reason": "ato tipo=Portaria órgão=mcti peso=10 → abaixo do limiar de novo artigo",
+      "processed_at": "2026-12-08T06:55:07-03:00",
+      "run_id": null
+    },
+    "chg_b49a5fdf8e53ee56": {
+      "change_id": "chg_b49a5fdf8e53ee56",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-portaria-setad-mcti-n-10-592-de-10-de-novembro-de-2026-b28d0897",
+      "selection_reason": "ato tipo=Portaria órgão=mcti peso=10 → abaixo do limiar de novo artigo",
+      "processed_at": "2026-12-08T06:55:07-03:00",
+      "run_id": null
+    },
+    "chg_780de99a4454dec0": {
+      "change_id": "chg_780de99a4454dec0",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-portaria-mcti-n-10-575-de-5-de-novembro-de-2026-ae8436a5",
+      "selection_reason": "ato tipo=Portaria órgão=mcti peso=10 → abaixo do limiar de novo artigo",
+      "processed_at": "2026-12-08T06:55:07-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -17928,19 +17968,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-12T00:01:56-03:00",
-      "dia": "2026-11-12",
-      "mudancas_novas": 14,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 3,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 179,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-12T08:09:35-03:00",
       "dia": "2026-11-12",
@@ -18575,6 +18602,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 150,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-08T06:55:07-03:00",
+      "dia": "2026-12-08",
+      "mudancas_novas": 36,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 4,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 156,
       "run_id": null,
       "bootstrap": false
     }
