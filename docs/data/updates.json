@@ -7,6 +7,86 @@
   "mudancas": [
     {
       "data": "2026-12-07",
+      "titulo": "PL 5882/2026: Recebimento (registro incorporado)",
+      "descricao": "Em 2026-12-07, CCOM: Recebimento pelo(a) CCOM. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "tramitação",
+      "proposicao": "camara_pl_5882_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654736",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-12-04 — Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026.",
+      "valor_novo": "2026-12-07 — Recebimento pelo(a) CCOM.",
+      "data_deteccao": "2026-12-07",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654736",
+      "timestamp_execucao": "2026-12-07T18:51:47-03:00",
+      "id_execucao": "run_2026_12_07_1851"
+    },
+    {
+      "data": "2026-12-07",
+      "titulo": "PL 5826/2026: Recebimento (registro incorporado)",
+      "descricao": "Em 2026-12-07, CDC: Recebimento pelo(a) CDC. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "tramitação",
+      "proposicao": "camara_pl_5826_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652995",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-12-01 — Às Comissões deDefesa do Consumidor eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art.",
+      "valor_novo": "2026-12-07 — Recebimento pelo(a) CDC.",
+      "data_deteccao": "2026-12-07",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652995",
+      "timestamp_execucao": "2026-12-07T18:51:47-03:00",
+      "id_execucao": "run_2026_12_07_1851"
+    },
+    {
+      "data": "2026-12-07",
+      "titulo": "PL 5716/2026: Publicação de Proposição (registro incorporado)",
+      "descricao": "Em 2026-12-07, CCP: Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 08/12/2026. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "publicação",
+      "proposicao": "camara_pl_5716_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649657",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-12-01 — Apense-se à(ao) PL 4849/2026.Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
+      "valor_novo": "2026-12-07 — Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 08/12/2026.",
+      "data_deteccao": "2026-12-07",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649657",
+      "timestamp_execucao": "2026-12-07T18:51:47-03:00",
+      "id_execucao": "run_2026_12_07_1851"
+    },
+    {
+      "data": "2026-12-07",
+      "titulo": "PL 4348/2025: situação atualizada",
+      "descricao": "Situação passou de “Aprovação do Parecer (CCOM): Aprovado o Parecer.” para “Publicação de Proposição (CCP): Parecer recebido para publicação.”.",
+      "tipo": "parecer",
+      "proposicao": "camara_pl_4348_2025",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
+      "campo_alterado": "situacao",
+      "valor_anterior": "Aprovação do Parecer (CCOM): Aprovado o Parecer.",
+      "valor_novo": "Publicação de Proposição (CCP): Parecer recebido para publicação.",
+      "data_deteccao": "2026-12-07",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
+      "timestamp_execucao": "2026-12-07T18:51:47-03:00",
+      "id_execucao": "run_2026_12_07_1851"
+    },
+    {
+      "data": "2026-12-07",
+      "titulo": "PL 4348/2025: Publicação de Proposição (registro incorporado)",
+      "descricao": "Em 2026-12-07, CCP: Parecer recebido para publicação. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "parecer",
+      "proposicao": "camara_pl_4348_2025",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-12-03 — Recebimento pelo(a) CSAUDE, com as proposições PL-4416/2025, PL-4522/2025 apensadas.",
+      "valor_novo": "2026-12-07 — Parecer recebido para publicação.",
+      "data_deteccao": "2026-12-07",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
+      "timestamp_execucao": "2026-12-07T18:51:47-03:00",
+      "id_execucao": "run_2026_12_07_1851"
+    },
+    {
+      "data": "2026-12-07",
       "titulo": "ANPD lidera iniciativas visando a cooperação ibero-americana em reunião da RIPD na Argentina",
       "descricao": "À frente da presidência da Rede, Agência apresentou resultados do Sandbox de IA e compartilhou experiência brasileira em acordo de adequação com a União Europeia",
       "tipo": "nova notícia oficial",
@@ -23,6 +103,25 @@
       "data_deteccao": "2026-12-07",
       "timestamp_execucao": "2026-12-07T18:51:47-03:00",
       "id_execucao": "run_2026_12_07_1851"
+    },
+    {
+      "data": "2026-12-05",
+      "titulo": "MCTI inaugura infraestrutura de fortalecimento de cibersegurança de instituições de ensino no Piauí",
+      "descricao": "Nova estrutura executada pela RNP amplia a capacidade de prevenção, monitoramento e resposta a ameaças cibernéticas no Nordeste publicado 05/12/2026 15h31 Notícia",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_mcti_inaugura_infraestrutura_de_fortalecimento_de_ciberseg",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-inaugura-infraestrutura-de-fortalecimento-de-ciberseguranca-de-instituicoes-de-ensino-no-piaui",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-inaugura-infraestrutura-de-fortalecimento-de-ciberseguranca-de-instituicoes-de-ensino-no-piaui",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
     },
     {
       "data": "2026-12-04",
@@ -231,6 +330,25 @@
       "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2661951",
       "timestamp_execucao": "2026-12-04T05:35:31-03:00",
       "id_execucao": "run_2026_12_04_0535"
+    },
+    {
+      "data": "2026-12-03",
+      "titulo": "MCTI investe R$ 616 milhões em pesquisa e inovação na Bahia",
+      "descricao": "Recursos contemplam 24 projetos, incluindo a implementação do Centro Nacional de Inteligência Artificial para a Indústria, que receberá R$ 195 milhões publicado 03/12/2026 16h38 Notícia",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_mcti_investe_r_616_milhoes_em_pesquisa_e_inovacao_na_bahia",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-investe-r-616-milhoes-em-pesquisa-e-inovacao-na-bahia",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-investe-r-616-milhoes-em-pesquisa-e-inovacao-na-bahia",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
     },
     {
       "data": "2026-12-03",
@@ -719,6 +837,44 @@
       "id_execucao": "run_2026_12_03_1022"
     },
     {
+      "data": "2026-12-02",
+      "titulo": "Cid Manso de Mello Vianna assume direção do LNCC com foco na formação de especialistas e na inteligência artificial",
+      "descricao": "Cerimônia de posse contou com a participação da ministra Luciana Santos, que destacou o papel do laboratório na ampliação da capacidade computacional brasileira e na soberania tecnológica do país publicado 02/12/2026 15h52 Notícia </article",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_cid_manso_de_mello_vianna_assume_direcao_do_lncc_com_foco_",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/cid-manso-de-mello-vianna-assume-direcao-do-lncc-com-foco-na-formacao-de-especialistas-e-na-inteligencia-artificial",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/cid-manso-de-mello-vianna-assume-direcao-do-lncc-com-foco-na-formacao-de-especialistas-e-na-inteligencia-artificial",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
+    },
+    {
+      "data": "2026-12-02",
+      "titulo": "Brasil se destaca em fórum científico e prêmio de inovação do Brics, na Índia",
+      "descricao": "Com participação coordenada pelo MCTI, delegação brasileira reuniu 12 cientistas e inovadores em eventos de cooperação internacional na Índia publicado 02/12/2026 17h02 Notícia",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_brasil_se_destaca_em_forum_cientifico_e_premio_de_inovacao",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-se-destaca-em-forum-cientifico-e-premio-de-inovacao-do-brics-na-india",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-se-destaca-em-forum-cientifico-e-premio-de-inovacao-do-brics-na-india",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
+    },
+    {
       "data": "2026-12-01",
       "titulo": "Programas do CNJ e do Pnud levam inovação e direitos humanos ao Encontro Nacional do Poder Judiciário",
       "descricao": "Participantes do 20º Encontro Nacional do Poder Judiciário, realizado em Fortaleza (CE), entre 30 de novembro e 1º de dezembro, tiveram a oportunidade de conhecer iniciativas desenvolvidas pelo Conselho Nacional de Justiça (CNJ) em parceria com o Programa das Nações Unidas para o Desenvolvimento (Pnud). Os programas Fazendo Justiça, Justiça 4.0, Justiça [+Segura] e Justiça […]",
@@ -1093,6 +1249,44 @@
       "id_execucao": "run_2026_12_02_0749"
     },
     {
+      "data": "2026-12-01",
+      "titulo": "Brasil e China fortalecem cooperação industrial e tecnológica em reunião no MCTI",
+      "descricao": "Encontro bilateral discutiu oportunidades de parceria em áreas como inteligência artificial, semicondutores, minerais críticos e telecomunicações publicado 01/12/2026 19h24 Notícia",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_brasil_e_china_fortalecem_cooperacao_industrial_e_tecnolog",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-e-china-fortalecem-cooperacao-industrial-e-tecnologica-em-reuniao-no-mcti",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-e-china-fortalecem-cooperacao-industrial-e-tecnologica-em-reuniao-no-mcti",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
+    },
+    {
+      "data": "2026-12-01",
+      "titulo": "Brasil assume presidência de conferência ministerial sobre transformação digital na América Latina e no Caribe",
+      "descricao": "Ministra Luciana Santos participou do encontro, em São Paulo, que discute inteligência artificial, soberania digital e cooperação regional publicado 01/12/2026 17h23 Notícia",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_brasil_assume_presidencia_de_conferencia_ministerial_sobre",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-assume-presidencia-de-conferencia-ministerial-sobre-transformacao-digital-na-america-latina-e-no-caribe",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-assume-presidencia-de-conferencia-ministerial-sobre-transformacao-digital-na-america-latina-e-no-caribe",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
+    },
+    {
       "data": "2026-11-30",
       "titulo": "PL 5178/2026: Apensação (registro incorporado)",
       "descricao": "Em 2026-11-30, CPASF: Apensação desta proposição ao PL 3953/2024. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
@@ -1163,6 +1357,63 @@
       "id_execucao": "run_2026_12_02_0749"
     },
     {
+      "data": "2026-11-28",
+      "titulo": "Existe pé de pão?: como a curiosidade infantil se tornou projeto de popularização da ciência",
+      "descricao": "Iniciativa foi apresentada na 23ª Semana Nacional de Ciência e Tecnologia, na Esplanada dos Ministérios, em Brasília (DF) publicado 28/11/2026 12h32 Notícia <arti",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_existe_pe_de_pao_como_a_curiosidade_infantil_se_tornou_pro",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/existe-pe-de-pao-como-a-curiosidade-infantil-se-tornou-projeto-de-popularizacao-da-ciencia",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/existe-pe-de-pao-como-a-curiosidade-infantil-se-tornou-projeto-de-popularizacao-da-ciencia",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
+    },
+    {
+      "data": "2026-11-28",
+      "titulo": "Com um Universo inteiro no Sertão, investimentos em ciência ampliam protagonismo científico da Paraíba",
+      "descricao": "Com apoio do MCTI, radiotelescópio Bingo busca investigar um dos maiores mistérios da física moderna e impulsiona a formação de pesquisadores, o desenvolvimento de tecnologias nacionais e a criação de uma rota de turismo científico publicado 28/11/2026 12h33 Notícia",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_com_um_universo_inteiro_no_sertao_investimentos_em_ciencia",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/com-um-universo-inteiro-no-sertao-investimentos-em-ciencia-ampliam-protagonismo-cientifico-da-paraiba",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/com-um-universo-inteiro-no-sertao-investimentos-em-ciencia-ampliam-protagonismo-cientifico-da-paraiba",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
+    },
+    {
+      "data": "2026-11-27",
+      "titulo": "Programa do MCTI leva 6 mil equipes de escolas a caçar asteroides com dados reais da Nasa",
+      "descricao": "Seminário internacional promovido durante a 23ª Semana Nacional de Ciência e Tecnologia reuniu participantes de diferentes regiões do País e destacou o protagonismo feminino na construção da iniciativa publicado 27/11/2026 16h42 Notícia </a",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_programa_do_mcti_leva_6_mil_equipes_de_escolas_a_cacar_ast",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/programa-do-mcti-leva-6-mil-equipes-de-escolas-a-cacar-asteroides-com-dados-reais-da-nasa",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/programa-do-mcti-leva-6-mil-equipes-de-escolas-a-cacar-asteroides-com-dados-reais-da-nasa",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
+    },
+    {
       "data": "2026-11-27",
       "titulo": "Novembro Alerta: novas publicações ajudam a Justiça a se proteger de golpes digitais",
       "descricao": "Uma série de publicações de orientação sobre segurança cibernética estão disponíveis para profissionais de toda a Justiça brasileira. Cartilhas, guias práticos, glossário e boletim informativo integraram as ações da campanha Novembro Alerta, iniciativa do programa Justiça [+Segura] para conscientizar magistrados e servidores sobre formas de prevenir incidentes digitais e proteger dados, sistemas e serviços do […]",
@@ -1202,6 +1453,25 @@
     },
     {
       "data": "2026-11-27",
+      "titulo": "MCTI integra pacto de 8 anos pela agricultura familiar",
+      "descricao": "Portaria assinada em Brasília instala o comitê gestor do programa de pesquisa para pequenos produtores. Documento regulamenta o Programa Nacional de Pesquisa e Inovação para a Agricultura Familiar e a Agroecologia publicado 27/11/2026 18h56 Notícia </span",
+      "tipo": "regulamentação",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_mcti_integra_pacto_de_8_anos_pela_agricultura_familiar",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/mcti-integra-pacto-de-8-anos-pela-agricultura-familiar",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/mcti-integra-pacto-de-8-anos-pela-agricultura-familiar",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
+    },
+    {
+      "data": "2026-11-27",
       "titulo": "Fórum de memória da Justiça do Trabalho completa 20 anos com projeto de preservação digital",
       "descricao": "O Fórum Nacional Permanente em Defesa da Memória da Justiça do Trabalho (Memojutra) completa 20 anos em 2026. Como forma de destacar o marco histórico, magistrados e servidores que atuam na conservação e na preservação da memória da Justiça do Trabalho nos TRTs participaram de uma série de palestras na terça-feira (24), no Auditório Ministro […]",
       "tipo": "nova notícia oficial",
@@ -1218,6 +1488,44 @@
       "data_deteccao": "2026-11-30",
       "timestamp_execucao": "2026-11-30T19:31:38-03:00",
       "id_execucao": "run_2026_11_30_1931"
+    },
+    {
+      "data": "2026-11-27",
+      "titulo": "Futuro sobre as águas: barco voador desenvolvido na Amazônia entra na reta final de construção",
+      "descricao": "Tecnologia brasileira busca encurtar distâncias entre comunidades amazônicas. Simulador permite que visitantes assumam o comando do veículo na Semana Nacional de Ciência e Tecnologia, na Esplanada dos Ministérios publicado 27/11/2026 18h37 Notícia",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_futuro_sobre_as_aguas_barco_voador_desenvolvido_na_amazoni",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/futuro-sobre-as-aguas-barco-voador-desenvolvido-na-amazonia-entra-na-reta-final-de-construcao",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/futuro-sobre-as-aguas-barco-voador-desenvolvido-na-amazonia-entra-na-reta-final-de-construcao",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
+    },
+    {
+      "data": "2026-11-27",
+      "titulo": "Brasil fortalece cooperação internacional para enfrentar desafios da informação",
+      "descricao": "Seminário reuniu especialistas para discutir soberania informacional, combate à desinformação, redução das desigualdades e democratização do conhecimento científico publicado 27/11/2026 19h01 Notícia",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_brasil_fortalece_cooperacao_internacional_para_enfrentar_d",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/brasil-fortalece-cooperacao-internacional-para-enfrentar-desafios-da-informacao",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/brasil-fortalece-cooperacao-internacional-para-enfrentar-desafios-da-informacao",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
     },
     {
       "data": "2026-11-26",
@@ -1461,6 +1769,25 @@
     },
     {
       "data": "2026-11-26",
+      "titulo": "MCTI aproxima pesquisas em tecnologia assistiva das políticas públicas de inclusão",
+      "descricao": "Promovido no contexto da 23ª Semana Nacional de Ciência e Tecnologia, o seminário do SisAssistiva apresenta avanços das pesquisas brasileiras, marca o lançamento de publicação acessível e anuncia o início das obras do Polo.TA publicado 26/11/2026 18h17 Notícia",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_mcti_aproxima_pesquisas_em_tecnologia_assistiva_das_politi",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/mcti-aproxima-pesquisas-em-tecnologia-assistiva-das-politicas-publicas-de-inclusao",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/mcti-aproxima-pesquisas-em-tecnologia-assistiva-das-politicas-publicas-de-inclusao",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
+    },
+    {
+      "data": "2026-11-26",
       "titulo": "Inovação em comunicação pública: iniciativas do CNJ e do Pnud são destaque em atlas global",
       "descricao": "Experiências inovadoras na área de comunicação voltadas à transparência, à participação social e à inclusão foram reunidas em uma nova ferramenta do Pnud global. Lançado em novembro, o Atlas da Inovação em Comunicação Pública reúne 173 experiências inovadoras de comunicação pública de 50 países. O Brasil lidera a seleção, com 63 iniciativas mapeadas. Entre elas, estão […]",
       "tipo": "alteração de texto",
@@ -1499,6 +1826,25 @@
     },
     {
       "data": "2026-11-26",
+      "titulo": "Das mãos das marisqueiras à engenharia, ciência transforma saberes em tecnologia social",
+      "descricao": "Apresentada na 23ª Semana Nacional de Ciência e Tecnologia, pesquisa apoiada pelo MCTI desenvolve equipamento para melhorar as condições de trabalho e fortalecer a autonomia econômica de mulheres alagoanas publicado 26/11/2026 16h06 Notícia",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_das_maos_das_marisqueiras_a_engenharia_ciencia_transforma_",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/das-maos-das-marisqueiras-a-engenharia-ciencia-transforma-saberes-em-tecnologia-social",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/das-maos-das-marisqueiras-a-engenharia-ciencia-transforma-saberes-em-tecnologia-social",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
+    },
+    {
+      "data": "2026-11-26",
       "titulo": "ANPD e reguladores de outros 11 países firmam compromisso contra abuso sexual infantil e imagens íntimas geradas por IA",
       "descricao": "Posicionamento conjunto aprovado pela Rede GOSRN defende maior responsabilização das empresas de tecnologia e ação coordenada entre autoridades",
       "tipo": "nova notícia oficial",
@@ -1515,6 +1861,25 @@
       "data_deteccao": "2026-12-02",
       "timestamp_execucao": "2026-12-02T07:49:58-03:00",
       "id_execucao": "run_2026_12_02_0749"
+    },
+    {
+      "data": "2026-11-26",
+      "titulo": "23ª Semana Nacional de Ciência e Tecnologia recebe 600 estudantes da EJA",
+      "descricao": "A visita ocorreu na noite de quarta-feira (25) e o grupo pôde conhecer os estandes do maior evento de popularização da ciência do País. Mostra segue até domingo (29) publicado 26/11/2026 18h01 Notícia",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_23a_semana_nacional_de_ciencia_e_tecnologia_recebe_600_est",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/23a-semana-nacional-de-ciencia-e-tecnologia-recebe-600-estudantes-da-eja",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/23a-semana-nacional-de-ciencia-e-tecnologia-recebe-600-estudantes-da-eja",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
     },
     {
       "data": "2026-11-25",
@@ -2205,6 +2570,63 @@
     },
     {
       "data": "2026-11-25",
+      "titulo": "MCTI investe R$ 120 milhões em pesquisas para o desenvolvimento de tecnologias inovadoras para o SUS",
+      "descricao": "Seleção pública vai apoiar pesquisa sobre medicamentos, ensaios clínicos e aplicação de inteligência artificial em estudos na área da saúde publicado 25/11/2026 20h15 Notícia",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_mcti_investe_r_120_milhoes_em_pesquisas_para_o_desenvolvim",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/mcti-investe-r-120-milhoes-em-pesquisas-para-o-desenvolvimento-de-tecnologias-inovadoras-para-o-sus",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/mcti-investe-r-120-milhoes-em-pesquisas-para-o-desenvolvimento-de-tecnologias-inovadoras-para-o-sus",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
+    },
+    {
+      "data": "2026-11-25",
+      "titulo": "MCTI e Finep homenageiam mulheres que transformam ciência na 7ª Edição da premiação Mulheres Inovadoras",
+      "descricao": "A iniciativa destina R$ 3,6 milhões ao fortalecimento de startups lideradas por mulheres nas cinco regiões brasileiras publicado 25/11/2026 18h18 Notícia <article",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_mcti_e_finep_homenageiam_mulheres_que_transformam_ciencia_",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/mcti-e-finep-homenageiam-mulheres-que-transformam-ciencia-na-7a-edicao-da-premiacao-mulheres-inovadoras",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/mcti-e-finep-homenageiam-mulheres-que-transformam-ciencia-na-7a-edicao-da-premiacao-mulheres-inovadoras",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
+    },
+    {
+      "data": "2026-11-25",
+      "titulo": "Encontro reúne dirigentes de unidades de pesquisa vinculadas ao MCTI",
+      "descricao": "Evento envolve troca de informações e experiências e ajuda a atualizar políticas de inovação do ministério publicado 25/11/2026 17h53 Notícia <article class=\"tile",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_encontro_reune_dirigentes_de_unidades_de_pesquisa_vinculad",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/encontro-reune-dirigentes-de-unidades-de-pesquisa-vinculadas-ao-mcti",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/encontro-reune-dirigentes-de-unidades-de-pesquisa-vinculadas-ao-mcti",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
+    },
+    {
+      "data": "2026-11-25",
       "titulo": "EXTRATOS DE CONVÊNIOS",
       "descricao": "Tocantins-FAPTO OBJETO: Desenvolvimento do Projeto Pós-Graduação Lato Sensu em Gestão Estratégica da Inovação, Inteligência ... Artificial e Política de Ciência e Tecnologia VIGÊNCIA: 18 (dezoito) meses a contar da assinatura. SIGNATÁRIOS: Maria Santana Ferreira dos Santos Milhomem - Rei... (Extrato — Ministério da Educação/Fundação Universidade Federal do Tocantins)",
       "tipo": "nova publicação",
@@ -2354,6 +2776,44 @@
       "data_deteccao": "2026-11-25",
       "timestamp_execucao": "2026-11-25T19:30:59-03:00",
       "id_execucao": "run_2026_11_25_1930"
+    },
+    {
+      "data": "2026-11-25",
+      "titulo": "Brasil e países da América Latina e do Caribe discutem novas iniciativas de cooperação em ciência e tecnologia",
+      "descricao": "Reuniões bilaterais da ministra Luciana Santos abordaram projetos conjuntos e resultaram na assinatura de três memorandos de entendimento com Venezuela e Uruguai publicado 25/11/2026 20h35 Notícia",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_brasil_e_paises_da_america_latina_e_do_caribe_discutem_nov",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/brasil-e-paises-da-america-latina-e-do-caribe-discutem-novas-iniciativas-de-cooperacao-em-ciencia-e-tecnologia",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/brasil-e-paises-da-america-latina-e-do-caribe-discutem-novas-iniciativas-de-cooperacao-em-ciencia-e-tecnologia",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
+    },
+    {
+      "data": "2026-11-25",
+      "titulo": "Aliança Lusófona prevê internet via satélite e computadores para 18 territórios",
+      "descricao": "Infraestrutura vai apoiar pesquisas, formação profissional e compartilhamento de tecnologias para a segurança alimentar e nutricional publicado 25/11/2026 16h07 Notícia",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_alianca_lusofona_preve_internet_via_satelite_e_computadore",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/alianca-lusofona-preve-internet-via-satelite-e-computadores-para-18-territorios",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/alianca-lusofona-preve-internet-via-satelite-e-computadores-para-18-territorios",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
     },
     {
       "data": "2026-11-25",
@@ -2874,6 +3334,25 @@
       "data_deteccao": "2026-11-24",
       "timestamp_execucao": "2026-11-24T23:26:10-03:00",
       "id_execucao": "run_2026_11_24_2326"
+    },
+    {
+      "data": "2026-11-24",
+      "titulo": "23ª SNCT promove seminário de mulheres na economia circular",
+      "descricao": "Debate ocorreu nesta terça-feira (24). A programação da Semana Nacional de Ciência e Tecnologia segue até domingo (29) publicado 24/11/2026 20h10 Notícia",
+      "tipo": "nova notícia oficial",
+      "orgao": "mcti",
+      "item": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_23a_snct_promove_seminario_de_mulheres_na_economia_circula",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "fonte_url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/23a-snct-promove-seminario-de-mulheres-na-economia-circular",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/23a-snct-promove-seminario-de-mulheres-na-economia-circular",
+      "campo_alterado": null,
+      "valor_anterior": null,
+      "valor_novo": null,
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-07",
+      "timestamp_execucao": "2026-12-07T21:29:21-03:00",
+      "id_execucao": "run_2026_12_07_2129"
     },
     {
       "data": "2026-11-23",
@@ -13828,577 +14307,1036 @@
       "data_deteccao": "2026-10-28",
       "timestamp_execucao": "2026-10-28T05:28:59-03:00",
       "id_execucao": "run_2026_10_28_0528"
-    },
-    {
-      "data": "2026-10-28",
-      "titulo": "EXTRATO DE CONTRATO",
-      "descricao": "Decreto n. 10.024/19, do Decreto n. 8.538, de 06/10/2015, da Lei nº 13.709, de 14/08/2018 - Lei Geral de Proteção ... de Dados Pessoais (LGPD). Situação do Contrato: ativo Vigência: O CONTRATO DE FORNECIMENTO VIGERÁ PELO PRAZO DE VINTE E QUATRO (24) MESES, CONTADOS DA DATA DO RECEBIMENTO... (Extrato de Fornecimento — Ministério da Educação/Hospital de Clínicas de Porto Alegre)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_extrato_de_contrato_740874854",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/extrato-de-contrato-740874854",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/extrato-de-contrato-740874854",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-28",
-      "timestamp_execucao": "2026-10-28T05:28:59-03:00",
-      "id_execucao": "run_2026_10_28_0528"
-    },
-    {
-      "data": "2026-10-28",
-      "titulo": "EXTRATO DE CESSÃO DE USO",
-      "descricao": "Decreto n. 10.024/19, do Decreto n. 8.538, de 06/10/2015, da Lei nº 13.709, de 14/08/2018 - Lei Geral de Proteção ... de Dados Pessoais (LGPD). Objeto: cessão gratuita de uso de 07 (sete) bombas de infusão de seringa para anestesia, com tecnologia de Infusão Alvo-Controlada (TCI). Períod... (Extrato de Cessão de Uso — Ministério da Educação/Hospital de Clínicas de Porto Alegre)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_extrato_de_cessao_de_uso_740729639",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/extrato-de-cessao-de-uso-740729639",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/extrato-de-cessao-de-uso-740729639",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-28",
-      "timestamp_execucao": "2026-10-28T05:28:59-03:00",
-      "id_execucao": "run_2026_10_28_0528"
-    },
-    {
-      "data": "2026-10-28",
-      "titulo": "DESPACHO Nº 4.111, DE 26 DE OUTUBRO DE 2026",
-      "descricao": "Interessado: BEP Data Center Salto I Ltda., CNPJ 56.137.371/0001-74.DESPACHO Nº 4.111, DE 26 DE OUTUBRO DE 2026 Processo nº: 48500.024645/2026-71. Interessado: BEP Data Center Salto I Ltda., CNPJ 56.137.371/0001-74. Decisão: (i) declarar de utilidade pública, para instituição de servidão administrativa, a área de terra necessária à passagem d... (Despacho — Ministério de Minas e Energia/Agência Nacional de Energia Elétrica/Superintendência de Concessões, Permissões e Autorizações dos Serviços de Energia Elétrica)",
-      "tipo": "nova decisão",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_despacho_n_4_111_de_26_de_outubro_de_2026_740660714",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/despacho-n-4.111-de-26-de-outubro-de-2026-740660714",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/despacho-n-4.111-de-26-de-outubro-de-2026-740660714",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-28",
-      "timestamp_execucao": "2026-10-28T05:28:59-03:00",
-      "id_execucao": "run_2026_10_28_0528"
-    },
-    {
-      "data": "2026-10-28",
-      "titulo": "DESPACHO DE 27 DE OUTUBRO DE 2026",
-      "descricao": "promover a cooperação internacional, discutir o desenvolvimento responsável das tecnologias digitais e da inteligência ... artificial (IA), bem como aproximar governos, empresas, pesquisadores e especialistas do setor tecnológico uso das atribuições que lhe confere o inciso I do parágraf... (Despacho — Ministério da Ciência, Tecnologia e Inovação/Gabinete da Ministra)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_despacho_de_27_de_outubro_de_2026_740692357",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/despacho-de-27-de-outubro-de-2026-740692357",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/despacho-de-27-de-outubro-de-2026-740692357",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-28",
-      "timestamp_execucao": "2026-10-28T05:28:59-03:00",
-      "id_execucao": "run_2026_10_28_0528"
-    },
-    {
-      "data": "2026-10-28",
-      "titulo": "DESPACHO DE 27 DE OUTUBRO DE 2026",
-      "descricao": "promover a cooperação internacional, discutir o desenvolvimento responsável das tecnologias digitais e da inteligência ... artificial (IA), bem como aproximar governos, empresas, pesquisadores e especialistas do setor tecnológico uso das atribuições que lhe confere o inciso I do parágraf... (Despacho — Ministério da Ciência, Tecnologia e Inovação/Gabinete da Ministra)",
-      "tipo": "nova portaria",
-      "orgao": "mcti",
-      "item": "mcti_in_gov_br_web_dou_despacho_de_27_de_outubro_de_2026_740692357",
-      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — atos do MCTI por tema (DOU)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/despacho-de-27-de-outubro-de-2026-740692357",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/despacho-de-27-de-outubro-de-2026-740692357",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-28",
-      "timestamp_execucao": "2026-10-28T05:28:59-03:00",
-      "id_execucao": "run_2026_10_28_0528"
-    },
-    {
-      "data": "2026-10-28",
-      "titulo": "AVISO DE LICITAÇÃO",
-      "descricao": "Objeto: \"Contratação de Software de Gestão Pública (Plataforma de ERP Governamental), sob o Regime de Computação ... em Nuvem (Cloud Computing), visando ao Atendimento Integrado das Soluções Necessárias aos Poderes Executivo Eletrônico nº 58/2026 O Município de Sulina/PR, torna público, ... (Aviso — Prefeituras/Estado do Paraná/Prefeitura Municipal de Sulina)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_aviso_de_licitacao_740805981",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/aviso-de-licitacao-740805981",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/aviso-de-licitacao-740805981",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-28",
-      "timestamp_execucao": "2026-10-28T05:28:59-03:00",
-      "id_execucao": "run_2026_10_28_0528"
-    },
-    {
-      "data": "2026-10-28",
-      "titulo": "AVISO DE ADJUDICAÇÃO E HOMOLOGAÇÃO",
-      "descricao": "virtualização e 04 (quatro) destinados a backup, armazenamento e contingência, para ampliação e modernização do Data ... Center local e da infraestrutura de tecnologia da informação utilizada pela Secretaria Municipal de 08 (oito) servidores físicos, sendo 04 (quatro) destinados à virtua... (Aviso de Homologação e Adjudicação — Prefeituras/Estado do Rio Grande do Norte/Prefeitura Municipal de Mossoró)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_aviso_de_adjudicacao_e_homologacao_740721640",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/aviso-de-adjudicacao-e-homologacao-740721640",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/aviso-de-adjudicacao-e-homologacao-740721640",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "revisar",
-      "revisao_pendente": true,
-      "data_deteccao": "2026-10-28",
-      "timestamp_execucao": "2026-10-28T05:28:59-03:00",
-      "id_execucao": "run_2026_10_28_0528"
-    },
-    {
-      "data": "2026-10-28",
-      "titulo": "ATO Nº 2, DE 19 DE OUTUBRO DE 2026",
-      "descricao": "documentos será controlado de acordo com as atribuições dos usuários e com as regras de confidencialidade, proteção ... de dados e segurança da informação aplicáveis. § 4º A guarda poderá ser realizada exclusivamente em ... Público e nas normas internas da SPDM. § 1º A divulgação ou o fornecimento de informações observará a proteção ... de dados pessoais, o sigilo legal, a segurança da informação e a proteção de informações comerciais (Edital — Ineditoriais/ASSOCIAÇÃO PAULISTA PARA O DESENVOLVIMENTO DA MEDICINA)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_ato_n_2_de_19_de_outubro_de_2026_740773922",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/ato-n-2-de-19-de-outubro-de-2026-740773922",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/ato-n-2-de-19-de-outubro-de-2026-740773922",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-28",
-      "timestamp_execucao": "2026-10-28T05:28:59-03:00",
-      "id_execucao": "run_2026_10_28_0528"
-    },
-    {
-      "data": "2026-10-28",
-      "titulo": "ANPD publica versões traduzidas para outros idiomas dos Decretos nº 12.975 e nº 12.976 e da LGPD atualizada",
-      "descricao": "Iniciativa disponibiliza os normativos em inglês, espanhol e francês, e a LGPD revisada em inglês e espanhol para dar maior alcance internacional ao sistema regulatório brasileiro relacionado à proteção de dados e proteção de crianças, adolescentes e mulheres no ambiente digital",
-      "tipo": "nova notícia oficial",
-      "orgao": "anpd",
-      "item": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_versoes_traduzidas_para_outros_idiomas_dos_decretos_no_12_975",
-      "fonte": "ANPD — Autoridade Nacional de Proteção de Dados — notícias recentes",
-      "fonte_url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-versoes-traduzidas-para-outros-idiomas-dos-decretos-no-12-975-e-no-12-976-e-da-lgpd-atualizada",
-      "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-versoes-traduzidas-para-outros-idiomas-dos-decretos-no-12-975-e-no-12-976-e-da-lgpd-atualizada",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-28",
-      "timestamp_execucao": "2026-10-28T18:02:58-03:00",
-      "id_execucao": "run_2026_10_28_1802"
-    },
-    {
-      "data": "2026-10-28",
-      "titulo": "ANPD publica versões traduzidas para outros idiomas da LGPD e dos Decretos nº 12.975 e nº 12.976",
-      "descricao": "Iniciativa objetiva ampliar alcance internacional do sistema regulatório brasileiro relacionado à proteção de dados, de crianças, adolescentes e mulheres no ambiente digital",
-      "tipo": "alteração de texto",
-      "orgao": "anpd",
-      "item": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_versoes_traduzidas_para_outros_idiomas_dos_decretos_no_12_975",
-      "fonte": "ANPD — Autoridade Nacional de Proteção de Dados — notícias recentes",
-      "fonte_url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-versoes-traduzidas-para-outros-idiomas-dos-decretos-no-12-975-e-no-12-976-e-da-lgpd-atualizada",
-      "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-versoes-traduzidas-para-outros-idiomas-dos-decretos-no-12-975-e-no-12-976-e-da-lgpd-atualizada",
-      "campo_alterado": "texto",
-      "valor_anterior": "sha1:8a90c2374ebb2a6a",
-      "valor_novo": "sha1:6fb87a7103ba13d8",
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-28",
-      "timestamp_execucao": "2026-10-28T21:54:56-03:00",
-      "id_execucao": "run_2026_10_28_2154"
-    },
-    {
-      "data": "2026-10-28",
-      "titulo": "ANPD debate governança de dados durante conferência internacional que acontece na UnB",
-      "descricao": "Em sua 36ª edição, e primeira na América Latina, a Conferência Internacional da European Association for Research on Service destacou parte do evento para colocar em pauta a regulação para governança segura e eficaz dos dados",
-      "tipo": "nova notícia oficial",
-      "orgao": "anpd",
-      "item": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_debate_governanca_de_dados_durante_conferencia_internacional_que_acon",
-      "fonte": "ANPD — Autoridade Nacional de Proteção de Dados — notícias recentes",
-      "fonte_url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-debate-governanca-de-dados-durante-conferencia-internacional-que-acontece-na-unb",
-      "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-debate-governanca-de-dados-durante-conferencia-internacional-que-acontece-na-unb",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-28",
-      "timestamp_execucao": "2026-10-28T21:54:56-03:00",
-      "id_execucao": "run_2026_10_28_2154"
-    },
-    {
-      "data": "2026-10-28",
-      "titulo": "ANPD debate governança de dados durante conferência internacional que acontece na UnB",
-      "descricao": "Em sua 36ª edição, e primeira na América Latina, a Conferência Internacional da European Association for Research on Service colocou em pauta a regulação para governança segura e eficaz dos dados",
-      "tipo": "alteração de texto",
-      "orgao": "anpd",
-      "item": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_debate_governanca_de_dados_durante_conferencia_internacional_que_acon",
-      "fonte": "ANPD — Autoridade Nacional de Proteção de Dados — notícias recentes",
-      "fonte_url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-debate-governanca-de-dados-durante-conferencia-internacional-que-acontece-na-unb",
-      "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-debate-governanca-de-dados-durante-conferencia-internacional-que-acontece-na-unb",
-      "campo_alterado": "texto",
-      "valor_anterior": "sha1:2f8896bb51dc0f3b",
-      "valor_novo": "sha1:794280a3a6686193",
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-29",
-      "timestamp_execucao": "2026-10-29T11:17:06-03:00",
-      "id_execucao": "run_2026_10_29_1117"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "RIC 2595/2026: situação atualizada",
-      "descricao": "Situação passou de “Parecer do(a) Relator(a) (MESA): Parecer do Relator, Dep. Altineu Côrtes (PL-RJ), pela aprovação.” para “Distribuição (MESA): Aprovação pelo Presidente, Dep. Hugo Motta, \"ad referendum\" da Mesa, do parecer do senhor Deputado Altineu Côrtes, Primeiro Vice-Presidente, pelo encaminhamento.”.",
-      "tipo": "parecer",
-      "proposicao": "camara_ric_2595_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646306",
-      "campo_alterado": "situacao",
-      "valor_anterior": "Parecer do(a) Relator(a) (MESA): Parecer do Relator, Dep. Altineu Côrtes (PL-RJ), pela aprovação.",
-      "valor_novo": "Distribuição (MESA): Aprovação pelo Presidente, Dep. Hugo Motta, \"ad referendum\" da Mesa, do parecer do senhor Deputado Altineu Côrtes, Primeiro Vice-Presidente, pelo encaminhamento.",
-      "data_deteccao": "2026-10-27",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646306",
-      "timestamp_execucao": "2026-10-27T18:18:09-03:00",
-      "id_execucao": "run_2026_10_27_1818"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "RIC 2595/2026: Distribuição (registro incorporado)",
-      "descricao": "Em 2026-10-27, MESA: Aprovação pelo Presidente, Dep. Hugo Motta, \"ad referendum\" da Mesa, do parecer do senhor Deputado Altineu Côrtes, Primeiro Vice-Presidente, pelo encaminhamento. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "parecer",
-      "proposicao": "camara_ric_2595_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646306",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-09-24 — Parecer do Relator, Dep. Altineu Côrtes (PL-RJ), pela aprovação.",
-      "valor_novo": "2026-10-27 — Aprovação pelo Presidente, Dep. Hugo Motta, \"ad referendum\" da Mesa, do parecer do senhor Deputado Altineu Côrtes, Primeiro Vice-Presidente, pelo encaminhamento.",
-      "data_deteccao": "2026-10-27",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2646306",
-      "timestamp_execucao": "2026-10-27T18:18:09-03:00",
-      "id_execucao": "run_2026_10_27_1818"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PORTARIA SEXEC/MCTI Nº 689, DE 26 DE OUTUBRO DE 2026",
-      "descricao": "Projetos, Análise e Qualificação de Circuitos Eletrônicos, da Coordenação-Geral de Microeletrônica e Semicondutores o da competência que lhe foi subdelegada pela Portaria MCTI nº 9.320, de 21 de agosto de 2025, publicada no Diário Oficial da União do dia 22 subsequente, e tendo em vista o disposto no Decreto nº 11.493, de 17 de abril de 2023, ... (Portaria — Ministério da Ciência, Tecnologia e Inovação/Secretaria Executiva)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_portaria_sexec_mcti_n_689_de_26_de_outubro_de_2026_740475068",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-sexec/mcti-n-689-de-26-de-outubro-de-2026-740475068",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-sexec/mcti-n-689-de-26-de-outubro-de-2026-740475068",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T02:02:43-03:00",
-      "id_execucao": "run_2026_10_27_0202"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PORTARIA SEXEC/MCTI Nº 689, DE 26 DE OUTUBRO DE 2026",
-      "descricao": "Projetos, Análise e Qualificação de Circuitos Eletrônicos, da Coordenação-Geral de Microeletrônica e Semicondutores o da competência que lhe foi subdelegada pela Portaria MCTI nº 9.320, de 21 de agosto de 2025, publicada no Diário Oficial da União do dia 22 subsequente, e tendo em vista o disposto no Decreto nº 11.493, de 17 de abril de 2023, ... (Portaria — Ministério da Ciência, Tecnologia e Inovação/Secretaria Executiva)",
-      "tipo": "nova portaria",
-      "orgao": "mcti",
-      "item": "mcti_in_gov_br_web_dou_portaria_sexec_mcti_n_689_de_26_de_outubro_de_2026_740475068",
-      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — atos do MCTI por tema (DOU)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-sexec/mcti-n-689-de-26-de-outubro-de-2026-740475068",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-sexec/mcti-n-689-de-26-de-outubro-de-2026-740475068",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T02:02:43-03:00",
-      "id_execucao": "run_2026_10_27_0202"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PORTARIA SEXEC/MCTI Nº 688, DE 26 DE OUTUBRO DE 2026",
-      "descricao": "Projetos, Análise e Qualificação de Circuitos Eletrônicos, da Coordenação-Geral de Microeletrônica e Semicondutores o da competência que lhe foi subdelegada pela Portaria MCTI nº 9.320, de 21 de agosto de 2025, publicada no Diário Oficial da União do dia 22 subsequente, e tendo em vista o disposto no Decreto nº 11.493, de 17 de abril de 2023, ... (Portaria — Ministério da Ciência, Tecnologia e Inovação/Secretaria Executiva)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_portaria_sexec_mcti_n_688_de_26_de_outubro_de_2026_740469619",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-sexec/mcti-n-688-de-26-de-outubro-de-2026-740469619",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-sexec/mcti-n-688-de-26-de-outubro-de-2026-740469619",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T02:02:43-03:00",
-      "id_execucao": "run_2026_10_27_0202"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PORTARIA SEXEC/MCTI Nº 688, DE 26 DE OUTUBRO DE 2026",
-      "descricao": "Projetos, Análise e Qualificação de Circuitos Eletrônicos, da Coordenação-Geral de Microeletrônica e Semicondutores o da competência que lhe foi subdelegada pela Portaria MCTI nº 9.320, de 21 de agosto de 2025, publicada no Diário Oficial da União do dia 22 subsequente, e tendo em vista o disposto no Decreto nº 11.493, de 17 de abril de 2023, ... (Portaria — Ministério da Ciência, Tecnologia e Inovação/Secretaria Executiva)",
-      "tipo": "nova portaria",
-      "orgao": "mcti",
-      "item": "mcti_in_gov_br_web_dou_portaria_sexec_mcti_n_688_de_26_de_outubro_de_2026_740469619",
-      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — atos do MCTI por tema (DOU)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-sexec/mcti-n-688-de-26-de-outubro-de-2026-740469619",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-sexec/mcti-n-688-de-26-de-outubro-de-2026-740469619",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T02:02:43-03:00",
-      "id_execucao": "run_2026_10_27_0202"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PORTARIA SEXEC/MCTI Nº 687, DE 26 DE OUTUBRO DE 2026",
-      "descricao": "Projetos, Análise e Qualificação de Circuitos Eletrônicos, da Coordenação-Geral de Microeletrônica e Semicondutores o da competência que lhe foi subdelegada pela Portaria MCTI nº 9.320, de 21 de agosto de 2025, publicada no Diário Oficial da União do dia 22 subsequente, e tendo em vista o disposto no Decreto nº 11.493, de 17 de abril de 2023, ... (Portaria — Ministério da Ciência, Tecnologia e Inovação/Secretaria Executiva)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_portaria_sexec_mcti_n_687_de_26_de_outubro_de_2026_740476330",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-sexec/mcti-n-687-de-26-de-outubro-de-2026-740476330",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-sexec/mcti-n-687-de-26-de-outubro-de-2026-740476330",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T02:02:43-03:00",
-      "id_execucao": "run_2026_10_27_0202"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PORTARIA SEXEC/MCTI Nº 687, DE 26 DE OUTUBRO DE 2026",
-      "descricao": "Projetos, Análise e Qualificação de Circuitos Eletrônicos, da Coordenação-Geral de Microeletrônica e Semicondutores o da competência que lhe foi subdelegada pela Portaria MCTI nº 9.320, de 21 de agosto de 2025, publicada no Diário Oficial da União do dia 22 subsequente, e tendo em vista o disposto no Decreto nº 11.493, de 17 de abril de 2023, ... (Portaria — Ministério da Ciência, Tecnologia e Inovação/Secretaria Executiva)",
-      "tipo": "nova portaria",
-      "orgao": "mcti",
-      "item": "mcti_in_gov_br_web_dou_portaria_sexec_mcti_n_687_de_26_de_outubro_de_2026_740476330",
-      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — atos do MCTI por tema (DOU)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-sexec/mcti-n-687-de-26-de-outubro-de-2026-740476330",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-sexec/mcti-n-687-de-26-de-outubro-de-2026-740476330",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T02:02:43-03:00",
-      "id_execucao": "run_2026_10_27_0202"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PORTARIA SEFIC/MINC Nº 734, DE 26 DE OUTUBRO DE 2026",
-      "descricao": "de núcleo de cultura destinado à oferta de curso livre de formação em cultura digital, tecnologia e inteligência ... artificial aplicadas à economia criativa, com carga horária de 480 horas, estruturado em eixos formativosPORTARIA SEFIC/MINC Nº 734, DE 26 DE OUTUBRO DE 2026 O SECRETÁRIO ... (Portaria — Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_portaria_sefic_minc_n_734_de_26_de_outubro_de_2026_740424839",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-sefic/minc-n-734-de-26-de-outubro-de-2026-740424839",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-sefic/minc-n-734-de-26-de-outubro-de-2026-740424839",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "revisar",
-      "revisao_pendente": true,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T02:02:43-03:00",
-      "id_execucao": "run_2026_10_27_0202"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PORTARIA Nº 651, DE 26 DE OUTUBRO DE 2026",
-      "descricao": "dos Recursos de Tecnologia da Informação - GSISP, de nível intermediário, na área de Infraestrutura e Plataformas ... Digitais , a contar de 27/10/2026, conforme aprovação no processo seletivo simplificado regido pelo Edital da Autarquia, aprovada pelo Decreto nº 11.221, de 05 de outubro ... (Portaria — Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Instituto Nacional de Metrologia, Qualidade e Tecnologia)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_portaria_n_651_de_26_de_outubro_de_2026_740449172",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-n-651-de-26-de-outubro-de-2026-740449172",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-n-651-de-26-de-outubro-de-2026-740449172",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "revisar",
-      "revisao_pendente": true,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T02:02:43-03:00",
-      "id_execucao": "run_2026_10_27_0202"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PORTARIA MPA Nº 764, DE 5 DE OUTUBRO DE 2026",
-      "descricao": "PORTARIA MPA Nº 764, DE 5 DE OUTUBRO DE 2026 Institui a Política de Proteção de Dados Pessoais no âmbito ... os agentes públicos compreendam suas responsabilidades e os procedimentos de proteção de dados pessoais ... Art. 8º As normas, procedimentos e orientações relacionados com a proteção de dados pessoais, elaborados ... As ações de proteção de dados pessoais devem estar integradas à segurança da informação, observada a ... Os integrantes do Comitê Temático de Proteção de Dados Pessoais — CPDP, instituído através da Portaria (Portaria — Ministério da Pesca e Aquicultura/Gabinete do Ministro",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_portaria_mpa_n_764_de_5_de_outubro_de_2026_740446328",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-mpa-n-764-de-5-de-outubro-de-2026-740446328",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-mpa-n-764-de-5-de-outubro-de-2026-740446328",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T02:02:43-03:00",
-      "id_execucao": "run_2026_10_27_0202"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PORTARIA FBN Nº 86, DE 6 DE OUTUBRO DE 2026",
-      "descricao": "CAPÍTULO XI DO USO DE INTELIGÊNCIA ARTIFICIAL NA ATIVIDADE DE AUDITORIA INTERNA Art. 25. ... A Auditoria Interna poderá utilizar ferramentas de Inteligência Artificial - IA e outras tecnologias ... O uso de Inteligência Artificial não afasta nem transfere a responsabilidade técnica, profissional e ... É vedada a inserção, em ferramentas de Inteligência Artificial , de informações classificadas, sigilosas (Portaria — Ministério da Cultura/Fundação Biblioteca Nacional)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_portaria_fbn_n_86_de_6_de_outubro_de_2026_740438437",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-fbn-n-86-de-6-de-outubro-de-2026-740438437",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-fbn-n-86-de-6-de-outubro-de-2026-740438437",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T02:02:43-03:00",
-      "id_execucao": "run_2026_10_27_0202"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PORTARIA AGU Nº 365, DE 26 DE OUTUBRO DE 2026",
-      "descricao": "encargo de substituto eventual de Coordenador-Geral, código FCE 1.13 (21015380), da Coordenação-Geral de Inteligência ... Artificial e Gestão do Conhecimento, do Departamento de Transformação Digital e Inovação, da Secretaria da Presidência da República nº 455, de 22 de setembro de 2020,... (Portaria — Presidência da República/Advocacia-Geral da União)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_portaria_agu_n_365_de_26_de_outubro_de_2026_740444806",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-agu-n-365-de-26-de-outubro-de-2026-740444806",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-agu-n-365-de-26-de-outubro-de-2026-740444806",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T02:02:43-03:00",
-      "id_execucao": "run_2026_10_27_0202"
-    },
-    {
-      "data": "2026-10-27",
-      "titulo": "PORTARIA AGU Nº 364, DE 26 DE OUTUBRO DE 2026",
-      "descricao": "Função Comissionada Executiva de Coordenador-Geral, código FCE 1.13 (21015380), da Coordenação-Geral de Inteligência ... Artificial e Gestão do Conhecimento, do Departamento de Transformação Digital e Inovação, da Secretarias atribuições que lhe confere o art. 4º, da Lei Complementar nº ... (Portaria — Presidência da República/Advocacia-Geral da União)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_portaria_agu_n_364_de_26_de_outubro_de_2026_740444727",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-agu-n-364-de-26-de-outubro-de-2026-740444727",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-agu-n-364-de-26-de-outubro-de-2026-740444727",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-10-27",
-      "timestamp_execucao": "2026-10-27T02:02:43-03:00",
-      "id_execucao": "run_2026_10_27_0202"
-    },
-    {
-      "data": "2026-12-07",
-      "titulo": "PL 5882/2026: Recebimento (registro incorporado)",
-      "descricao": "Em 2026-12-07, CCOM: Recebimento pelo(a) CCOM. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "tramitação",
-      "proposicao": "camara_pl_5882_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654736",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-12-04 — Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 05/12/2026.",
-      "valor_novo": "2026-12-07 — Recebimento pelo(a) CCOM.",
-      "data_deteccao": "2026-12-07",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654736",
-      "timestamp_execucao": "2026-12-07T18:51:47-03:00",
-      "id_execucao": "run_2026_12_07_1851"
-    },
-    {
-      "data": "2026-12-07",
-      "titulo": "PL 5826/2026: Recebimento (registro incorporado)",
-      "descricao": "Em 2026-12-07, CDC: Recebimento pelo(a) CDC. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "tramitação",
-      "proposicao": "camara_pl_5826_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652995",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-12-01 — Às Comissões deDefesa do Consumidor eConstituição e Justiça e de Cidadania (Art. 54, RICD).Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art.",
-      "valor_novo": "2026-12-07 — Recebimento pelo(a) CDC.",
-      "data_deteccao": "2026-12-07",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2652995",
-      "timestamp_execucao": "2026-12-07T18:51:47-03:00",
-      "id_execucao": "run_2026_12_07_1851"
-    },
-    {
-      "data": "2026-12-07",
-      "titulo": "PL 5716/2026: Publicação de Proposição (registro incorporado)",
-      "descricao": "Em 2026-12-07, CCP: Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 08/12/2026. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "publicação",
-      "proposicao": "camara_pl_5716_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649657",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-12-01 — Apense-se à(ao) PL 4849/2026.Proposição Sujeita à Apreciação do Plenário.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
-      "valor_novo": "2026-12-07 — Encaminhada à publicação. Publicação Inicial em avulso e no DCD de 08/12/2026.",
-      "data_deteccao": "2026-12-07",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2649657",
-      "timestamp_execucao": "2026-12-07T18:51:47-03:00",
-      "id_execucao": "run_2026_12_07_1851"
-    },
-    {
-      "data": "2026-12-07",
-      "titulo": "PL 4348/2025: situação atualizada",
-      "descricao": "Situação passou de “Aprovação do Parecer (CCOM): Aprovado o Parecer.” para “Publicação de Proposição (CCP): Parecer recebido para publicação.”.",
-      "tipo": "parecer",
-      "proposicao": "camara_pl_4348_2025",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
-      "campo_alterado": "situacao",
-      "valor_anterior": "Aprovação do Parecer (CCOM): Aprovado o Parecer.",
-      "valor_novo": "Publicação de Proposição (CCP): Parecer recebido para publicação.",
-      "data_deteccao": "2026-12-07",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
-      "timestamp_execucao": "2026-12-07T18:51:47-03:00",
-      "id_execucao": "run_2026_12_07_1851"
-    },
-    {
-      "data": "2026-12-07",
-      "titulo": "PL 4348/2025: Publicação de Proposição (registro incorporado)",
-      "descricao": "Em 2026-12-07, CCP: Parecer recebido para publicação. Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "parecer",
-      "proposicao": "camara_pl_4348_2025",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-12-03 — Recebimento pelo(a) CSAUDE, com as proposições PL-4416/2025, PL-4522/2025 apensadas.",
-      "valor_novo": "2026-12-07 — Parecer recebido para publicação.",
-      "data_deteccao": "2026-12-07",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555351",
-      "timestamp_execucao": "2026-12-07T18:51:47-03:00",
-      "id_execucao": "run_2026_12_07_1851"
     }
   ],
   "execucoes": [
+    {
+      "id": "run_2026_12_07_2129",
+      "data_hora": "2026-12-07T21:29:21-03:00",
+      "tipo": "atualizacao",
+      "status": "parcial",
+      "motor": {
+        "orcamento_segundos": 1500,
+        "max_novas": 25,
+        "workers": 5,
+        "http_concorrencia": 4
+      },
+      "proposicoes_monitoradas": 186,
+      "sugestoes_curadoria": [],
+      "resumo": "Verificação automática: 188 fichas consultadas, 0 proposições atualizadas, 0 novas, 0 mudanças detectadas, 0 eventos adicionados.",
+      "proposicoes_verificadas": 188,
+      "proposicoes_atualizadas": 0,
+      "novas_proposicoes": 0,
+      "novas_leis_regulamentos": 0,
+      "mudancas_detectadas": 0,
+      "eventos_adicionados": 0,
+      "fontes_consultadas": [
+        "API de Dados Abertos da Câmara dos Deputados — deputados (relator)",
+        "API de Dados Abertos da Câmara dos Deputados — eventos (agenda)",
+        "API de Dados Abertos da Câmara dos Deputados — proposições (detalhe)",
+        "API de Dados Abertos da Câmara dos Deputados — tramitações",
+        "API de Dados Abertos da Câmara dos Deputados — votações",
+        "API de Dados Abertos do Senado Federal — matérias (detalhe)",
+        "API de Dados Abertos do Senado Federal — movimentações",
+        "API de Dados Abertos do Senado Federal — relatorias"
+      ],
+      "erros": [],
+      "observacao": "Nada foi inventado: todos os registros novos ou alterados citam a URL oficial. Registros automáticos aguardam curadoria editorial. Status global: PARCIAL — fontes com falha: dou, tse.",
+      "duracao_segundos": 299,
+      "orcamento_segundos": 1500,
+      "orcamento_restante_segundos": 1200,
+      "fases_segundos": {
+        "agenda_eventos": 2.0,
+        "atualizacao_proposicoes": 139.3,
+        "descoberta_camara": 8.0,
+        "descoberta_senado": 4.2,
+        "fontes_multiorgao": 146.1
+      },
+      "http": {
+        "chamadas": 632,
+        "cache": 64,
+        "falhas": 1,
+        "tempo_total": 485.75,
+        "por_endpoint": {
+          "camara:deputados/{id}": {
+            "chamadas": 42,
+            "falhas": 0,
+            "tempo_total": 24.82
+          },
+          "camara:eventos": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.65
+          },
+          "camara:proposicoes": {
+            "chamadas": 14,
+            "falhas": 0,
+            "tempo_total": 17.08
+          },
+          "camara:proposicoes/{id}": {
+            "chamadas": 167,
+            "falhas": 0,
+            "tempo_total": 110.95
+          },
+          "camara:proposicoes/{id}/tramitacoes": {
+            "chamadas": 155,
+            "falhas": 1,
+            "tempo_total": 103.93
+          },
+          "camara:proposicoes/{id}/votacoes": {
+            "chamadas": 156,
+            "falhas": 0,
+            "tempo_total": 106.43
+          },
+          "senado:138790": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.08
+          },
+          "senado:139586": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.06
+          },
+          "senado:147434": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:157233": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.73
+          },
+          "senado:158816": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.23
+          },
+          "senado:164831": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.07
+          },
+          "senado:172683": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.06
+          },
+          "senado:172783": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:172838": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:172856": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.37
+          },
+          "senado:172900": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.06
+          },
+          "senado:172910": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:172996": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.06
+          },
+          "senado:173016": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.1
+          },
+          "senado:173045": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:173133": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.5
+          },
+          "senado:173258": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.31
+          },
+          "senado:173322": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.35
+          },
+          "senado:173474": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.55
+          },
+          "senado:173567": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.4
+          },
+          "senado:173616": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.31
+          },
+          "senado:174154": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.07
+          },
+          "senado:174212": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.11
+          },
+          "senado:174481": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.39
+          },
+          "senado:174521": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.08
+          },
+          "senado:174866": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.11
+          },
+          "senado:174922": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.4
+          },
+          "senado:174923": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.13
+          },
+          "senado:175362": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.19
+          },
+          "senado:176161": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.07
+          },
+          "senado:176384": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.06
+          },
+          "senado:176454": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.28
+          },
+          "senado:movimentacoes/138790": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 3.27
+          },
+          "senado:movimentacoes/139586": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 2.94
+          },
+          "senado:movimentacoes/147434": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 3.31
+          },
+          "senado:movimentacoes/157233": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 2.2
+          },
+          "senado:movimentacoes/158816": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 2.27
+          },
+          "senado:movimentacoes/164831": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.31
+          },
+          "senado:movimentacoes/172683": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.18
+          },
+          "senado:movimentacoes/172783": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.13
+          },
+          "senado:movimentacoes/172838": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.13
+          },
+          "senado:movimentacoes/172856": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.23
+          },
+          "senado:movimentacoes/172900": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.41
+          },
+          "senado:movimentacoes/172910": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.12
+          },
+          "senado:movimentacoes/172996": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.12
+          },
+          "senado:movimentacoes/173016": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.12
+          },
+          "senado:movimentacoes/173045": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.14
+          },
+          "senado:movimentacoes/173133": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.49
+          },
+          "senado:movimentacoes/173258": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.15
+          },
+          "senado:movimentacoes/173322": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.11
+          },
+          "senado:movimentacoes/173474": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.11
+          },
+          "senado:movimentacoes/173567": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.07
+          },
+          "senado:movimentacoes/173616": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.17
+          },
+          "senado:movimentacoes/174154": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.14
+          },
+          "senado:movimentacoes/174212": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.1
+          },
+          "senado:movimentacoes/174481": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.59
+          },
+          "senado:movimentacoes/174521": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.14
+          },
+          "senado:movimentacoes/174866": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.08
+          },
+          "senado:movimentacoes/174922": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.29
+          },
+          "senado:movimentacoes/174923": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.23
+          },
+          "senado:movimentacoes/175362": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.11
+          },
+          "senado:movimentacoes/176161": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.12
+          },
+          "senado:movimentacoes/176384": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.12
+          },
+          "senado:movimentacoes/176454": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.13
+          },
+          "senado:pesquisa/lista": {
+            "chamadas": 3,
+            "falhas": 0,
+            "tempo_total": 3.29
+          },
+          "senado:relatorias/139586": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:relatorias/147434": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:relatorias/157233": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.4
+          },
+          "senado:relatorias/158816": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.04
+          },
+          "senado:relatorias/164831": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.04
+          },
+          "senado:relatorias/172783": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.06
+          },
+          "senado:relatorias/172838": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:relatorias/172856": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.04
+          },
+          "senado:relatorias/172900": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.33
+          },
+          "senado:relatorias/172910": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.04
+          },
+          "senado:relatorias/173016": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.12
+          },
+          "senado:relatorias/173045": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.4
+          },
+          "senado:relatorias/173133": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.3
+          },
+          "senado:relatorias/173258": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.22
+          },
+          "senado:relatorias/173322": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.06
+          },
+          "senado:relatorias/173474": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.09
+          },
+          "senado:relatorias/173567": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.09
+          },
+          "senado:relatorias/173616": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:relatorias/174154": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.2
+          },
+          "senado:relatorias/174212": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.07
+          },
+          "senado:relatorias/174481": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.04
+          },
+          "senado:relatorias/174521": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.04
+          },
+          "senado:relatorias/174866": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.06
+          },
+          "senado:relatorias/174922": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.38
+          },
+          "senado:relatorias/174923": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.39
+          },
+          "senado:relatorias/175362": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:relatorias/176161": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.06
+          },
+          "senado:relatorias/176384": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.04
+          },
+          "senado:relatorias/176454": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.05
+          }
+        }
+      },
+      "fim": "2026-12-07T21:34:21-03:00",
+      "proposicoes_pendentes": 0,
+      "proposicoes_distintas_verificadas": 186,
+      "cobertura_pct": 100.0,
+      "snapshot_dataset": {
+        "proposicoes_total": 186,
+        "por_situacao": {
+          "aprovada_lei": 2,
+          "arquivada": 11,
+          "em_tramitacao": 173
+        },
+        "normas_total": 15,
+        "eventos_total": 21,
+        "mudancas_registradas": 800
+      },
+      "descoberta_candidatos": 0,
+      "descoberta_adiada": 0,
+      "fontes_monitoradas": {
+        "anpd": {
+          "nome": "ANPD — Autoridade Nacional de Proteção de Dados",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-07T21:29:21-03:00",
+          "ultima_execucao_ok": "2026-12-07T21:31:47-03:00",
+          "itens_consultados": 346,
+          "itens_relevantes": 101,
+          "itens_descartados": 138,
+          "itens_duplicados": 107,
+          "revisao_pendente": 29,
+          "novidades": 0,
+          "erros": 0,
+          "duracao_segundos": 10.6,
+          "endpoints": [
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "notícias recentes",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 35
+            },
+            {
+              "canal": "notícias por tema",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 104,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 28
+            },
+            {
+              "canal": "regulação e normas",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 33,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "consultas públicas",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 47,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 18
+            },
+            {
+              "canal": "tomada de subsídios",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 20
+            },
+            {
+              "canal": "atos normativos (arquivos)",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "fiscalização (pasta oficial)",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 12,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "agenda regulatória (pasta oficial)",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 0,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            }
+          ],
+          "canais_ok": [
+            "notícias recentes",
+            "notícias por tema",
+            "regulação e normas",
+            "consultas públicas",
+            "tomada de subsídios",
+            "atos normativos (arquivos)",
+            "fiscalização (pasta oficial)",
+            "agenda regulatória (pasta oficial)"
+          ],
+          "canais_falhos": [],
+          "canais_falhos_obrigatorios": [],
+          "canais_opcionais_falhos": [],
+          "erro_detalhe": null,
+          "atos_registrados": 174,
+          "atos_descartados_por_retencao": 0
+        },
+        "camara": {
+          "nome": "Câmara dos Deputados — API de Dados Abertos v2",
+          "status": "parcial",
+          "ultima_tentativa": "2026-12-07T21:29:21-03:00",
+          "ultima_execucao_ok": "2026-12-06T20:20:32-03:00",
+          "itens_consultados": 161,
+          "novidades": 0,
+          "erros": 0,
+          "chamadas_http": 535,
+          "falhas_http": 1,
+          "endpoints": [
+            "https://dadosabertos.camara.leg.br/api/v2"
+          ],
+          "canais_ok": [
+            "camara:deputados/{id}",
+            "camara:eventos",
+            "camara:proposicoes",
+            "camara:proposicoes/{id}",
+            "camara:proposicoes/{id}/votacoes"
+          ],
+          "canais_falhos": [
+            "camara:proposicoes/{id}/tramitacoes"
+          ],
+          "erro_detalhe": null
+        },
+        "cnj": {
+          "nome": "CNJ — Conselho Nacional de Justiça",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-07T21:29:32-03:00",
+          "ultima_execucao_ok": "2026-12-07T21:31:47-03:00",
+          "itens_consultados": 130,
+          "itens_relevantes": 13,
+          "itens_descartados": 115,
+          "itens_duplicados": 2,
+          "revisao_pendente": 7,
+          "novidades": 0,
+          "erros": 0,
+          "duracao_segundos": 8.3,
+          "endpoints": [
+            "https://atos.cnj.jus.br/api/atos",
+            "https://atos.cnj.jus.br/api/atos",
+            "https://atos.cnj.jus.br/api/atos",
+            "https://www.cnj.jus.br/wp-json/wp/v2/posts",
+            "https://www.cnj.jus.br/wp-json/wp/v2/posts"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "atos normativos recentes",
+              "url": "https://atos.cnj.jus.br/api/atos",
+              "itens_brutos": 10,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "atos normativos recentes (página 2)",
+              "url": "https://atos.cnj.jus.br/api/atos",
+              "itens_brutos": 10,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 1
+            },
+            {
+              "canal": "atos normativos recentes (página 3)",
+              "url": "https://atos.cnj.jus.br/api/atos",
+              "itens_brutos": 10,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 1
+            },
+            {
+              "canal": "notícias oficiais",
+              "url": "https://www.cnj.jus.br/wp-json/wp/v2/posts",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 4
+            },
+            {
+              "canal": "notícias oficiais (página 2)",
+              "url": "https://www.cnj.jus.br/wp-json/wp/v2/posts",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 7
+            }
+          ],
+          "canais_ok": [
+            "atos normativos recentes",
+            "atos normativos recentes (página 2)",
+            "atos normativos recentes (página 3)",
+            "notícias oficiais",
+            "notícias oficiais (página 2)"
+          ],
+          "canais_falhos": [],
+          "canais_falhos_obrigatorios": [],
+          "canais_opcionais_falhos": [],
+          "erro_detalhe": null,
+          "atos_registrados": 78,
+          "atos_descartados_por_retencao": 0
+        },
+        "dou": {
+          "nome": "DOU — Diário Oficial da União (Imprensa Nacional)",
+          "status": "falha",
+          "ultima_tentativa": "2026-12-07T21:30:21-03:00",
+          "ultima_execucao_ok": "2026-11-25T19:32:24-03:00",
+          "itens_consultados": 0,
+          "itens_relevantes": 0,
+          "itens_descartados": 0,
+          "itens_duplicados": 0,
+          "revisao_pendente": 0,
+          "novidades": 0,
+          "erros": 2,
+          "duracao_segundos": 20.1,
+          "endpoints": [
+            "https://www.in.gov.br/consulta/-/buscar/dou"
+          ],
+          "canais_detalhe": [],
+          "canais_ok": [],
+          "canais_falhos": [
+            "busca por tema (7 dias)"
+          ],
+          "canais_falhos_obrigatorios": [
+            "busca por tema (7 dias)"
+          ],
+          "canais_opcionais_falhos": [],
+          "erro_detalhe": "busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=30-11-2026&publishTo=07-12-2026 (HTTP 502); nenhum canal respondeu — busca por tema (7 dias): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=30-11-2026&publishTo=07-12-2026 (HTTP 502)",
+          "atos_registrados": 1053,
+          "atos_descartados_por_retencao": 0
+        },
+        "mcti": {
+          "nome": "MCTI — Ministério da Ciência, Tecnologia e Inovação",
+          "status": "parcial",
+          "ultima_tentativa": "2026-12-07T21:31:23-03:00",
+          "ultima_execucao_ok": "2026-11-24T23:27:05-03:00",
+          "itens_consultados": 79,
+          "itens_relevantes": 32,
+          "itens_descartados": 37,
+          "itens_duplicados": 10,
+          "revisao_pendente": 17,
+          "novidades": 21,
+          "erros": 2,
+          "duracao_segundos": 24.1,
+          "endpoints": [
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias",
+            "https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/portarias",
+            "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "notícias institucionais",
+              "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias",
+              "itens_brutos": 59,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 21
+            },
+            {
+              "canal": "planos, programas e políticas",
+              "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti",
+              "itens_brutos": 20,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 11
+            }
+          ],
+          "canais_ok": [
+            "notícias institucionais",
+            "planos, programas e políticas"
+          ],
+          "canais_falhos": [
+            "atos do MCTI por tema (DOU)",
+            "portarias publicadas"
+          ],
+          "canais_falhos_obrigatorios": [
+            "atos do MCTI por tema (DOU)"
+          ],
+          "canais_opcionais_falhos": [
+            "portarias publicadas"
+          ],
+          "erro_detalhe": "atos do MCTI por tema (DOU): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=07-11-2026&publishTo=07-12-2026&orgPrin=Minist%C3%A9rio%20da%20Ci%C3%AAncia%2C%20Tecnologia%20e%20Inova%C3%A7%C3%A3o (HTTP 502); portarias publicadas: listagem sem itens reconhecíveis (184779 bytes): https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/portarias",
+          "atos_registrados": 109,
+          "atos_descartados_por_retencao": 0
+        },
+        "planalto": {
+          "nome": "Planalto — Presidência da República",
+          "status": "parcial",
+          "ultima_tentativa": "2026-12-07T21:30:41-03:00",
+          "ultima_execucao_ok": "2026-11-24T23:26:48-03:00",
+          "itens_consultados": 60,
+          "itens_relevantes": 2,
+          "itens_descartados": 58,
+          "itens_duplicados": 0,
+          "revisao_pendente": 1,
+          "novidades": 0,
+          "erros": 2,
+          "duracao_segundos": 42.2,
+          "endpoints": [
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS",
+            "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "notícias do Planalto (RSS oficial)",
+              "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS",
+              "itens_brutos": 30,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 2
+            },
+            {
+              "canal": "notícias do Planalto (página oficial)",
+              "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias",
+              "itens_brutos": 30,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            }
+          ],
+          "canais_ok": [
+            "notícias do Planalto (RSS oficial)",
+            "notícias do Planalto (página oficial)"
+          ],
+          "canais_falhos": [
+            "atos do Poder Legislativo (leis, vetos)",
+            "atos da Presidência (decretos, MPs)"
+          ],
+          "canais_falhos_obrigatorios": [
+            "atos do Poder Legislativo (leis, vetos)",
+            "atos da Presidência (decretos, MPs)"
+          ],
+          "canais_opcionais_falhos": [],
+          "erro_detalhe": "atos do Poder Legislativo (leis, vetos): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=08-09-2026&publishTo=07-12-2026&orgPrin=Atos%20do%20Poder%20Legislativo (HTTP 502); atos da Presidência (decretos, MPs): HTML indisponível: https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=08-09-2026&publishTo=07-12-2026&orgPrin=Presid%C3%AAncia%20da%20Rep%C3%BAblica (HTTP 502)",
+          "atos_registrados": 14,
+          "atos_descartados_por_retencao": 0
+        },
+        "senado": {
+          "nome": "Senado Federal — API de Dados Abertos v7",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-07T21:29:21-03:00",
+          "ultima_execucao_ok": "2026-12-07T21:29:21-03:00",
+          "itens_consultados": 27,
+          "novidades": 0,
+          "erros": 0,
+          "chamadas_http": 96,
+          "falhas_http": 0,
+          "endpoints": [
+            "https://legis.senado.leg.br/dadosabertos"
+          ],
+          "canais_ok": [
+            "senado:138790",
+            "senado:139586",
+            "senado:147434",
+            "senado:157233",
+            "senado:158816",
+            "senado:164831"
+          ],
+          "canais_falhos": [],
+          "erro_detalhe": null
+        },
+        "tse": {
+          "nome": "TSE — Tribunal Superior Eleitoral",
+          "status": "falha",
+          "ultima_tentativa": "2026-12-07T21:29:40-03:00",
+          "ultima_execucao_ok": "2026-11-25T19:32:14-03:00",
+          "itens_consultados": 0,
+          "itens_relevantes": 0,
+          "itens_descartados": 0,
+          "itens_duplicados": 0,
+          "revisao_pendente": 0,
+          "novidades": 0,
+          "erros": 8,
+          "duracao_segundos": 40.3,
+          "endpoints": [
+            "https://www.tse.jus.br/++api++/@search",
+            "https://www.tse.jus.br/++api++/@search",
+            "https://www.tse.jus.br/++api++/@search",
+            "https://www.tse.jus.br/rss",
+            "https://www.tse.jus.br/legislacao/compilada/res/",
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.in.gov.br/consulta/-/buscar/dou"
+          ],
+          "canais_detalhe": [],
+          "canais_ok": [],
+          "canais_falhos": [
+            "atos normativos (portal oficial)",
+            "notícias oficiais (portal oficial)",
+            "atos e notícias por tema (portal oficial)",
+            "notícias oficiais (RSS do TSE)",
+            "resoluções compiladas (portal oficial)",
+            "atos do TSE por tema (DOU)",
+            "resoluções do TSE (DOU, órgão/subórgão)"
+          ],
+          "canais_falhos_obrigatorios": [
+            "atos do TSE por tema (DOU)",
+            "resoluções do TSE (DOU, órgão/subórgão)"
+          ],
+          "canais_opcionais_falhos": [
+            "atos normativos (portal oficial)",
+            "notícias oficiais (portal oficial)",
+            "atos e notícias por tema (portal oficial)",
+            "notícias oficiais (RSS do TSE)",
+            "resoluções compiladas (portal oficial)"
+          ],
+          "erro_detalhe": "atos normativos (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Flegislacao; notícias oficiais (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=Noticia; atos e notícias por tema (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?SearchableText=intelig%C3%AAncia%20artificial&b_size=20&sort_on=effective&sort_order=descending; notícias oficiais (RSS do TSE): RSS indisponível: https://www.tse.jus.br/rss (HTTP 403)",
+          "atos_registrados": 2,
+          "atos_descartados_por_retencao": 0
+        }
+      },
+      "status_global": "PARCIAL",
+      "fontes_falha": [
+        "dou",
+        "tse"
+      ],
+      "fontes_parciais": [
+        "camara",
+        "mcti",
+        "planalto"
+      ],
+      "http_fontes": {
+        "chamadas": 51,
+        "falhas": 23,
+        "cache": 0,
+        "tempo_total": 118.5,
+        "por_orgao": {
+          "anpd": {
+            "chamadas": 17,
+            "falhas": 0,
+            "tempo_total": 10.6
+          },
+          "cnj": {
+            "chamadas": 5,
+            "falhas": 0,
+            "tempo_total": 8.25
+          },
+          "tse": {
+            "chamadas": 11,
+            "falhas": 11,
+            "tempo_total": 31.3
+          },
+          "dou": {
+            "chamadas": 3,
+            "falhas": 3,
+            "tempo_total": 15.56
+          },
+          "planalto": {
+            "chamadas": 8,
+            "falhas": 6,
+            "tempo_total": 33.16
+          },
+          "mcti": {
+            "chamadas": 7,
+            "falhas": 3,
+            "tempo_total": 19.63
+          }
+        }
+      },
+      "novidades_multiorgao": {
+        "anpd": 0,
+        "cnj": 0,
+        "tse": 0,
+        "dou": 0,
+        "planalto": 0,
+        "mcti": 21
+      },
+      "mudancas_multiorgao": 25
+    },
     {
       "id": "run_2026_12_07_1851",
       "data_hora": "2026-12-07T18:51:47-03:00",

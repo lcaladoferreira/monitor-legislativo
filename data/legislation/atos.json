@@ -3,16 +3,16 @@
     "descricao": "Atos, publicações e consultas dos órgãos monitorados (ANPD, CNJ, TSE, DOU, Planalto e MCTI), coletados automaticamente de fontes oficiais.",
     "chave_primaria": "id estável derivado da URL oficial",
     "nota": "Todo item traz URL oficial, órgão, fonte e as datas de detecção. Registros com relevância 'revisar' aguardam curadoria editorial. Nada é estimado.",
-    "total": 1409,
+    "total": 1430,
     "por_orgao": {
       "anpd": 174,
       "cnj": 78,
       "dou": 1053,
-      "mcti": 88,
+      "mcti": 109,
       "planalto": 14,
       "tse": 2
     },
-    "indice_total": 1409,
+    "indice_total": 1430,
     "execucao": "2026-12-07"
   },
   "atos": [
@@ -34,10 +34,58 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:4039d5a3a3343361",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-12-07T18:51:47-03:00",
       "id_execucao_primeira": "run_2026_12_07_1851",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_mcti_inaugura_infraestrutura_de_fortalecimento_de_ciberseg",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "MCTI inaugura infraestrutura de fortalecimento de cibersegurança de instituições de ensino no Piauí",
+      "descricao": "Nova estrutura executada pela RNP amplia a capacidade de prevenção, monitoramento e resposta a ameaças cibernéticas no Nordeste publicado 05/12/2026 15h31 Notícia",
+      "data": "2026-12-05",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-inaugura-infraestrutura-de-fortalecimento-de-ciberseguranca-de-instituicoes-de-ensino-no-piaui",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:551d72e75096d0c7",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_mcti_investe_r_616_milhoes_em_pesquisa_e_inovacao_na_bahia",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "MCTI investe R$ 616 milhões em pesquisa e inovação na Bahia",
+      "descricao": "Recursos contemplam 24 projetos, incluindo a implementação do Centro Nacional de Inteligência Artificial para a Indústria, que receberá R$ 195 milhões publicado 03/12/2026 16h38 Notícia",
+      "data": "2026-12-03",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/mcti-investe-r-616-milhoes-em-pesquisa-e-inovacao-na-bahia",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:4f8b5190918e161d",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
       "historico": []
     },
     {
@@ -58,10 +106,58 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:ecbde933e44a0d83",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-12-04T05:35:31-03:00",
       "id_execucao_primeira": "run_2026_12_04_0535",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_brasil_se_destaca_em_forum_cientifico_e_premio_de_inovacao",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "Brasil se destaca em fórum científico e prêmio de inovação do Brics, na Índia",
+      "descricao": "Com participação coordenada pelo MCTI, delegação brasileira reuniu 12 cientistas e inovadores em eventos de cooperação internacional na Índia publicado 02/12/2026 17h02 Notícia",
+      "data": "2026-12-02",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-se-destaca-em-forum-cientifico-e-premio-de-inovacao-do-brics-na-india",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:237f4660d79dbb5c",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_cid_manso_de_mello_vianna_assume_direcao_do_lncc_com_foco_",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "Cid Manso de Mello Vianna assume direção do LNCC com foco na formação de especialistas e na inteligência artificial",
+      "descricao": "Cerimônia de posse contou com a participação da ministra Luciana Santos, que destacou o papel do laboratório na ampliação da capacidade computacional brasileira e na soberania tecnológica do país publicado 02/12/2026 15h52 Notícia </article",
+      "data": "2026-12-02",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/cid-manso-de-mello-vianna-assume-direcao-do-lncc-com-foco-na-formacao-de-especialistas-e-na-inteligencia-artificial",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:cdc23e4ecaffe80a",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
       "historico": []
     },
     {
@@ -82,10 +178,58 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:c94a86a20dc22d56",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-12-03T10:22:15-03:00",
       "id_execucao_primeira": "run_2026_12_03_1022",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_brasil_e_china_fortalecem_cooperacao_industrial_e_tecnolog",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "Brasil e China fortalecem cooperação industrial e tecnológica em reunião no MCTI",
+      "descricao": "Encontro bilateral discutiu oportunidades de parceria em áreas como inteligência artificial, semicondutores, minerais críticos e telecomunicações publicado 01/12/2026 19h24 Notícia",
+      "data": "2026-12-01",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-e-china-fortalecem-cooperacao-industrial-e-tecnologica-em-reuniao-no-mcti",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:c81099cbb2b08a8c",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_brasil_assume_presidencia_de_conferencia_ministerial_sobre",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "Brasil assume presidência de conferência ministerial sobre transformação digital na América Latina e no Caribe",
+      "descricao": "Ministra Luciana Santos participou do encontro, em São Paulo, que discute inteligência artificial, soberania digital e cooperação regional publicado 01/12/2026 17h23 Notícia",
+      "data": "2026-12-01",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/12/brasil-assume-presidencia-de-conferencia-ministerial-sobre-transformacao-digital-na-america-latina-e-no-caribe",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:3e60e631b5f91445",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
       "historico": []
     },
     {
@@ -106,8 +250,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:13ba7cfb20b92c48",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-12-02T07:49:58-03:00",
       "id_execucao_primeira": "run_2026_12_02_0749",
       "historico": []
@@ -130,8 +274,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:c24637f37df3a99f",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-12-02T07:49:58-03:00",
       "id_execucao_primeira": "run_2026_12_02_0749",
       "historico": []
@@ -154,8 +298,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:fade3727f5677a8f",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-30T19:31:38-03:00",
       "id_execucao_primeira": "run_2026_11_30_1931",
       "historico": [
@@ -167,6 +311,150 @@
           "novo": "sha1:fade3727f5677a8f"
         }
       ]
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_com_um_universo_inteiro_no_sertao_investimentos_em_ciencia",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "Com um Universo inteiro no Sertão, investimentos em ciência ampliam protagonismo científico da Paraíba",
+      "descricao": "Com apoio do MCTI, radiotelescópio Bingo busca investigar um dos maiores mistérios da física moderna e impulsiona a formação de pesquisadores, o desenvolvimento de tecnologias nacionais e a criação de uma rota de turismo científico publicado 28/11/2026 12h33 Notícia",
+      "data": "2026-11-28",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/com-um-universo-inteiro-no-sertao-investimentos-em-ciencia-ampliam-protagonismo-cientifico-da-paraiba",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:80cc376b79aa428b",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_existe_pe_de_pao_como_a_curiosidade_infantil_se_tornou_pro",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "Existe pé de pão?: como a curiosidade infantil se tornou projeto de popularização da ciência",
+      "descricao": "Iniciativa foi apresentada na 23ª Semana Nacional de Ciência e Tecnologia, na Esplanada dos Ministérios, em Brasília (DF) publicado 28/11/2026 12h32 Notícia <arti",
+      "data": "2026-11-28",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/existe-pe-de-pao-como-a-curiosidade-infantil-se-tornou-projeto-de-popularizacao-da-ciencia",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:9d6e01669bd4c388",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_brasil_fortalece_cooperacao_internacional_para_enfrentar_d",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "Brasil fortalece cooperação internacional para enfrentar desafios da informação",
+      "descricao": "Seminário reuniu especialistas para discutir soberania informacional, combate à desinformação, redução das desigualdades e democratização do conhecimento científico publicado 27/11/2026 19h01 Notícia",
+      "data": "2026-11-27",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/brasil-fortalece-cooperacao-internacional-para-enfrentar-desafios-da-informacao",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:7b24b4ee7992966e",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_mcti_integra_pacto_de_8_anos_pela_agricultura_familiar",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "MCTI integra pacto de 8 anos pela agricultura familiar",
+      "descricao": "Portaria assinada em Brasília instala o comitê gestor do programa de pesquisa para pequenos produtores. Documento regulamenta o Programa Nacional de Pesquisa e Inovação para a Agricultura Familiar e a Agroecologia publicado 27/11/2026 18h56 Notícia </span",
+      "data": "2026-11-27",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/mcti-integra-pacto-de-8-anos-pela-agricultura-familiar",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:8f24440a5e41be38",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_futuro_sobre_as_aguas_barco_voador_desenvolvido_na_amazoni",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "Futuro sobre as águas: barco voador desenvolvido na Amazônia entra na reta final de construção",
+      "descricao": "Tecnologia brasileira busca encurtar distâncias entre comunidades amazônicas. Simulador permite que visitantes assumam o comando do veículo na Semana Nacional de Ciência e Tecnologia, na Esplanada dos Ministérios publicado 27/11/2026 18h37 Notícia",
+      "data": "2026-11-27",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/futuro-sobre-as-aguas-barco-voador-desenvolvido-na-amazonia-entra-na-reta-final-de-construcao",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:bdcacfe678062c7e",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_programa_do_mcti_leva_6_mil_equipes_de_escolas_a_cacar_ast",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "Programa do MCTI leva 6 mil equipes de escolas a caçar asteroides com dados reais da Nasa",
+      "descricao": "Seminário internacional promovido durante a 23ª Semana Nacional de Ciência e Tecnologia reuniu participantes de diferentes regiões do País e destacou o protagonismo feminino na construção da iniciativa publicado 27/11/2026 16h42 Notícia </a",
+      "data": "2026-11-27",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/programa-do-mcti-leva-6-mil-equipes-de-escolas-a-cacar-asteroides-com-dados-reais-da-nasa",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:122deb908acd38cb",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
     },
     {
       "id": "cnj_cnj_jus_br_forum_de_memoria_da_justica_do_trabalho_completa_20_anos_com_projeto_de_preservacao_digital",
@@ -187,8 +475,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:e0ae0241153bfb5a",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-30T19:31:38-03:00",
       "id_execucao_primeira": "run_2026_11_30_1931",
       "historico": []
@@ -212,8 +500,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:63e5d31a6f62f05d",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-27T15:57:33-03:00",
       "id_execucao_primeira": "run_2026_11_27_1557",
       "historico": []
@@ -237,10 +525,82 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:0e512be68f05f274",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-27T15:57:33-03:00",
       "id_execucao_primeira": "run_2026_11_27_1557",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_mcti_aproxima_pesquisas_em_tecnologia_assistiva_das_politi",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "MCTI aproxima pesquisas em tecnologia assistiva das políticas públicas de inclusão",
+      "descricao": "Promovido no contexto da 23ª Semana Nacional de Ciência e Tecnologia, o seminário do SisAssistiva apresenta avanços das pesquisas brasileiras, marca o lançamento de publicação acessível e anuncia o início das obras do Polo.TA publicado 26/11/2026 18h17 Notícia",
+      "data": "2026-11-26",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/mcti-aproxima-pesquisas-em-tecnologia-assistiva-das-politicas-publicas-de-inclusao",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:fca63136afeb2260",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_23a_semana_nacional_de_ciencia_e_tecnologia_recebe_600_est",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "23ª Semana Nacional de Ciência e Tecnologia recebe 600 estudantes da EJA",
+      "descricao": "A visita ocorreu na noite de quarta-feira (25) e o grupo pôde conhecer os estandes do maior evento de popularização da ciência do País. Mostra segue até domingo (29) publicado 26/11/2026 18h01 Notícia",
+      "data": "2026-11-26",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/23a-semana-nacional-de-ciencia-e-tecnologia-recebe-600-estudantes-da-eja",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:43c31ab12e1ba7a4",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_das_maos_das_marisqueiras_a_engenharia_ciencia_transforma_",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "Das mãos das marisqueiras à engenharia, ciência transforma saberes em tecnologia social",
+      "descricao": "Apresentada na 23ª Semana Nacional de Ciência e Tecnologia, pesquisa apoiada pelo MCTI desenvolve equipamento para melhorar as condições de trabalho e fortalecer a autonomia econômica de mulheres alagoanas publicado 26/11/2026 16h06 Notícia",
+      "data": "2026-11-26",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/das-maos-das-marisqueiras-a-engenharia-ciencia-transforma-saberes-em-tecnologia-social",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:e5e8736b8d929395",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
       "historico": []
     },
     {
@@ -261,8 +621,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:3d0a7ba3cb71a622",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-12-02T07:49:58-03:00",
       "id_execucao_primeira": "run_2026_12_02_0749",
       "historico": []
@@ -286,8 +646,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:116c4ff369fc8975",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-26T20:51:23-03:00",
       "id_execucao_primeira": "run_2026_11_26_2051",
       "historico": [
@@ -299,6 +659,126 @@
           "novo": "sha1:116c4ff369fc8975"
         }
       ]
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_brasil_e_paises_da_america_latina_e_do_caribe_discutem_nov",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "Brasil e países da América Latina e do Caribe discutem novas iniciativas de cooperação em ciência e tecnologia",
+      "descricao": "Reuniões bilaterais da ministra Luciana Santos abordaram projetos conjuntos e resultaram na assinatura de três memorandos de entendimento com Venezuela e Uruguai publicado 25/11/2026 20h35 Notícia",
+      "data": "2026-11-25",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/brasil-e-paises-da-america-latina-e-do-caribe-discutem-novas-iniciativas-de-cooperacao-em-ciencia-e-tecnologia",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:d124a50e5d3920fa",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_mcti_investe_r_120_milhoes_em_pesquisas_para_o_desenvolvim",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "MCTI investe R$ 120 milhões em pesquisas para o desenvolvimento de tecnologias inovadoras para o SUS",
+      "descricao": "Seleção pública vai apoiar pesquisa sobre medicamentos, ensaios clínicos e aplicação de inteligência artificial em estudos na área da saúde publicado 25/11/2026 20h15 Notícia",
+      "data": "2026-11-25",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/mcti-investe-r-120-milhoes-em-pesquisas-para-o-desenvolvimento-de-tecnologias-inovadoras-para-o-sus",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "forte",
+      "revisao_pendente": false,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:64e0b0d4c8fe5a84",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_mcti_e_finep_homenageiam_mulheres_que_transformam_ciencia_",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "MCTI e Finep homenageiam mulheres que transformam ciência na 7ª Edição da premiação Mulheres Inovadoras",
+      "descricao": "A iniciativa destina R$ 3,6 milhões ao fortalecimento de startups lideradas por mulheres nas cinco regiões brasileiras publicado 25/11/2026 18h18 Notícia <article",
+      "data": "2026-11-25",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/mcti-e-finep-homenageiam-mulheres-que-transformam-ciencia-na-7a-edicao-da-premiacao-mulheres-inovadoras",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:a2d1e9ddf9c6a5fc",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_encontro_reune_dirigentes_de_unidades_de_pesquisa_vinculad",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "Encontro reúne dirigentes de unidades de pesquisa vinculadas ao MCTI",
+      "descricao": "Evento envolve troca de informações e experiências e ajuda a atualizar políticas de inovação do ministério publicado 25/11/2026 17h53 Notícia <article class=\"tile",
+      "data": "2026-11-25",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/encontro-reune-dirigentes-de-unidades-de-pesquisa-vinculadas-ao-mcti",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:891d4a30911d61ee",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
+    },
+    {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_alianca_lusofona_preve_internet_via_satelite_e_computadore",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "Aliança Lusófona prevê internet via satélite e computadores para 18 territórios",
+      "descricao": "Infraestrutura vai apoiar pesquisas, formação profissional e compartilhamento de tecnologias para a segurança alimentar e nutricional publicado 25/11/2026 16h07 Notícia",
+      "data": "2026-11-25",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/alianca-lusofona-preve-internet-via-satelite-e-computadores-para-18-territorios",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:92553624e16a7d4d",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
     },
     {
       "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_e_cgu_lancam_guia_orientativo_sobre_a_lei_de_acesso_a_informacao_e_a_",
@@ -318,8 +798,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:7e0b426928db8e72",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-12-02T07:49:58-03:00",
       "id_execucao_primeira": "run_2026_12_02_0749",
       "historico": []
@@ -342,8 +822,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:415285a4aef83cee",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-12-02T07:49:58-03:00",
       "id_execucao_primeira": "run_2026_12_02_0749",
       "historico": []
@@ -367,8 +847,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:f082fb58b96d5d7e",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-25T19:30:59-03:00",
       "id_execucao_primeira": "run_2026_11_25_1930",
       "historico": []
@@ -392,8 +872,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:151652adc0d2c11b",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-25T19:30:59-03:00",
       "id_execucao_primeira": "run_2026_11_25_1930",
       "historico": []
@@ -1071,6 +1551,30 @@
       "historico": []
     },
     {
+      "id": "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_23a_snct_promove_seminario_de_mulheres_na_economia_circula",
+      "orgao": "mcti",
+      "tipo": "noticia",
+      "titulo": "23ª SNCT promove seminário de mulheres na economia circular",
+      "descricao": "Debate ocorreu nesta terça-feira (24). A programação da Semana Nacional de Ciência e Tecnologia segue até domingo (29) publicado 24/11/2026 20h10 Notícia",
+      "data": "2026-11-24",
+      "url_oficial": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias/2026/11/23a-snct-promove-seminario-de-mulheres-na-economia-circular",
+      "fonte": "MCTI — Ministério da Ciência, Tecnologia e Inovação — notícias institucionais",
+      "canais": [
+        "notícias institucionais"
+      ],
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "situacao": null,
+      "tipo_ato": null,
+      "hierarquia": null,
+      "texto_hash": "sha1:68c6fa4f2f7f02e5",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
+      "primeira_deteccao": "2026-12-07T21:29:21-03:00",
+      "id_execucao_primeira": "run_2026_12_07_2129",
+      "historico": []
+    },
+    {
       "id": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_traduz_para_o_ingles_guia_orientativo_e_radar_tecnologico",
       "orgao": "anpd",
       "tipo": "noticia",
@@ -1088,8 +1592,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:0d0262da936f4a78",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-24T23:26:10-03:00",
       "id_execucao_primeira": "run_2026_11_24_2326",
       "historico": []
@@ -1592,8 +2096,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:843268a6741319b0",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-24T23:26:10-03:00",
       "id_execucao_primeira": "run_2026_11_24_2326",
       "historico": []
@@ -1616,8 +2120,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:fa4a893cfae31f77",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-24T23:26:10-03:00",
       "id_execucao_primeira": "run_2026_11_24_2326",
       "historico": []
@@ -2313,8 +2817,8 @@
       "tipo_ato": "post",
       "hierarquia": null,
       "texto_hash": "sha1:9fba29e3bd490e9f",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-23T18:21:43-03:00",
       "id_execucao_primeira": "run_2026_11_23_1821",
       "historico": []
@@ -2465,8 +2969,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:7cb915fb6e60126b",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-19T10:03:26-03:00",
       "id_execucao_primeira": "run_2026_11_19_1003",
       "historico": []
@@ -3075,8 +3579,8 @@
       "tipo_ato": "Portaria",
       "hierarquia": null,
       "texto_hash": "sha1:723e85e59c09e491",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-26T12:13:27-03:00",
       "id_execucao_primeira": "run_2026_11_26_1213",
       "historico": []
@@ -3099,8 +3603,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:67f348255644e1b7",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-19T00:25:15-03:00",
       "id_execucao_primeira": "run_2026_11_19_0025",
       "historico": []
@@ -4214,8 +4718,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:9bdb61d642b95035",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-17T10:23:50-03:00",
       "id_execucao_primeira": "run_2026_11_17_1023",
       "historico": []
@@ -4238,8 +4742,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:838217ff7d9dad1e",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-17T10:23:50-03:00",
       "id_execucao_primeira": "run_2026_11_17_1023",
       "historico": []
@@ -4264,8 +4768,8 @@
       "tipo_ato": "Resolução",
       "hierarquia": null,
       "texto_hash": "sha1:afab3b9f4ed9ef61",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-24T14:42:05-03:00",
       "id_execucao_primeira": "run_2026_11_24_1442",
       "historico": []
@@ -4288,8 +4792,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:25365284e9517abb",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-17T00:52:05-03:00",
       "id_execucao_primeira": "run_2026_11_17_0052",
       "historico": []
@@ -4312,8 +4816,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:e49a9bf7c10207cc",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-17T00:52:05-03:00",
       "id_execucao_primeira": "run_2026_11_17_0052",
       "historico": []
@@ -7932,8 +8436,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:b93c5b0ea45ceef3",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-06T12:01:54-03:00",
       "id_execucao_primeira": "run_2026_11_06_1201",
       "historico": []
@@ -7956,8 +8460,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:3b76a14fdd335089",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-06T03:54:14-03:00",
       "id_execucao_primeira": "run_2026_11_06_0354",
       "historico": []
@@ -9543,8 +10047,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:708c5f23ff9934d3",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-11-03T15:26:09-03:00",
       "id_execucao_primeira": "run_2026_11_03_1526",
       "historico": []
@@ -10088,8 +10592,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:99d1aa2c0d521344",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-29T11:17:06-03:00",
       "id_execucao_primeira": "run_2026_10_29_1117",
       "historico": []
@@ -10833,8 +11337,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:794280a3a6686193",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-28T21:54:56-03:00",
       "id_execucao_primeira": "run_2026_10_28_2154",
       "historico": [
@@ -10889,8 +11393,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:6fb87a7103ba13d8",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-28T18:02:58-03:00",
       "id_execucao_primeira": "run_2026_10_28_1802",
       "historico": [
@@ -10921,8 +11425,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:9ad41a1f42b7590c",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-28T13:01:02-03:00",
       "id_execucao_primeira": "run_2026_10_28_1301",
       "historico": [
@@ -12735,8 +13239,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:aeb6f735762fedb5",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -14890,8 +15394,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:8de8825611b0abf4",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-16T19:50:44-03:00",
       "id_execucao_primeira": "run_2026_10_16_1950",
       "historico": []
@@ -15404,8 +15908,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:77dddf0ccc7563f3",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -15477,8 +15981,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:5d067ed3e95fa66a",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-15T15:17:30-03:00",
       "id_execucao_primeira": "run_2026_10_15_1517",
       "historico": []
@@ -17361,8 +17865,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:fdfee74a2ab6f4a3",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-09T17:53:31-03:00",
       "id_execucao_primeira": "run_2026_10_09_1753",
       "historico": []
@@ -18179,8 +18683,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:3936e0c5e0029121",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-08T12:35:59-03:00",
       "id_execucao_primeira": "run_2026_10_08_1235",
       "historico": []
@@ -19468,8 +19972,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:7691c2de91d3a7f4",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-06T17:19:00-03:00",
       "id_execucao_primeira": "run_2026_10_06_1719",
       "historico": []
@@ -20205,8 +20709,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:f237ac746ef1ec39",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-05T21:48:34-03:00",
       "id_execucao_primeira": "run_2026_10_05_2148",
       "historico": []
@@ -20253,8 +20757,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:226f50fbdec2c82b",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-05T15:26:50-03:00",
       "id_execucao_primeira": "run_2026_10_05_1526",
       "historico": []
@@ -24294,8 +24798,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:4b21ec3e560a336b",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -26009,8 +26513,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:b3a3798d056faa32",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -26083,8 +26587,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:8a8bf0427d772ba7",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-21T20:16:35-03:00",
       "id_execucao_primeira": "run_2026_09_21_2016",
       "historico": []
@@ -27655,8 +28159,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:ee57e9c7248c24c7",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-26T20:52:11-03:00",
       "id_execucao_primeira": "run_2026_10_26_2052",
       "historico": []
@@ -27679,8 +28183,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:94089c526fbd5d78",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -28728,8 +29232,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:e3ec5839ac2301a0",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -30401,8 +30905,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:7828d51144d2cccd",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -30690,8 +31194,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:d0bee3fa3794a9ac",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -30859,8 +31363,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:6f80e0b6aa15e818",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -30884,8 +31388,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:e48c0be615f2e929",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -30908,8 +31412,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:9c4674da3784164c",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31004,8 +31508,8 @@
       "tipo_ato": "File",
       "hierarquia": null,
       "texto_hash": "sha1:7d220283884aa270",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31028,26 +31532,12 @@
       "tipo_ato": "File",
       "hierarquia": null,
       "texto_hash": "sha1:f2ac7bab07f85cd6",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": [
         {
-          "data_deteccao": "2026-12-04T21:56:02-03:00",
-          "id_execucao": "run_2026_12_04_2156",
-          "campo": "texto",
-          "anterior": "sha1:f2ac7bab07f85cd6",
-          "novo": "sha1:814ff6683b8082fb"
-        },
-        {
-          "data_deteccao": "2026-12-04T21:56:02-03:00",
-          "id_execucao": "run_2026_12_04_2156",
-          "campo": "texto",
-          "anterior": "sha1:814ff6683b8082fb",
-          "novo": "sha1:f2ac7bab07f85cd6"
-        },
-        {
           "data_deteccao": "2026-12-05T06:01:15-03:00",
           "id_execucao": "run_2026_12_05_0601",
           "campo": "texto",
@@ -31169,6 +31659,20 @@
         {
           "data_deteccao": "2026-12-07T18:51:47-03:00",
           "id_execucao": "run_2026_12_07_1851",
+          "campo": "texto",
+          "anterior": "sha1:814ff6683b8082fb",
+          "novo": "sha1:f2ac7bab07f85cd6"
+        },
+        {
+          "data_deteccao": "2026-12-07T21:29:21-03:00",
+          "id_execucao": "run_2026_12_07_2129",
+          "campo": "texto",
+          "anterior": "sha1:f2ac7bab07f85cd6",
+          "novo": "sha1:814ff6683b8082fb"
+        },
+        {
+          "data_deteccao": "2026-12-07T21:29:21-03:00",
+          "id_execucao": "run_2026_12_07_2129",
           "campo": "texto",
           "anterior": "sha1:814ff6683b8082fb",
           "novo": "sha1:f2ac7bab07f85cd6"
@@ -31193,8 +31697,8 @@
       "tipo_ato": "File",
       "hierarquia": null,
       "texto_hash": "sha1:f1c212dc98bb4d46",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31217,8 +31721,8 @@
       "tipo_ato": "File",
       "hierarquia": null,
       "texto_hash": "sha1:f8bd6e78548ae0dc",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31241,8 +31745,8 @@
       "tipo_ato": "File",
       "hierarquia": null,
       "texto_hash": "sha1:a66811b3a2fdeffb",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31434,8 +31938,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:17b0cfe54a147dd4",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31555,8 +32059,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:78d087717d02780d",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -31580,8 +32084,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:f6a03779b0118cf5",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -31605,8 +32109,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:722461e93939c87b",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -31630,8 +32134,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:f6a03779b0118cf5",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31654,8 +32158,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:3b877d11a05c65d7",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31679,8 +32183,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:fa9fd282fe5302c1",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31751,8 +32255,8 @@
       "tipo_ato": "Document",
       "hierarquia": null,
       "texto_hash": "sha1:f78006bf01e609ee",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31896,8 +32400,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:24ec54c462f324ac",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-26T10:00:06-03:00",
       "id_execucao_primeira": "run_2026_10_26_1000",
       "historico": []
@@ -31945,8 +32449,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:86a6f1738143a28f",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31970,8 +32474,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:8a4936d5349ec274",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -31994,8 +32498,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:d38be6ac6b4723bc",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32066,8 +32570,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:83f29316decab7e1",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32090,8 +32594,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:24937e6ecc7ec576",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32114,8 +32618,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:588ebda4a6f6be0b",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32186,8 +32690,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:db722787a5215ec6",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32210,8 +32714,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:4e42be4a331584e2",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32282,8 +32786,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:e2d9aa889a9220f3",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-26T10:00:06-03:00",
       "id_execucao_primeira": "run_2026_10_26_1000",
       "historico": []
@@ -32356,8 +32860,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:a9f32ab3ed1c5d09",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32405,8 +32909,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:5090f794737c428a",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32429,8 +32933,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:3c50e82d74705ec5",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32453,8 +32957,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:b2628e3e80a23a83",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32478,8 +32982,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:82e39068e5fea998",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -32502,8 +33006,8 @@
       "tipo_ato": "Document",
       "hierarquia": null,
       "texto_hash": "sha1:65c670aa98efa03d",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -32550,8 +33054,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:cac1d96a56edb4d8",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32574,8 +33078,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:6832d4ca21b7adf1",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32598,8 +33102,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:75e94a02acbce46b",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32622,8 +33126,8 @@
       "tipo_ato": "Link",
       "hierarquia": null,
       "texto_hash": "sha1:dba04867a45f76b4",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -32646,26 +33150,12 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:2c381978b8aa818a",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": [
         {
-          "data_deteccao": "2026-12-04T21:56:02-03:00",
-          "id_execucao": "run_2026_12_04_2156",
-          "campo": "texto",
-          "anterior": "sha1:2c381978b8aa818a",
-          "novo": "sha1:471dad230f8743b1"
-        },
-        {
-          "data_deteccao": "2026-12-04T21:56:02-03:00",
-          "id_execucao": "run_2026_12_04_2156",
-          "campo": "texto",
-          "anterior": "sha1:471dad230f8743b1",
-          "novo": "sha1:2c381978b8aa818a"
-        },
-        {
           "data_deteccao": "2026-12-05T06:01:15-03:00",
           "id_execucao": "run_2026_12_05_0601",
           "campo": "texto",
@@ -32787,6 +33277,20 @@
         {
           "data_deteccao": "2026-12-07T18:51:47-03:00",
           "id_execucao": "run_2026_12_07_1851",
+          "campo": "texto",
+          "anterior": "sha1:471dad230f8743b1",
+          "novo": "sha1:2c381978b8aa818a"
+        },
+        {
+          "data_deteccao": "2026-12-07T21:29:21-03:00",
+          "id_execucao": "run_2026_12_07_2129",
+          "campo": "texto",
+          "anterior": "sha1:2c381978b8aa818a",
+          "novo": "sha1:471dad230f8743b1"
+        },
+        {
+          "data_deteccao": "2026-12-07T21:29:21-03:00",
+          "id_execucao": "run_2026_12_07_2129",
           "campo": "texto",
           "anterior": "sha1:471dad230f8743b1",
           "novo": "sha1:2c381978b8aa818a"
@@ -32811,8 +33315,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:3b080a53bad5e15e",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32835,8 +33339,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:28d6d8d64e028700",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32859,8 +33363,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:36227713c1720281",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32883,8 +33387,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:0a3311db2ad50307",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32907,8 +33411,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:4bf9cf6aaa8a8d88",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32931,8 +33435,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:901972fc0719a3a6",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32955,8 +33459,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:919fc8747265d248",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -32979,8 +33483,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:41546b6348613010",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33003,8 +33507,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:721a107bd5b8d4fe",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33099,8 +33603,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:8f0e20e673d3bb10",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33123,8 +33627,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:08074432fa5629a6",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33147,8 +33651,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:1b777d24d3dfc432",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33219,8 +33723,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:b9454d84d5fd2f77",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33243,8 +33747,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:f41fa49fef7ef521",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33267,8 +33771,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:b5727937d67b0fc6",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33315,8 +33819,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:eb0f9f61b18f8b4a",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33339,8 +33843,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:114695bc2eb67dd5",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33387,8 +33891,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:5838fc8ae3c00036",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33459,8 +33963,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:8065d677699417f3",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33507,8 +34011,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:20f420ab638d32db",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33555,8 +34059,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:07b1fb7801239d54",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33579,8 +34083,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:e41611519af92d6d",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33603,8 +34107,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:c99f4dd34d954ab9",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33627,8 +34131,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:6248479d8d798918",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-27T13:37:08-03:00",
       "id_execucao_primeira": "run_2026_10_27_1337",
       "historico": []
@@ -33964,8 +34468,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:82b7b805f446d910",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-26T20:52:11-03:00",
       "id_execucao_primeira": "run_2026_10_26_2052",
       "historico": []
@@ -34276,8 +34780,8 @@
       "tipo_ato": "News Item",
       "hierarquia": null,
       "texto_hash": "sha1:97a6b29fb3ea5de6",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-26T16:18:07-03:00",
       "id_execucao_primeira": "run_2026_10_26_1618",
       "historico": []
@@ -34348,8 +34852,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:b99ba20e1a53b636",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-10-13T20:18:08-03:00",
       "id_execucao_primeira": "run_2026_10_13_2018",
       "historico": []
@@ -34372,8 +34876,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:999018efbf2bb88e",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -34396,8 +34900,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:f8774dad424f1808",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -34420,8 +34924,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:1a8930e106f4bf3b",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -34444,8 +34948,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:671823c462334c96",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": [
@@ -34476,8 +34980,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:e346d0d4c0564cb8",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -34500,8 +35004,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:a3e16149ae38013e",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -34524,8 +35028,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:ab125b0d9d737be0",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": [
@@ -34556,8 +35060,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:eab3249936053b85",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": [
@@ -34588,8 +35092,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:f5c28484f5093c04",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": [
@@ -34620,8 +35124,8 @@
       "tipo_ato": null,
       "hierarquia": null,
       "texto_hash": "sha1:89e41f884c9b5c2d",
-      "ultima_verificacao": "2026-12-07T18:51:47-03:00",
-      "ultima_execucao": "run_2026_12_07_1851",
+      "ultima_verificacao": "2026-12-07T21:29:21-03:00",
+      "ultima_execucao": "run_2026_12_07_2129",
       "primeira_deteccao": "2026-09-17T20:41:49-03:00",
       "id_execucao_primeira": "run_2026_09_17_2041",
       "historico": []
@@ -43116,6 +43620,132 @@
         "s": null,
         "d": "2026-11-24T03:00:17-03:00",
         "v": "2026-11-25"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_mcti_inaugura_infraestrutura_de_fortalecimento_de_ciberseg": {
+        "h": "sha1:551d72e75096d0c7",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_mcti_investe_r_616_milhoes_em_pesquisa_e_inovacao_na_bahia": {
+        "h": "sha1:4f8b5190918e161d",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_brasil_se_destaca_em_forum_cientifico_e_premio_de_inovacao": {
+        "h": "sha1:237f4660d79dbb5c",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_cid_manso_de_mello_vianna_assume_direcao_do_lncc_com_foco_": {
+        "h": "sha1:cdc23e4ecaffe80a",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_brasil_e_china_fortalecem_cooperacao_industrial_e_tecnolog": {
+        "h": "sha1:c81099cbb2b08a8c",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_12_brasil_assume_presidencia_de_conferencia_ministerial_sobre": {
+        "h": "sha1:3e60e631b5f91445",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_com_um_universo_inteiro_no_sertao_investimentos_em_ciencia": {
+        "h": "sha1:80cc376b79aa428b",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_existe_pe_de_pao_como_a_curiosidade_infantil_se_tornou_pro": {
+        "h": "sha1:9d6e01669bd4c388",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_brasil_fortalece_cooperacao_internacional_para_enfrentar_d": {
+        "h": "sha1:7b24b4ee7992966e",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_mcti_integra_pacto_de_8_anos_pela_agricultura_familiar": {
+        "h": "sha1:8f24440a5e41be38",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_futuro_sobre_as_aguas_barco_voador_desenvolvido_na_amazoni": {
+        "h": "sha1:bdcacfe678062c7e",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_programa_do_mcti_leva_6_mil_equipes_de_escolas_a_cacar_ast": {
+        "h": "sha1:122deb908acd38cb",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_mcti_aproxima_pesquisas_em_tecnologia_assistiva_das_politi": {
+        "h": "sha1:fca63136afeb2260",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_23a_semana_nacional_de_ciencia_e_tecnologia_recebe_600_est": {
+        "h": "sha1:43c31ab12e1ba7a4",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_das_maos_das_marisqueiras_a_engenharia_ciencia_transforma_": {
+        "h": "sha1:e5e8736b8d929395",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_brasil_e_paises_da_america_latina_e_do_caribe_discutem_nov": {
+        "h": "sha1:d124a50e5d3920fa",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_mcti_investe_r_120_milhoes_em_pesquisas_para_o_desenvolvim": {
+        "h": "sha1:64e0b0d4c8fe5a84",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_mcti_e_finep_homenageiam_mulheres_que_transformam_ciencia_": {
+        "h": "sha1:a2d1e9ddf9c6a5fc",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_encontro_reune_dirigentes_de_unidades_de_pesquisa_vinculad": {
+        "h": "sha1:891d4a30911d61ee",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_alianca_lusofona_preve_internet_via_satelite_e_computadore": {
+        "h": "sha1:92553624e16a7d4d",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
+      },
+      "mcti_gov_br_mcti_pt_br_acompanhe_o_mcti_noticias_2026_11_23a_snct_promove_seminario_de_mulheres_na_economia_circula": {
+        "h": "sha1:68c6fa4f2f7f02e5",
+        "s": null,
+        "d": "2026-12-07T21:29:21-03:00",
+        "v": "2026-12-07"
       }
     }
   }

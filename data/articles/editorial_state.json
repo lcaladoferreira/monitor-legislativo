@@ -17583,6 +17583,76 @@
       "selection_reason": "tipo=parecer peso=12 score_prop=30 → registro de protocolo sem valor editorial",
       "processed_at": "2026-12-07T18:57:03-03:00",
       "run_id": null
+    },
+    "chg_81ffb51b9d795bf3": {
+      "change_id": "chg_81ffb51b9d795bf3",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-mcti-inaugura-infraestrutura-de-fortalecimento-de-cibersegur-855d2c66",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-07T21:34:21-03:00",
+      "run_id": null
+    },
+    "chg_fa2832a33129f79c": {
+      "change_id": "chg_fa2832a33129f79c",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-mcti-investe-r-616-milhoes-em-pesquisa-e-inovacao-na-bahia-5a5d0d48",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-07T21:34:21-03:00",
+      "run_id": null
+    },
+    "chg_b074dc51bf4d0d5e": {
+      "change_id": "chg_b074dc51bf4d0d5e",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-cid-manso-de-mello-vianna-assume-direcao-do-lncc-com-foco-na-9c274e44",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-07T21:34:21-03:00",
+      "run_id": null
+    },
+    "chg_a3069011c0a34342": {
+      "change_id": "chg_a3069011c0a34342",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-brasil-e-china-fortalecem-cooperacao-industrial-e-tecnologic-22bd9bca",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-07T21:34:21-03:00",
+      "run_id": null
+    },
+    "chg_9df5b0c4b92fd1fb": {
+      "change_id": "chg_9df5b0c4b92fd1fb",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-brasil-assume-presidencia-de-conferencia-ministerial-sobre-t-ae40322d",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-07T21:34:21-03:00",
+      "run_id": null
+    },
+    "chg_358d806ce4233f3b": {
+      "change_id": "chg_358d806ce4233f3b",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-brasil-fortalece-cooperacao-internacional-para-enfrentar-des-c6c25211",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-07T21:34:21-03:00",
+      "run_id": null
+    },
+    "chg_7f6c2443664bf1e3": {
+      "change_id": "chg_7f6c2443664bf1e3",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-mcti-investe-r-120-milhoes-em-pesquisas-para-o-desenvolvimen-c8949ed3",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-07T21:34:21-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -17846,19 +17916,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-11T11:33:15-03:00",
-      "dia": "2026-11-11",
-      "mudancas_novas": 18,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 9,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 180,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-11T19:01:23-03:00",
       "dia": "2026-11-11",
@@ -18493,6 +18550,19 @@
       "adiadas": 1,
       "stale": 0,
       "aguardando_curadoria": 139,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-07T21:34:21-03:00",
+      "dia": "2026-12-07",
+      "mudancas_novas": 42,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 7,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 150,
       "run_id": null,
       "bootstrap": false
     }
