@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-07"
+    "atualizado_em": "2026-12-08"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -17653,6 +17653,36 @@
       "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
       "processed_at": "2026-12-07T21:34:21-03:00",
       "run_id": null
+    },
+    "chg_03d0f2c816e05cd4": {
+      "change_id": "chg_03d0f2c816e05cd4",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-institui-no-ambito-do-programa-antes-que-aconteca-o-programa",
+      "editorial_topic_id": "pl-750-2026-institui-no-ambito-do-programa-antes-que-aconteca-o-programa",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-08T04:44:47-03:00",
+      "run_id": null
+    },
+    "chg_ec85ea19856884af": {
+      "change_id": "chg_ec85ea19856884af",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-institui-no-ambito-do-programa-antes-que-aconteca-o-programa",
+      "editorial_topic_id": "pl-750-2026-institui-no-ambito-do-programa-antes-que-aconteca-o-programa",
+      "selection_reason": "incorporado na criação do artigo",
+      "processed_at": "2026-12-08T04:44:47-03:00",
+      "run_id": null
+    },
+    "chg_dff4f3897e26ba1e": {
+      "change_id": "chg_dff4f3897e26ba1e",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-institui-no-ambito-do-programa-antes-que-aconteca-o-programa",
+      "editorial_topic_id": "pl-750-2026-institui-no-ambito-do-programa-antes-que-aconteca-o-programa",
+      "selection_reason": "incorporado na criação do artigo",
+      "processed_at": "2026-12-08T04:44:47-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -17818,12 +17848,6 @@
       "editorial_topic_id": "ato-cnj-portaria-cnj-no-563-afbdc1dd",
       "prioridade": 12
     },
-    "chg_dff4f3897e26ba1e": {
-      "reason": "cota_diaria_atingida",
-      "since": "2026-12-02",
-      "editorial_topic_id": "pl-750-2026-institui-no-ambito-do-programa-antes-que-aconteca-o-programa",
-      "prioridade": 12
-    },
     "chg_61af7461980891ed": {
       "reason": "cota_diaria_atingida",
       "since": "2026-12-02",
@@ -17835,18 +17859,6 @@
       "since": "2026-12-02",
       "editorial_topic_id": "pl-19-2026-estabelece-condicoes-deveres-e-restricoes-ao-uso-de-oculos-i",
       "prioridade": 12
-    },
-    "chg_03d0f2c816e05cd4": {
-      "reason": "cota_diaria_atingida",
-      "since": "2026-12-03",
-      "editorial_topic_id": "pl-750-2026-institui-no-ambito-do-programa-antes-que-aconteca-o-programa",
-      "prioridade": 13
-    },
-    "chg_ec85ea19856884af": {
-      "reason": "cota_diaria_atingida",
-      "since": "2026-12-03",
-      "editorial_topic_id": "pl-750-2026-institui-no-ambito-do-programa-antes-que-aconteca-o-programa",
-      "prioridade": 13
     },
     "chg_945b8d237bb5abde": {
       "reason": "cota_diaria_atingida",
@@ -17916,19 +17928,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-11T19:01:23-03:00",
-      "dia": "2026-11-11",
-      "mudancas_novas": 20,
-      "novos_artigos": 0,
-      "artigos_atualizados": 6,
-      "ignoradas": 3,
-      "adiadas": 2,
-      "stale": 0,
-      "aguardando_curadoria": 180,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-12T00:01:56-03:00",
       "dia": "2026-11-12",
@@ -18560,6 +18559,19 @@
       "novos_artigos": 0,
       "artigos_atualizados": 0,
       "ignoradas": 7,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 150,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-08T04:44:47-03:00",
+      "dia": "2026-12-08",
+      "mudancas_novas": 35,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 150,
