@@ -60,7 +60,8 @@ class MCTI(Fonte):
             "notícias institucionais", PORTAL + "/acompanhe-o-mcti/noticias",
             formato="html", parser="plone_html", obrigatorio=False,
             tipo_padrao="noticia", paginas=2, passo=20,
-            padrao_href=r"gov\.br/mcti/pt-br/acompanhe-o-mcti/noticias/[a-z0-9-]{8,}",
+            padrao_href=(r"^(?:https://www\.gov\.br)?/mcti/pt-br/acompanhe-o-mcti/noticias/"
+                         r"(?:\d{4}/(?:0[1-9]|1[0-2])/)?[a-z0-9-]{8,}/?$"),
         ),
         Canal(
             "portarias publicadas", PORTAL + "/acesso-a-informacao/legislacao/portarias",

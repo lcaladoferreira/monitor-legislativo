@@ -391,7 +391,10 @@ def camara_find_id(tipo, numero, ano):
 
 
 def camara_detail(pid):
-    d = http_get_json(f"{CAMARA}/proposicoes/{pid}")
+    # A ficha pode devolver conteúdo não JSON por instantes (registrado no
+    # runner para PL 2435/2026). Uma nova tentativa já é limitada pelo
+    # semáforo e orçamento existentes, sem reaproveitar conteúdo inválido.
+    d = http_get_json(f"{CAMARA}/proposicoes/{pid}", retries=max(2, HTTP_RETRIES))
     polite_pause()
     return (d or {}).get("dados")
 

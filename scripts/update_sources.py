@@ -313,6 +313,14 @@ def mesclar(atos_f, up_f, resultados, exec_info, execucoes_anteriores=None, logg
                 continue
             anterior = por_id.get(item_id)
             conhecido = idx.get(item_id)
+            complementar = bool(item.get("coleta_complementar"))
+            if complementar and anterior and not anterior.get("coleta_complementar"):
+                # O RSS/índice pode ter outra descrição e uma data de ato em
+                # vez de publicação. Não sobrescreve nem cria falsas mudanças
+                # para um registro já verificado pela fonte principal.
+                anterior["canais"] = sorted(set((anterior.get("canais") or []) +
+                                                ([item["canal"]] if item.get("canal") else [])))
+                continue
             registro = {
                 "id": item_id,
                 "orgao": orgao,
@@ -332,6 +340,8 @@ def mesclar(atos_f, up_f, resultados, exec_info, execucoes_anteriores=None, logg
                 "ultima_verificacao": exec_info["timestamp"],
                 "ultima_execucao": exec_info["id"],
             }
+            if complementar:
+                registro["coleta_complementar"] = True
             campos_alterados = []
 
             if anterior is None:
@@ -359,7 +369,8 @@ def mesclar(atos_f, up_f, resultados, exec_info, execucoes_anteriores=None, logg
                 registro["historico"] = list(anterior.get("historico") or [])
                 registro["canais"] = sorted(set((anterior.get("canais") or [])
                                                 + registro["canais"]))
-                if anterior.get("texto_hash") != item.get("texto_hash"):
+                if (anterior.get("texto_hash") != item.get("texto_hash")
+                        and not (anterior.get("coleta_complementar") and not complementar)):
                     campos_alterados.append(("texto", anterior.get("texto_hash"),
                                              item.get("texto_hash")))
                 if (anterior.get("situacao") and item.get("situacao")

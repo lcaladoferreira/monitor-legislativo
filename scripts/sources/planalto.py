@@ -99,6 +99,7 @@ class Planalto(Fonte):
             "notícias do Planalto (página oficial)", NOTICIAS,
             formato="html", parser="plone_html", obrigatorio=False,
             tipo_padrao="noticia",
-            padrao_href=r"planalto/pt-br/acompanhe-o-planalto/noticias/[a-z0-9-]{8,}",
+            padrao_href=(r"^(?:https://www\.gov\.br)?/planalto/pt-br/acompanhe-o-planalto/noticias/"
+                         r"(?:\d{4}/(?:0[1-9]|1[0-2])/)?[a-z0-9-]{8,}/?$"),
         ),
     ]
