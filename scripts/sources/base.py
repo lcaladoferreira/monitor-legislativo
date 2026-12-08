@@ -702,7 +702,8 @@ class Canal:
         (janela de datas do DOU, em DD-MM-AAAA) e paginação b_start:int."""
         hoje = datetime.now(BRT).date()
         inicio = hoje - timedelta(days=self.dias if self.dias else 30)
-        ctx = {"from": inicio.strftime("%d-%m-%Y"), "to": hoje.strftime("%d-%m-%Y")}
+        ctx = {"from": inicio.strftime("%d-%m-%Y"), "to": hoje.strftime("%d-%m-%Y"),
+               "ano": hoje.year}
         if self.topicos:
             for t in self.topicos:
                 yield t, self._com_params(
@@ -899,6 +900,8 @@ class Fonte:
             item["orgao"] = self.orgao
             item["fonte"] = f"{self.nome} — {canal.rotulo}"
             item["canal"] = canal.rotulo
+            if canal.opcoes.get("coleta_complementar"):
+                item["coleta_complementar"] = True
             item["relevancia"] = rel
             item["revisao_pendente"] = rel == "revisar"
             item["url_oficial"] = item.pop("link")

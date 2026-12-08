@@ -21,20 +21,62 @@ Evidência da sonda (CI, 17/09/2026):
   · `++api++/@search` responde 200 JSON com os cabeçalhos do coletor quando é a
     primeira consulta daquele IP no período; depois do uso seguido (as sondas
     fazem ~9 chamadas antes do ensaio) o WAF do portal passa a devolver 403 —
-    por isso o coletor repete a chamada 403 com espera de 20s e, se ainda
-    assim falhar, o canal aparece como falho no painel (nada é inventado). As
-    páginas HTML equivalentes (`/comunicacao/noticias`, `/legislacao/compilada`)
-    alternam do mesmo modo, então não são usadas.
+    o coletor registra 403 como falha. O RSS e a compilação publicados pelo
+    TSE são canais complementares, sem substituir a cobertura do DOU.
   · a busca do DOU com `s=titulo` devolveu zero para `orgPrin=Poder Judiciário`;
     com `s=todos` + `orgSub=Tribunal Superior Eleitoral` devolve os atos do TSE.
 
 Nada é inventado: canal que não responde entra como falho no painel; item sem
 sinal temático claro é descartado e item duvidoso entra marcado como "revisar".
 """
-from .base import (Canal, Fonte, TOPICOS_BUSCA, normalizar, registrar)
+import re
+from datetime import timedelta
+from urllib.parse import urljoin
+
+from .base import (
+    BRT, Canal, Fonte, FonteIndisponivel, TOPICOS_BUSCA, data_iso, datetime, limpar_texto,
+    normalizar, registrar,
+)
 
 API = "https://www.tse.jus.br/++api++/@search"
 BUSCA = "https://www.in.gov.br/consulta/-/buscar/dou"
+RSS_OFICIAL = "https://www.tse.jus.br/rss"
+COMPILADA = "https://www.tse.jus.br/legislacao/compilada/res/"
+_URL_RESOLUCAO = re.compile(
+    r"(?:https://www\.tse\.jus\.br)?/legislacao/compilada/res/\d{4}/"
+    r"resolucao-[a-z0-9-]+/?", re.I,
+)
+
+
+_MESES = dict(zip(
+    "janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro".split(),
+    range(1, 13),
+))
+
+
+def parse_resolucoes_compiladas(html):
+    """Lê a ementa e a data expressa no título da mesma linha oficial."""
+    itens = []
+    for linha in re.findall(r"<tr\b[^>]*>(.*?)</tr>", html, re.I | re.S):
+        cols = re.findall(r"<td\b[^>]*>(.*?)</td>", linha, re.I | re.S)
+        if len(cols) < 2:
+            continue
+        a = re.search(r'<a\s[^>]*href="([^"]+)"[^>]*>(.*?)</a>', cols[0], re.I | re.S)
+        if not a or not _URL_RESOLUCAO.fullmatch(a[1]):
+            continue
+        titulo = limpar_texto(a[2], 300)
+        if not titulo or not normalizar(titulo).startswith("resolucao"):
+            continue
+        link = urljoin(COMPILADA, a[1])
+        data = re.search(r"de (\d{1,2}) de ([a-z]+) de (\d{4})$", normalizar(titulo))
+        mes = _MESES.get(data[2]) if data else None
+        data_ato = data_iso(f"{int(data[1]):02d}/{mes:02d}/{data[3]}") if mes else None
+        itens.append({"titulo": titulo, "link": link,
+                      "descricao": limpar_texto(cols[1], 600), "data": data_ato,
+                      "tipo_ato": "Resolução"})
+    return itens
+
+
 ORGAO_JUDICIARIO = "Poder Judiciário"
 TSE_CHAVES = ("tribunal superior eleitoral", "justica eleitoral")
 
@@ -70,7 +112,6 @@ class TSE(Fonte):
     orgao = "tse"
     nome = "TSE — Tribunal Superior Eleitoral"
     obrigatoria = True
-    repetir_403 = True
     canais = [
         # ------------------------------------------------- API do portal (JSON)
         Canal(
@@ -90,6 +131,15 @@ class TSE(Fonte):
             url_template=(API + "?SearchableText={topico}&b_size=20"
                                 "&sort_on=effective&sort_order=descending"),
         ),
+        # Superfícies oficiais complementares. O sucesso delas não substitui
+        # consultas que falharam ao acervo, especialmente as do DOU.
+        Canal("notícias oficiais (RSS do TSE)", RSS_OFICIAL,
+              formato="rss", parser="rss", tipo_padrao="noticia", obrigatorio=False,
+              opcoes={"coleta_complementar": True}),
+        Canal("resoluções compiladas (portal oficial)", COMPILADA,
+              formato="html", parser="tse_compilada", tipo_padrao="resolucao",
+              url_template=COMPILADA + "{ano}", obrigatorio=False,
+              opcoes={"coleta_complementar": True}),
         # ----------------------------------------------------------- DOU (HTML)
         Canal(
             "atos do TSE por tema (DOU)", BUSCA, formato="html", parser="dou_embutido",
@@ -111,3 +161,21 @@ class TSE(Fonte):
                                   "&orgSub=Tribunal%20Superior%20Eleitoral"),
         ),
     ]
+
+    def _coletar_html(self, ctx, canal):
+        if canal.parser != "tse_compilada":
+            return super()._coletar_html(ctx, canal)
+        itens = []
+        for _, url in canal.urls():
+            ctx.checar(5)
+            resp = ctx.cliente.get(url)
+            if not resp.ok:
+                raise FonteIndisponivel(f"compilação indisponível: {url} ({resp.erro or resp.status})")
+            extraidos = parse_resolucoes_compiladas(resp.texto)
+            if not extraidos:
+                raise FonteIndisponivel(f"compilação sem resoluções reconhecíveis: {url}")
+            itens.extend(extraidos)
+        anterior = (datetime.now(BRT).date() - timedelta(days=90)).isoformat()
+        return self._pos_processar(
+            [item for item in itens if item["data"] and item["data"] >= anterior], canal,
+        )

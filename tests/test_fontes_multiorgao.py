@@ -10,6 +10,7 @@ payloads reais (título, data, URL oficial, ementa) para provar que o coletor
 extrai exatamente esses campos.
 """
 import os
+from unittest.mock import patch
 import shutil
 import sys
 import tempfile
@@ -23,7 +24,7 @@ sys.path.insert(0, str(ROOT / "scripts"))
 from sources import fontes_disponiveis, instanciar  # noqa: E402
 from sources.base import (  # noqa: E402
     Canal, Fonte, ResultadoFonte, classificar_relevancia, parse_cnj_atos,
-    parse_dou_embutido, parse_plone_search, parse_rss, registrar, url_canonica,
+    parse_dou_embutido, parse_html_links, parse_plone_search, parse_rss, registrar, url_canonica,
 )
 
 ORGAOS_MONITORADOS = ["anpd", "cnj", "tse", "dou", "planalto", "mcti"]
@@ -181,6 +182,72 @@ class ParserTests(unittest.TestCase):
         self.assertEqual(classificar_relevancia("Aviso de manutenção do sistema"), None)
         self.assertEqual(classificar_relevancia("Sistema de governança e automação"), "forte")
         self.assertEqual(classificar_relevancia("Investimento em tecnologia"), "revisar")
+
+
+class RecuperacaoFontesTests(unittest.TestCase):
+    def test_links_govbr_com_ano_mes_e_sem_ano_mes(self):
+        for orgao, raiz in (("mcti", "acompanhe-o-mcti"), ("planalto", "acompanhe-o-planalto")):
+            fonte = instanciar(orgao)
+            canal = next(c for c in fonte.canais if c.parser == "plone_html" and "notícias" in c.rotulo)
+            base = f"/{orgao}/pt-br/{raiz}/noticias"
+            html = (f'<a href="https://www.gov.br{base}/2026/12/noticia-oficial">Título completo do mês</a>'
+                    f'<a href="{base}/outro-artigo-oficial">Outro título oficial</a>'
+                    f'<a href="{base}/2026">Arquivo anual de notícias</a>'
+                    f'<a href="https://exemplo.org{base}/noticia-externa">Notícia não oficial</a>')
+            urls = [i["link"] for i in parse_html_links(html, canal.url, canal.padrao_href)]
+            self.assertEqual(urls, [f"https://www.gov.br{base}/2026/12/noticia-oficial",
+                                    f"https://www.gov.br{base}/outro-artigo-oficial"])
+
+    def test_resolucao_compilada_usa_so_a_ementa_da_mesma_linha(self):
+        from sources.tse import parse_resolucoes_compiladas
+
+        url = "/legislacao/compilada/res/2026/resolucao-nova"
+        html = f"""<tr><td><a href="{url}">RESOLUÇÃO Nº 23.800, DE 4 DE DEZEMBRO DE 2026</a>
+        </td><td><p>Dispõe sobre inteligência artificial.</p></td></tr>
+        <tr><td><a href="https://exemplo.org{url}">RESOLUÇÃO Nº 23.999</a></td>
+        <td>Fora do domínio oficial.</td></tr>"""
+        [item] = parse_resolucoes_compiladas(html)
+        self.assertEqual(item["link"], "https://www.tse.jus.br" + url)
+        self.assertEqual(item["data"], "2026-12-04")
+        self.assertEqual(item["descricao"], "Dispõe sobre inteligência artificial.")
+
+    def test_canais_tse_complementares_nao_substituem_o_dou(self):
+        canais = instanciar("tse").canais
+        self.assertTrue(any("DOU" in c.rotulo and c.obrigatorio for c in canais))
+        suplementos = [c for c in canais if c.opcoes.get("coleta_complementar")]
+        self.assertEqual(len(suplementos), 2)
+        self.assertTrue(all(not c.obrigatorio for c in suplementos))
+        self.assertTrue(any(c.formato == "rss" and c.url.endswith("/rss") for c in suplementos))
+        self.assertRegex(list(suplementos[1].urls())[0][1], r"/[0-9]{4}$")
+
+    def test_ficha_camara_repete_falha_transitoria(self):
+        import update_legislation as monitor
+
+        with patch.object(monitor, "http_get_json", return_value={"dados": {"id": 2625435}}) as get, \
+                patch.object(monitor, "polite_pause"), patch.object(monitor, "HTTP_RETRIES", 1):
+            self.assertEqual(monitor.camara_detail(2625435)["id"], 2625435)
+        get.assert_called_once_with(f"{monitor.CAMARA}/proposicoes/2625435", retries=2)
+
+    def test_complementar_preserva_registro_principal_sem_mudanca_falsa(self):
+        import update_sources as fontes
+
+        ident = {"id": "exec", "timestamp": "2026-12-07T21:00:00-03:00", "data": "2026-12-07"}
+        base = {"id": "tse_teste", "orgao": "tse", "titulo": "Resolução",
+                "url_oficial": "https://www.tse.jus.br/legislacao/compilada/res/2026/teste",
+                "texto_hash": "original", "data": "2026-12-06",
+                "canal": "API", "descricao": "Ementa original"}
+        atos = {}
+        def mesclar(item):
+            return fontes.mesclar(atos, {}, {"tse": {"saude": {"status": "parcial"},
+                                  "itens": [item]}}, ident, logger=lambda *a: None)
+
+        mesclar(base)
+        r = mesclar({**base, "data": "2026-12-05", "canal": "Compilação",
+                     "texto_hash": "diferente", "coleta_complementar": True})
+        self.assertFalse(r["mudancas"])
+        self.assertEqual(atos["atos"][0]["data"], "2026-12-06")
+        self.assertEqual(atos["atos"][0]["texto_hash"], "original")
+        self.assertIn("Compilação", atos["atos"][0]["canais"])
 
 
 class _CtxFalso:
