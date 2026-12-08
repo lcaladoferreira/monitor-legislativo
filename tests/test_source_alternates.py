@@ -2,7 +2,7 @@ import pathlib
 import sys
 import unittest
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "scripts"))
-from sources import mcti, tse_dje
+from sources import mcti, planalto, tse_dje
 
 class AlternateSourceTest(unittest.TestCase):
     def test_ementario(self):
@@ -25,6 +25,18 @@ class AlternateSourceTest(unittest.TestCase):
         self.assertEqual(item["link"], url + "#page=2")
         self.assertEqual(item["data"], "2026-12-04")
         self.assertFalse(tse_dje.editions(row.replace("dje-rest.tse.jus.br", "example.com")))
+
+    def test_acervo_senado_exige_publicacao_original_no_dou(self):
+        registro = {"id": "12", "identificacao": {"tipo": "LEI-n", "normaNome": "Lei de IA"},
+                    "publicacoes": {"publicacao": [
+                        {"id": "20", "tipo": "PUB", "siglaFonte": "DSF", "data": "07/12/2026"},
+                        {"id": "21", "tipo": "PUB", "siglaFonte": "DOU-2026-12-07", "data": "07/12/2026"},
+                    ]}}
+        item = planalto._norma_publicada(registro, "2026-11-08", "2026-12-08")
+        self.assertEqual(item["link"], "https://legis.senado.leg.br/norma/12/publicacao/21")
+        self.assertEqual(item["data"], "2026-12-07")
+        registro["publicacoes"]["publicacao"].pop()
+        self.assertIsNone(planalto._norma_publicada(registro, "2026-11-08", "2026-12-08"))
 
 if __name__ == "__main__":
     unittest.main()
