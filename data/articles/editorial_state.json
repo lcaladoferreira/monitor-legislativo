@@ -17743,6 +17743,36 @@
       "selection_reason": "tipo=tramitação peso=3 score_prop=26 → registro de protocolo sem valor editorial",
       "processed_at": "2026-12-08T10:30:21-03:00",
       "run_id": null
+    },
+    "chg_b1689500d527c66e": {
+      "change_id": "chg_b1689500d527c66e",
+      "processed": true,
+      "editorial_action": "article_update",
+      "article_id": "art-altera-a-lei-complementar-n-o-116-de-31-de-julho-de-2003-e-a",
+      "editorial_topic_id": "plp-317-2026-altera-a-lei-complementar-n-o-116-de-31-de-julho-de-2003-e-a",
+      "selection_reason": "tipo=relatoria peso=10 score_prop=44 → continuação de assunto já coberto",
+      "processed_at": "2026-12-08T17:28:41-03:00",
+      "run_id": null
+    },
+    "chg_6caf0163ec1fdbd1": {
+      "change_id": "chg_6caf0163ec1fdbd1",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-anpd-anpd-promove-edicao-especial-dos-estudos-tecnicos-para-apres-6ff6c190",
+      "selection_reason": "ato tipo=News Item órgão=anpd peso=10 → sem valor editorial independente",
+      "processed_at": "2026-12-08T17:28:41-03:00",
+      "run_id": null
+    },
+    "chg_b59e6a8a0254c87d": {
+      "change_id": "chg_b59e6a8a0254c87d",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-1254-2026-altera-a-lei-no-8-080-de-19-de-setembro-de-1990-lei-organica",
+      "selection_reason": "tipo=tramitação peso=3 score_prop=37 → abaixo do limiar de atualização",
+      "processed_at": "2026-12-08T17:28:41-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -17988,19 +18018,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-12T15:58:25-03:00",
-      "dia": "2026-11-12",
-      "mudancas_novas": 50,
-      "novos_artigos": 0,
-      "artigos_atualizados": 37,
-      "ignoradas": 3,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 183,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-12T21:25:51-03:00",
       "dia": "2026-11-12",
@@ -18635,6 +18652,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 156,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-08T17:28:40-03:00",
+      "dia": "2026-12-08",
+      "mudancas_novas": 35,
+      "novos_artigos": 0,
+      "artigos_atualizados": 1,
+      "ignoradas": 2,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 157,
       "run_id": null,
       "bootstrap": false
     }
