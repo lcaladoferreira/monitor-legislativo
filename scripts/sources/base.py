@@ -883,7 +883,7 @@ class Fonte:
             resultado.itens_consultados += 1
             if not item.get("link") or not item.get("titulo"):
                 continue
-            chave = url_canonica(item.get("link"))
+            chave = item.get("id_publicacao") or url_canonica(item.get("link"))
             if chave and chave in self._vistos:
                 # Mesmo item já absorvido por outro canal desta fonte
                 # (paginação ignorada pelo servidor, feeds repetidos etc.):

@@ -412,8 +412,8 @@ def camara_autores(pid):
 
 
 def camara_votacoes(pid):
-    # Melhor esforço: endpoint historicamente lento; uma tentativa curta.
-    d = http_get_json(f"{CAMARA}/proposicoes/{pid}/votacoes", timeout=12, retries=1)
+    # Retenta falhas transitórias com o mesmo limite do orçamento global.
+    d = http_get_json(f"{CAMARA}/proposicoes/{pid}/votacoes", timeout=12, retries=2)
     polite_pause()
     return (d or {}).get("dados", []) or []
 
