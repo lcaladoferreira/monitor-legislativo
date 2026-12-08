@@ -215,10 +215,10 @@ class RecuperacaoFontesTests(unittest.TestCase):
         canais = instanciar("tse").canais
         self.assertTrue(any("DOU" in c.rotulo and c.obrigatorio for c in canais))
         suplementos = [c for c in canais if c.opcoes.get("coleta_complementar")]
-        self.assertEqual(len(suplementos), 2)
+        self.assertEqual({c.parser for c in suplementos}, {"rss", "tse_compilada", "tse_dje"})
         self.assertTrue(all(not c.obrigatorio for c in suplementos))
         self.assertTrue(any(c.formato == "rss" and c.url.endswith("/rss") for c in suplementos))
-        self.assertRegex(list(suplementos[1].urls())[0][1], r"/[0-9]{4}$")
+        self.assertRegex(list(next(c for c in suplementos if c.parser == "tse_compilada").urls())[0][1], r"/[0-9]{4}$")
 
     def test_ficha_camara_repete_falha_transitoria(self):
         import update_legislation as monitor
@@ -346,7 +346,7 @@ class ContratoDasFontesTests(unittest.TestCase):
             "cnj": ("cnj.jus.br",),
             "tse": ("tse.jus.br", "in.gov.br"),
             "dou": ("in.gov.br",),
-            "planalto": ("gov.br/planalto", "in.gov.br"),
+            "planalto": ("gov.br/planalto", "in.gov.br", "legis.senado.leg.br/dadosabertos/legislacao/"),
             "mcti": ("gov.br/mcti", "in.gov.br"),
         }
         for orgao in ORGAOS_MONITORADOS:
