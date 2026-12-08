@@ -25,9 +25,12 @@ Canais:
   · atos do Poder Legislativo por tema (leis, decretos legislativos, vetos)
   · atos da Presidência por tema       (decretos, medidas provisórias)
 """
+import re
 import urllib.parse
+from datetime import timedelta
 
-from .base import Canal, Fonte, TOPICOS_BUSCA, normalizar, registrar
+from .base import (BRT, Canal, Fonte, FonteIndisponivel, TOPICOS_BUSCA,
+                   classificar_relevancia, data_iso, datetime, normalizar, registrar)
 
 BUSCA = "https://www.in.gov.br/consulta/-/buscar/dou"
 
@@ -78,12 +81,60 @@ def _canal(rotulo, org_prin, filtro, topicos, tipo_padrao):
     )
 
 
+_SENADO = "https://legis.senado.leg.br/dadosabertos/legislacao"
+_TIPOS_SENADO = {"DEC-n": "Decreto", "LEI-n": "Lei", "LCP": "Lei Complementar",
+                 "MPV-ss": "Medida Provisória", "DLG": "Decreto Legislativo",
+                 "MSVP": "Mensagem", "MSVT": "Mensagem"}
+
+
+def _senado_documentos(resp, raiz):
+    if not resp.ok:
+        raise FonteIndisponivel(f"Legislação Federal do Senado: {resp.erro or resp.status}")
+    dados = resp.json()
+    try:
+        documentos = dados[raiz]["documentos"]["documento"]
+    except (KeyError, TypeError) as exc:
+        raise FonteIndisponivel("formato inesperado da Legislação Federal") from exc
+    if not isinstance(documentos, list):
+        raise FonteIndisponivel("lista de atos não reconhecida")
+    return documentos
+
+
+def _candidato_norma(doc, desde):
+    return (doc.get("tipo") in _TIPOS_SENADO
+            and isinstance(doc.get("id"), str) and re.fullmatch(r"\d+", doc["id"])
+            and (data_iso(doc.get("dataassinatura")) or "") >= desde
+            and classificar_relevancia(doc.get("normaNome"), doc.get("ementa")))
+
+
+def _norma_publicada(doc, desde, ate):
+    identificacao = doc.get("identificacao") or {}
+    tipo = _TIPOS_SENADO.get(identificacao.get("tipo"))
+    codigo = doc.get("id") or ""
+    if not tipo or not re.fullmatch(r"\d+", codigo):
+        return None
+    for pub in (doc.get("publicacoes") or {}).get("publicacao", []):
+        data = data_iso(pub.get("data")) or ""
+        pub_id = pub.get("id") or ""
+        if (pub.get("tipo") == "PUB" and (pub.get("siglaFonte") or "").startswith("DOU-")
+                and desde <= data <= ate and re.fullmatch(r"\d+", pub_id)):
+            return {"titulo": identificacao.get("normaNome"),
+                    "descricao": doc.get("ementa") or "", "data": data,
+                    "tipo": normalizar(tipo).replace(" ", "_"), "tipo_ato": tipo,
+                    "link": f"https://legis.senado.leg.br/norma/{codigo}/publicacao/{pub_id}"}
+    return None
+
+
 @registrar
 class Planalto(Fonte):
     orgao = "planalto"
     nome = "Planalto — Presidência da República"
     obrigatoria = True
     canais = [
+        Canal("atos publicados no DOU (acervo oficial do Senado)",
+              _SENADO + "/lista.json", formato="json",
+              parser="senado_legislacao_publicada", tipo_padrao="ato_normativo",
+              obrigatorio=False, opcoes={"coleta_complementar": True}),
         _canal("atos do Poder Legislativo (leis, vetos)", ORGAO_LEGISLATIVO,
                _filtro_presidencia_legislativo, TOPICOS_BUSCA, "lei"),
         _canal("atos da Presidência (decretos, MPs)", ORGAO_PRESIDENCIA,
@@ -103,3 +154,28 @@ class Planalto(Fonte):
                          r"(?:\d{4}/(?:0[1-9]|1[0-2])/)?[a-z0-9-]{8,}/?$"),
         ),
     ]
+
+    def _coletar_json(self, ctx, canal):
+        if canal.parser != "senado_legislacao_publicada":
+            return super()._coletar_json(ctx, canal)
+        hoje = datetime.now(BRT).date()
+        desde = (hoje - timedelta(days=30)).isoformat()
+        achados = []
+        for ano in sorted({hoje.year, int(desde[:4])}, reverse=True):
+            ctx.checar(5)
+            url = canal.url + "?" + urllib.parse.urlencode({"ano": ano, "v": 3})
+            lista = _senado_documentos(ctx.cliente.get(url, accept="application/json"),
+                                       "ListaDocumento")
+            achados.extend(x for x in lista if _candidato_norma(x, desde))
+        itens = []
+        for norma in achados:
+            ctx.checar(5)
+            codigo = norma["id"]
+            detalhe = _senado_documentos(ctx.cliente.get(
+                f"{_SENADO}/{codigo}.json?v=3", accept="application/json"), "DetalheDocumento")
+            for doc in detalhe:
+                if doc.get("id") == codigo:
+                    item = _norma_publicada(doc, desde, hoje.isoformat())
+                    if item:
+                        itens.append(item)
+        return self._pos_processar(itens, canal)
