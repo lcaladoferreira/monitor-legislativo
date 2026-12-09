@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-08"
+    "atualizado_em": "2026-12-09"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -17773,6 +17773,36 @@
       "selection_reason": "tipo=tramitação peso=3 score_prop=37 → abaixo do limiar de atualização",
       "processed_at": "2026-12-08T17:28:41-03:00",
       "run_id": null
+    },
+    "chg_07fba2faea0c363d": {
+      "change_id": "chg_07fba2faea0c363d",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-institui-a-lei-nacional-de-observatorios-de-transparencia-em",
+      "editorial_topic_id": "pl-5792-2025-institui-a-lei-nacional-de-observatorios-de-transparencia-em",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-09T02:46:10-03:00",
+      "run_id": null
+    },
+    "chg_e4789e675ce9e66f": {
+      "change_id": "chg_e4789e675ce9e66f",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-institui-a-lei-nacional-de-observatorios-de-transparencia-em",
+      "editorial_topic_id": "pl-5792-2025-institui-a-lei-nacional-de-observatorios-de-transparencia-em",
+      "selection_reason": "incorporado na criação do artigo",
+      "processed_at": "2026-12-09T02:46:10-03:00",
+      "run_id": null
+    },
+    "chg_d3bd968abb271c3e": {
+      "change_id": "chg_d3bd968abb271c3e",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-institui-a-lei-nacional-de-observatorios-de-transparencia-em",
+      "editorial_topic_id": "pl-5792-2025-institui-a-lei-nacional-de-observatorios-de-transparencia-em",
+      "selection_reason": "incorporado na criação do artigo",
+      "processed_at": "2026-12-09T02:46:10-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -17848,18 +17878,6 @@
       "editorial_topic_id": "pl-7174-2025-institui-o-selo-nacional-de-etica-algoritmica-para-produtos",
       "prioridade": 13
     },
-    "chg_d3bd968abb271c3e": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-18",
-      "editorial_topic_id": "pl-5792-2025-institui-a-lei-nacional-de-observatorios-de-transparencia-em",
-      "prioridade": 13
-    },
-    "chg_e4789e675ce9e66f": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-18",
-      "editorial_topic_id": "pl-5792-2025-institui-a-lei-nacional-de-observatorios-de-transparencia-em",
-      "prioridade": 13
-    },
     "chg_a206a0df1229748c": {
       "reason": "sem_cota_no_dia",
       "since": "2026-11-18",
@@ -17913,12 +17931,6 @@
       "since": "2026-11-25",
       "editorial_topic_id": "pl-7174-2025-institui-o-selo-nacional-de-etica-algoritmica-para-produtos",
       "prioridade": 12
-    },
-    "chg_07fba2faea0c363d": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-25",
-      "editorial_topic_id": "pl-5792-2025-institui-a-lei-nacional-de-observatorios-de-transparencia-em",
-      "prioridade": 13
     },
     "chg_cc96bea580d735d0": {
       "reason": "sem_cota_no_dia",
@@ -18018,19 +18030,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-12T21:25:51-03:00",
-      "dia": "2026-11-12",
-      "mudancas_novas": 14,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 4,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 181,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-13T04:59:57-03:00",
       "dia": "2026-11-13",
@@ -18665,6 +18664,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 157,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-09T02:46:10-03:00",
+      "dia": "2026-12-09",
+      "mudancas_novas": 32,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 158,
       "run_id": null,
       "bootstrap": false
     }
