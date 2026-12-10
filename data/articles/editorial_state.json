@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-09"
+    "atualizado_em": "2026-12-10"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -17893,6 +17893,36 @@
       "selection_reason": "tipo=apensação peso=3 score_prop=32 → abaixo do limiar de atualização",
       "processed_at": "2026-12-09T17:58:56-03:00",
       "run_id": null
+    },
+    "chg_f076d51cf025cfc0": {
+      "change_id": "chg_f076d51cf025cfc0",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-altera-a-lei-no-12-288-de-20-de-julho-de-2010-estatuto-da-ig",
+      "editorial_topic_id": "pl-6231-2026-altera-a-lei-no-12-288-de-20-de-julho-de-2010-estatuto-da-ig",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-10T06:38:01-03:00",
+      "run_id": null
+    },
+    "chg_ee19b63a0c2181fc": {
+      "change_id": "chg_ee19b63a0c2181fc",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-4022-2026-altera-a-lei-no-12-651-de-25-de-maio-de-2012-codigo-floresta",
+      "selection_reason": "tipo=tramitação peso=2 score_prop=19 → sem valor editorial independente",
+      "processed_at": "2026-12-10T06:38:01-03:00",
+      "run_id": null
+    },
+    "chg_fc25c01bbc10a700": {
+      "change_id": "chg_fc25c01bbc10a700",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-2067-2026-institui-o-fundo-nacional-de-transicao-tecnologica-fntt-cria",
+      "selection_reason": "tipo=tramitação peso=3 score_prop=31 → sem valor editorial independente",
+      "processed_at": "2026-12-10T06:38:01-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -18141,28 +18171,9 @@
       "since": "2026-12-09",
       "editorial_topic_id": "pl-1225-2026-dispoe-sobre-o-uso-de-sistemas-de-reconhecimento-facial-e-ou",
       "prioridade": 13
-    },
-    "chg_f076d51cf025cfc0": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-09",
-      "editorial_topic_id": "pl-6231-2026-altera-a-lei-no-12-288-de-20-de-julho-de-2010-estatuto-da-ig",
-      "prioridade": 19
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-13T19:40:44-03:00",
-      "dia": "2026-11-13",
-      "mudancas_novas": 59,
-      "novos_artigos": 0,
-      "artigos_atualizados": 40,
-      "ignoradas": 10,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 181,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-14T00:17:22-03:00",
       "dia": "2026-11-14",
@@ -18795,6 +18806,19 @@
       "artigos_atualizados": 2,
       "ignoradas": 7,
       "adiadas": 5,
+      "stale": 0,
+      "aguardando_curadoria": 159,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-10T06:38:01-03:00",
+      "dia": "2026-12-10",
+      "mudancas_novas": 36,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 2,
+      "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 159,
       "run_id": null,
