@@ -18043,6 +18043,66 @@
       "selection_reason": "tipo=tramitação peso=3 score_prop=30 → registro de protocolo sem valor editorial",
       "processed_at": "2026-12-11T00:29:22-03:00",
       "run_id": null
+    },
+    "chg_f47d4559a82197a3": {
+      "change_id": "chg_f47d4559a82197a3",
+      "processed": true,
+      "editorial_action": "article_update",
+      "article_id": "art-cria-o-fundo-nacional-de-inovacao-desenvolvimento-massificac",
+      "editorial_topic_id": "pl-323-2026-cria-o-fundo-nacional-de-inovacao-desenvolvimento-massificac",
+      "selection_reason": "tipo=parecer peso=14 score_prop=44 → continuação de assunto já coberto",
+      "processed_at": "2026-12-11T17:54:02-03:00",
+      "run_id": null
+    },
+    "chg_fd38baed94d7a99d": {
+      "change_id": "chg_fd38baed94d7a99d",
+      "processed": true,
+      "editorial_action": "article_update",
+      "article_id": "art-dispoe-sobre-o-uso-de-sistemas-de-reconhecimento-facial-e-ou",
+      "editorial_topic_id": "pl-1225-2026-dispoe-sobre-o-uso-de-sistemas-de-reconhecimento-facial-e-ou",
+      "selection_reason": "tipo=parecer peso=13 score_prop=38 → continuação de assunto já coberto",
+      "processed_at": "2026-12-11T17:54:02-03:00",
+      "run_id": null
+    },
+    "chg_5925153a20277cb1": {
+      "change_id": "chg_5925153a20277cb1",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-323-2026-cria-o-fundo-nacional-de-inovacao-desenvolvimento-massificac",
+      "selection_reason": "tipo=parecer peso=13 score_prop=44 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-11T17:54:02-03:00",
+      "run_id": null
+    },
+    "chg_3da8cc6187dc52b9": {
+      "change_id": "chg_3da8cc6187dc52b9",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-240-2026-altera-a-lei-no-11-326-de-24-de-julho-de-2006-para-instituir",
+      "selection_reason": "tipo=parecer peso=12 score_prop=30 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-11T17:54:02-03:00",
+      "run_id": null
+    },
+    "chg_06ddfbedfbccfda0": {
+      "change_id": "chg_06ddfbedfbccfda0",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-19-2026-estabelece-condicoes-deveres-e-restricoes-ao-uso-de-oculos-i",
+      "selection_reason": "tipo=tramitação peso=3 score_prop=35 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-11T17:54:02-03:00",
+      "run_id": null
+    },
+    "chg_8812c6ef0715df68": {
+      "change_id": "chg_8812c6ef0715df68",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-1225-2026-dispoe-sobre-o-uso-de-sistemas-de-reconhecimento-facial-e-ou",
+      "selection_reason": "tipo=parecer peso=12 score_prop=38 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-11T17:54:02-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -18285,22 +18345,15 @@
       "since": "2026-12-11",
       "editorial_topic_id": "ato-cnj-portaria-cnj-no-583-80e76089",
       "prioridade": 12
+    },
+    "chg_a6aebe58dfff4578": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-11",
+      "editorial_topic_id": "pl-240-2026-altera-a-lei-no-11-326-de-24-de-julho-de-2006-para-instituir",
+      "prioridade": 13
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-15T06:28:15-03:00",
-      "dia": "2026-11-15",
-      "mudancas_novas": 9,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 0,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 172,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-16T06:44:58-03:00",
       "dia": "2026-11-16",
@@ -18935,6 +18988,19 @@
       "adiadas": 1,
       "stale": 0,
       "aguardando_curadoria": 158,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-11T17:54:01-03:00",
+      "dia": "2026-12-11",
+      "mudancas_novas": 39,
+      "novos_artigos": 0,
+      "artigos_atualizados": 2,
+      "ignoradas": 4,
+      "adiadas": 1,
+      "stale": 0,
+      "aguardando_curadoria": 156,
       "run_id": null,
       "bootstrap": false
     }
