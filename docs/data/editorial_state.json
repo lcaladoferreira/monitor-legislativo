@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-11"
+    "atualizado_em": "2026-12-12"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -18103,15 +18103,29 @@
       "selection_reason": "tipo=parecer peso=12 score_prop=38 → registro de protocolo sem valor editorial",
       "processed_at": "2026-12-11T17:54:02-03:00",
       "run_id": null
+    },
+    "chg_58efd1fdeefc1cd3": {
+      "change_id": "chg_58efd1fdeefc1cd3",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-no-763-de-9-de-novembro-de-2026-08ae2aa1",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-12T04:02:25-03:00",
+      "run_id": null
+    },
+    "chg_08c39b8dcaf6c8e6": {
+      "change_id": "chg_08c39b8dcaf6c8e6",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-portaria-gabpr-anpd-no-775-de-17-de-novembro-de-2026",
+      "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-no-775-de-17-de-novembro-de-2026-80e0e9ce",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-12T04:02:25-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
-    "chg_58efd1fdeefc1cd3": {
-      "reason": "cota_diaria_atingida",
-      "since": "2026-11-11",
-      "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-no-763-de-9-de-novembro-de-2026-08ae2aa1",
-      "prioridade": 13
-    },
     "chg_9c85ce7f3b8eccd7": {
       "reason": "sem_cota_no_dia",
       "since": "2026-11-12",
@@ -18206,12 +18220,6 @@
       "reason": "cota_diaria_atingida",
       "since": "2026-11-24",
       "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-no-782-de-18-de-novembro-de-2026-d879787d",
-      "prioridade": 13
-    },
-    "chg_08c39b8dcaf6c8e6": {
-      "reason": "cota_diaria_atingida",
-      "since": "2026-11-24",
-      "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-no-775-de-17-de-novembro-de-2026-80e0e9ce",
       "prioridade": 13
     },
     "chg_9d7f9f66cb9ff70a": {
@@ -18354,19 +18362,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-16T06:44:58-03:00",
-      "dia": "2026-11-16",
-      "mudancas_novas": 18,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 10,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 173,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-16T17:32:10-03:00",
       "dia": "2026-11-16",
@@ -19000,6 +18995,19 @@
       "ignoradas": 4,
       "adiadas": 1,
       "stale": 0,
+      "aguardando_curadoria": 156,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-12T04:02:25-03:00",
+      "dia": "2026-12-12",
+      "mudancas_novas": 33,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 1,
       "aguardando_curadoria": 156,
       "run_id": null,
       "bootstrap": false

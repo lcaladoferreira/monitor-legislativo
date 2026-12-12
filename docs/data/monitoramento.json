@@ -1,13 +1,1209 @@
 {
-  "gerado_em": "2026-12-11",
+  "gerado_em": "2026-12-12",
   "execucoes": [
+    {
+      "id": "run_2026_12_12_0357",
+      "data_hora": "2026-12-12T03:57:18-03:00",
+      "fim": "2026-12-12T04:02:24-03:00",
+      "ts": "2026-12-12T06:57:18+00:00",
+      "ts_fim": "2026-12-12T07:02:24+00:00",
+      "idade_horas": 0.0,
+      "tipo": "atualizacao",
+      "status": "parcial",
+      "duracao_segundos": 306,
+      "orcamento_segundos": 1500,
+      "verificadas": 189,
+      "monitoradas": 187,
+      "pendentes": 0,
+      "atualizadas": 0,
+      "novas": 0,
+      "mudancas": 0,
+      "eventos": 0,
+      "cobertura_pct": 100.0,
+      "erros": 0,
+      "chamadas_http": 641,
+      "cache_http": 64,
+      "falhas_http": 0,
+      "tempo_rede_s": 507.38,
+      "por_endpoint": {
+        "camara:deputados/{id}": {
+          "chamadas": 43,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 23.11
+        },
+        "camara:eventos": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.93
+        },
+        "camara:proposicoes": {
+          "chamadas": 17,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 23.79
+        },
+        "camara:proposicoes/{id}": {
+          "chamadas": 170,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 117.73
+        },
+        "camara:proposicoes/{id}/tramitacoes": {
+          "chamadas": 157,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 104.5
+        },
+        "camara:proposicoes/{id}/votacoes": {
+          "chamadas": 157,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 121.15
+        },
+        "senado:138790": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.97
+        },
+        "senado:139586": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.97
+        },
+        "senado:147434": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.98
+        },
+        "senado:157233": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.41
+        },
+        "senado:158816": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.05
+        },
+        "senado:164831": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.99
+        },
+        "senado:172683": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.98
+        },
+        "senado:172783": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.97
+        },
+        "senado:172838": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.96
+        },
+        "senado:172856": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.1
+        },
+        "senado:172900": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.96
+        },
+        "senado:172910": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.98
+        },
+        "senado:172996": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.42
+        },
+        "senado:173016": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.25
+        },
+        "senado:173045": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.98
+        },
+        "senado:173133": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.97
+        },
+        "senado:173258": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.97
+        },
+        "senado:173322": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.07
+        },
+        "senado:173474": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 2.13
+        },
+        "senado:173567": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.41
+        },
+        "senado:173616": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.67
+        },
+        "senado:174154": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.26
+        },
+        "senado:174212": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.14
+        },
+        "senado:174481": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.29
+        },
+        "senado:174521": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.25
+        },
+        "senado:174866": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.2
+        },
+        "senado:174922": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.38
+        },
+        "senado:174923": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.97
+        },
+        "senado:175362": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.97
+        },
+        "senado:176161": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.99
+        },
+        "senado:176384": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.05
+        },
+        "senado:176454": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.98
+        },
+        "senado:movimentacoes/138790": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 2.05
+        },
+        "senado:movimentacoes/139586": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 2.04
+        },
+        "senado:movimentacoes/147434": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 2.36
+        },
+        "senado:movimentacoes/157233": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 2.0
+        },
+        "senado:movimentacoes/158816": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 2.37
+        },
+        "senado:movimentacoes/164831": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.31
+        },
+        "senado:movimentacoes/172683": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.03
+        },
+        "senado:movimentacoes/172783": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.1
+        },
+        "senado:movimentacoes/172838": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.96
+        },
+        "senado:movimentacoes/172856": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.12
+        },
+        "senado:movimentacoes/172900": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.96
+        },
+        "senado:movimentacoes/172910": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.27
+        },
+        "senado:movimentacoes/172996": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.37
+        },
+        "senado:movimentacoes/173016": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.3
+        },
+        "senado:movimentacoes/173045": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.06
+        },
+        "senado:movimentacoes/173133": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.2
+        },
+        "senado:movimentacoes/173258": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.74
+        },
+        "senado:movimentacoes/173322": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.77
+        },
+        "senado:movimentacoes/173474": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.21
+        },
+        "senado:movimentacoes/173567": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.15
+        },
+        "senado:movimentacoes/173616": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.31
+        },
+        "senado:movimentacoes/174154": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.97
+        },
+        "senado:movimentacoes/174212": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.64
+        },
+        "senado:movimentacoes/174481": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.18
+        },
+        "senado:movimentacoes/174521": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.35
+        },
+        "senado:movimentacoes/174866": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.27
+        },
+        "senado:movimentacoes/174922": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.06
+        },
+        "senado:movimentacoes/174923": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.32
+        },
+        "senado:movimentacoes/175362": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.09
+        },
+        "senado:movimentacoes/176161": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.3
+        },
+        "senado:movimentacoes/176384": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.53
+        },
+        "senado:movimentacoes/176454": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.02
+        },
+        "senado:pesquisa/lista": {
+          "chamadas": 3,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 3.2
+        },
+        "senado:relatorias/139586": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.98
+        },
+        "senado:relatorias/147434": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.97
+        },
+        "senado:relatorias/157233": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.98
+        },
+        "senado:relatorias/158816": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.29
+        },
+        "senado:relatorias/164831": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.2
+        },
+        "senado:relatorias/172783": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.98
+        },
+        "senado:relatorias/172838": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.95
+        },
+        "senado:relatorias/172856": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.98
+        },
+        "senado:relatorias/172900": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.26
+        },
+        "senado:relatorias/172910": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.98
+        },
+        "senado:relatorias/173016": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.6
+        },
+        "senado:relatorias/173045": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.97
+        },
+        "senado:relatorias/173133": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.98
+        },
+        "senado:relatorias/173258": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.98
+        },
+        "senado:relatorias/173322": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.98
+        },
+        "senado:relatorias/173474": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.99
+        },
+        "senado:relatorias/173567": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.99
+        },
+        "senado:relatorias/173616": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.14
+        },
+        "senado:relatorias/174154": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.26
+        },
+        "senado:relatorias/174212": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.99
+        },
+        "senado:relatorias/174481": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.97
+        },
+        "senado:relatorias/174521": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.96
+        },
+        "senado:relatorias/174866": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.18
+        },
+        "senado:relatorias/174922": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.98
+        },
+        "senado:relatorias/174923": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.06
+        },
+        "senado:relatorias/175362": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.99
+        },
+        "senado:relatorias/176161": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.01
+        },
+        "senado:relatorias/176384": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 1.29
+        },
+        "senado:relatorias/176454": {
+          "chamadas": 1,
+          "falhas": 0,
+          "consultas_incompletas": 0,
+          "tempo_total": 0.97
+        }
+      },
+      "fases_segundos": {
+        "agenda_eventos": 2.2,
+        "atualizacao_proposicoes": 144.3,
+        "descoberta_camara": 10.9,
+        "descoberta_senado": 4.1,
+        "fontes_multiorgao": 143.8
+      },
+      "snapshot": {
+        "proposicoes_total": 187,
+        "por_situacao": {
+          "aprovada_lei": 2,
+          "arquivada": 9,
+          "em_tramitacao": 176
+        },
+        "normas_total": 15,
+        "eventos_total": 22,
+        "mudancas_registradas": 800
+      },
+      "fontes": 8,
+      "engine": {
+        "orcamento_segundos": 1500,
+        "max_novas": 25,
+        "workers": 5,
+        "http_concorrencia": 4
+      },
+      "status_global": "PARCIAL",
+      "fontes_monitoradas": {
+        "anpd": {
+          "nome": "ANPD — Autoridade Nacional de Proteção de Dados",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-12T03:57:19-03:00",
+          "ultima_execucao_ok": "2026-12-12T03:59:42-03:00",
+          "itens_consultados": 346,
+          "itens_relevantes": 103,
+          "itens_descartados": 138,
+          "itens_duplicados": 105,
+          "revisao_pendente": 33,
+          "novidades": 0,
+          "erros": 0,
+          "duracao_segundos": 11.4,
+          "endpoints": [
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "notícias recentes",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 35
+            },
+            {
+              "canal": "notícias por tema",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 104,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 28
+            },
+            {
+              "canal": "regulação e normas",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 33,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "consultas públicas",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 47,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 20
+            },
+            {
+              "canal": "tomada de subsídios",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 20
+            },
+            {
+              "canal": "atos normativos (arquivos)",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "fiscalização (pasta oficial)",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 12,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "agenda regulatória (pasta oficial)",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 0,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            }
+          ],
+          "canais_ok": [
+            "notícias recentes",
+            "notícias por tema",
+            "regulação e normas",
+            "consultas públicas",
+            "tomada de subsídios",
+            "atos normativos (arquivos)",
+            "fiscalização (pasta oficial)",
+            "agenda regulatória (pasta oficial)"
+          ],
+          "canais_falhos": [],
+          "canais_falhos_obrigatorios": [],
+          "canais_opcionais_falhos": [],
+          "erro_detalhe": null,
+          "atos_registrados": 181,
+          "atos_descartados_por_retencao": 0
+        },
+        "camara": {
+          "nome": "Câmara dos Deputados — API de Dados Abertos v2",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-12T03:57:18-03:00",
+          "ultima_execucao_ok": "2026-12-12T03:57:18-03:00",
+          "itens_consultados": 162,
+          "novidades": 0,
+          "erros": 0,
+          "chamadas_http": 545,
+          "falhas_http": 0,
+          "consultas_incompletas": 0,
+          "endpoints": [
+            "https://dadosabertos.camara.leg.br/api/v2"
+          ],
+          "canais_ok": [
+            "camara:deputados/{id}",
+            "camara:eventos",
+            "camara:proposicoes",
+            "camara:proposicoes/{id}",
+            "camara:proposicoes/{id}/tramitacoes",
+            "camara:proposicoes/{id}/votacoes"
+          ],
+          "canais_falhos": [],
+          "erro_detalhe": null
+        },
+        "cnj": {
+          "nome": "CNJ — Conselho Nacional de Justiça",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-12T03:57:31-03:00",
+          "ultima_execucao_ok": "2026-12-12T03:59:42-03:00",
+          "itens_consultados": 130,
+          "itens_relevantes": 12,
+          "itens_descartados": 118,
+          "itens_duplicados": 0,
+          "revisao_pendente": 5,
+          "novidades": 0,
+          "erros": 0,
+          "duracao_segundos": 4.8,
+          "endpoints": [
+            "https://atos.cnj.jus.br/api/atos",
+            "https://atos.cnj.jus.br/api/atos",
+            "https://atos.cnj.jus.br/api/atos",
+            "https://www.cnj.jus.br/wp-json/wp/v2/posts",
+            "https://www.cnj.jus.br/wp-json/wp/v2/posts"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "atos normativos recentes",
+              "url": "https://atos.cnj.jus.br/api/atos",
+              "itens_brutos": 10,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 1
+            },
+            {
+              "canal": "atos normativos recentes (página 2)",
+              "url": "https://atos.cnj.jus.br/api/atos",
+              "itens_brutos": 10,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "atos normativos recentes (página 3)",
+              "url": "https://atos.cnj.jus.br/api/atos",
+              "itens_brutos": 10,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 1
+            },
+            {
+              "canal": "notícias oficiais",
+              "url": "https://www.cnj.jus.br/wp-json/wp/v2/posts",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 2
+            },
+            {
+              "canal": "notícias oficiais (página 2)",
+              "url": "https://www.cnj.jus.br/wp-json/wp/v2/posts",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 8
+            }
+          ],
+          "canais_ok": [
+            "atos normativos recentes",
+            "atos normativos recentes (página 2)",
+            "atos normativos recentes (página 3)",
+            "notícias oficiais",
+            "notícias oficiais (página 2)"
+          ],
+          "canais_falhos": [],
+          "canais_falhos_obrigatorios": [],
+          "canais_opcionais_falhos": [],
+          "erro_detalhe": null,
+          "atos_registrados": 80,
+          "atos_descartados_por_retencao": 0
+        },
+        "dou": {
+          "nome": "DOU — Diário Oficial da União (Imprensa Nacional)",
+          "status": "falha",
+          "ultima_tentativa": "2026-12-12T03:57:46-03:00",
+          "ultima_execucao_ok": "2026-11-25T19:32:24-03:00",
+          "itens_consultados": 0,
+          "itens_relevantes": 0,
+          "itens_descartados": 0,
+          "itens_duplicados": 0,
+          "revisao_pendente": 0,
+          "novidades": 0,
+          "erros": 2,
+          "duracao_segundos": 1.6,
+          "endpoints": [
+            "https://www.in.gov.br/consulta/-/buscar/dou"
+          ],
+          "canais_detalhe": [],
+          "canais_ok": [],
+          "canais_falhos": [
+            "busca por tema (7 dias)"
+          ],
+          "canais_falhos_obrigatorios": [
+            "busca por tema (7 dias)"
+          ],
+          "canais_opcionais_falhos": [],
+          "erro_detalhe": "busca por tema (7 dias): busca do DOU sem bloco de resultados (layout mudou?): https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=05-12-2026&publishTo=12-12-2026; nenhum canal respondeu — busca por tema (7 dias): busca do DOU sem bloco de resultados (layout mudou?): https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=05-12-2026&publishTo=12-12-2026",
+          "atos_registrados": 1053,
+          "atos_descartados_por_retencao": 0
+        },
+        "mcti": {
+          "nome": "MCTI — Ministério da Ciência, Tecnologia e Inovação",
+          "status": "parcial",
+          "ultima_tentativa": "2026-12-12T03:58:06-03:00",
+          "ultima_execucao_ok": "2026-11-24T23:27:05-03:00",
+          "itens_consultados": 58,
+          "itens_relevantes": 17,
+          "itens_descartados": 31,
+          "itens_duplicados": 10,
+          "revisao_pendente": 11,
+          "novidades": 0,
+          "erros": 3,
+          "duracao_segundos": 96.0,
+          "endpoints": [
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias",
+            "https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/Ementario/"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "notícias institucionais",
+              "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias",
+              "itens_brutos": 58,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 17
+            }
+          ],
+          "canais_ok": [
+            "notícias institucionais"
+          ],
+          "canais_falhos": [
+            "atos do MCTI por tema (DOU)",
+            "portarias e atos publicados (Ementário oficial)",
+            "planos, programas e políticas"
+          ],
+          "canais_falhos_obrigatorios": [
+            "atos do MCTI por tema (DOU)"
+          ],
+          "canais_opcionais_falhos": [
+            "portarias e atos publicados (Ementário oficial)",
+            "planos, programas e políticas"
+          ],
+          "erro_detalhe": "atos do MCTI por tema (DOU): busca do DOU sem bloco de resultados (layout mudou?): https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=12-11-2026&publishTo=12-12-2026&orgPrin=Minist%C3%A9rio%20da%20Ci%C3%AAncia%2C%20Tecnologia%20e%20Inova%C3%A7%C3%A3o; portarias e atos publicados (Ementário oficial): índice do Ementário indisponível: TimeoutError: The read operation timed out; tempo esgotado antes do canal 'planos, programas e políticas'",
+          "atos_registrados": 120,
+          "atos_descartados_por_retencao": 0
+        },
+        "planalto": {
+          "nome": "Planalto — Presidência da República",
+          "status": "parcial",
+          "ultima_tentativa": "2026-12-12T03:57:49-03:00",
+          "ultima_execucao_ok": "2026-11-24T23:26:48-03:00",
+          "itens_consultados": 66,
+          "itens_relevantes": 8,
+          "itens_descartados": 58,
+          "itens_duplicados": 0,
+          "revisao_pendente": 6,
+          "novidades": 0,
+          "erros": 2,
+          "duracao_segundos": 17.1,
+          "endpoints": [
+            "https://legis.senado.leg.br/dadosabertos/legislacao/lista.json",
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS",
+            "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "atos publicados no DOU (acervo oficial do Senado)",
+              "url": "https://legis.senado.leg.br/dadosabertos/legislacao/lista.json",
+              "itens_brutos": 6,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 6
+            },
+            {
+              "canal": "notícias do Planalto (RSS oficial)",
+              "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS",
+              "itens_brutos": 30,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 2
+            },
+            {
+              "canal": "notícias do Planalto (página oficial)",
+              "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias",
+              "itens_brutos": 30,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            }
+          ],
+          "canais_ok": [
+            "atos publicados no DOU (acervo oficial do Senado)",
+            "notícias do Planalto (RSS oficial)",
+            "notícias do Planalto (página oficial)"
+          ],
+          "canais_falhos": [
+            "atos do Poder Legislativo (leis, vetos)",
+            "atos da Presidência (decretos, MPs)"
+          ],
+          "canais_falhos_obrigatorios": [
+            "atos do Poder Legislativo (leis, vetos)",
+            "atos da Presidência (decretos, MPs)"
+          ],
+          "canais_opcionais_falhos": [],
+          "erro_detalhe": "atos do Poder Legislativo (leis, vetos): busca do DOU sem bloco de resultados (layout mudou?): https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=13-09-2026&publishTo=12-12-2026&orgPrin=Atos%20do%20Poder%20Legislativo; atos da Presidência (decretos, MPs): busca do DOU sem bloco de resultados (layout mudou?): https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=13-09-2026&publishTo=12-12-2026&orgPrin=Presid%C3%AAncia%20da%20Rep%C3%BAblica",
+          "atos_registrados": 21,
+          "atos_descartados_por_retencao": 0
+        },
+        "senado": {
+          "nome": "Senado Federal — API de Dados Abertos v7",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-12T03:57:18-03:00",
+          "ultima_execucao_ok": "2026-12-12T03:57:18-03:00",
+          "itens_consultados": 27,
+          "novidades": 0,
+          "erros": 0,
+          "chamadas_http": 96,
+          "falhas_http": 0,
+          "consultas_incompletas": 0,
+          "endpoints": [
+            "https://legis.senado.leg.br/dadosabertos"
+          ],
+          "canais_ok": [
+            "senado:138790",
+            "senado:139586",
+            "senado:147434",
+            "senado:157233",
+            "senado:158816",
+            "senado:164831",
+            "senado:172683",
+            "senado:172783",
+            "senado:172838",
+            "senado:172856",
+            "senado:172900",
+            "senado:172910",
+            "senado:172996",
+            "senado:173016",
+            "senado:173045",
+            "senado:173133",
+            "senado:173258",
+            "senado:173322",
+            "senado:173474",
+            "senado:173567",
+            "senado:173616",
+            "senado:174154",
+            "senado:174212",
+            "senado:174481",
+            "senado:174521",
+            "senado:174866",
+            "senado:174922",
+            "senado:174923",
+            "senado:175362",
+            "senado:176161",
+            "senado:176384",
+            "senado:176454",
+            "senado:movimentacoes/138790",
+            "senado:movimentacoes/139586",
+            "senado:movimentacoes/147434",
+            "senado:movimentacoes/157233",
+            "senado:movimentacoes/158816",
+            "senado:movimentacoes/164831",
+            "senado:movimentacoes/172683",
+            "senado:movimentacoes/172783",
+            "senado:movimentacoes/172838",
+            "senado:movimentacoes/172856",
+            "senado:movimentacoes/172900",
+            "senado:movimentacoes/172910",
+            "senado:movimentacoes/172996",
+            "senado:movimentacoes/173016",
+            "senado:movimentacoes/173045",
+            "senado:movimentacoes/173133",
+            "senado:movimentacoes/173258",
+            "senado:movimentacoes/173322",
+            "senado:movimentacoes/173474",
+            "senado:movimentacoes/173567",
+            "senado:movimentacoes/173616",
+            "senado:movimentacoes/174154",
+            "senado:movimentacoes/174212",
+            "senado:movimentacoes/174481",
+            "senado:movimentacoes/174521",
+            "senado:movimentacoes/174866",
+            "senado:movimentacoes/174922",
+            "senado:movimentacoes/174923",
+            "senado:movimentacoes/175362",
+            "senado:movimentacoes/176161",
+            "senado:movimentacoes/176384",
+            "senado:movimentacoes/176454",
+            "senado:pesquisa/lista",
+            "senado:relatorias/139586",
+            "senado:relatorias/147434",
+            "senado:relatorias/157233",
+            "senado:relatorias/158816",
+            "senado:relatorias/164831",
+            "senado:relatorias/172783",
+            "senado:relatorias/172838",
+            "senado:relatorias/172856",
+            "senado:relatorias/172900",
+            "senado:relatorias/172910",
+            "senado:relatorias/173016",
+            "senado:relatorias/173045",
+            "senado:relatorias/173133",
+            "senado:relatorias/173258",
+            "senado:relatorias/173322",
+            "senado:relatorias/173474",
+            "senado:relatorias/173567",
+            "senado:relatorias/173616",
+            "senado:relatorias/174154",
+            "senado:relatorias/174212",
+            "senado:relatorias/174481",
+            "senado:relatorias/174521",
+            "senado:relatorias/174866",
+            "senado:relatorias/174922",
+            "senado:relatorias/174923",
+            "senado:relatorias/175362",
+            "senado:relatorias/176161",
+            "senado:relatorias/176384",
+            "senado:relatorias/176454"
+          ],
+          "canais_falhos": [],
+          "erro_detalhe": null
+        },
+        "tse": {
+          "nome": "TSE — Tribunal Superior Eleitoral",
+          "status": "falha",
+          "ultima_tentativa": "2026-12-12T03:57:36-03:00",
+          "ultima_execucao_ok": "2026-11-25T19:32:14-03:00",
+          "itens_consultados": 0,
+          "itens_relevantes": 0,
+          "itens_descartados": 0,
+          "itens_duplicados": 0,
+          "revisao_pendente": 0,
+          "novidades": 0,
+          "erros": 9,
+          "duracao_segundos": 6.2,
+          "endpoints": [
+            "https://www.tse.jus.br/",
+            "https://www.tse.jus.br/++api++/@search",
+            "https://www.tse.jus.br/++api++/@search",
+            "https://www.tse.jus.br/rss",
+            "https://www.tse.jus.br/legislacao/compilada/res/",
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.tse.jus.br/++api++/@search"
+          ],
+          "canais_detalhe": [],
+          "canais_ok": [],
+          "canais_falhos": [
+            "atos recentes no Diário da Justiça Eletrônico do TSE",
+            "atos normativos (portal oficial)",
+            "notícias oficiais (portal oficial)",
+            "notícias oficiais (RSS do TSE)",
+            "resoluções compiladas (portal oficial)",
+            "resoluções do TSE (DOU, órgão/subórgão)",
+            "atos do TSE por tema (DOU)",
+            "atos e notícias por tema (portal oficial)"
+          ],
+          "canais_falhos_obrigatorios": [
+            "resoluções do TSE (DOU, órgão/subórgão)",
+            "atos do TSE por tema (DOU)"
+          ],
+          "canais_opcionais_falhos": [
+            "atos recentes no Diário da Justiça Eletrônico do TSE",
+            "atos normativos (portal oficial)",
+            "notícias oficiais (portal oficial)",
+            "notícias oficiais (RSS do TSE)",
+            "resoluções compiladas (portal oficial)",
+            "atos e notícias por tema (portal oficial)"
+          ],
+          "erro_detalhe": "atos recentes no Diário da Justiça Eletrônico do TSE: índice do DJE indisponível: HTTP 403; atos normativos (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Flegislacao; notícias oficiais (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=Noticia; notícias oficiais (RSS do TSE): RSS indisponível: https://www.tse.jus.br/rss (HTTP 403)",
+          "atos_registrados": 2,
+          "atos_descartados_por_retencao": 0
+        }
+      },
+      "fontes_falha": [
+        "dou",
+        "tse"
+      ],
+      "fontes_parciais": [
+        "mcti",
+        "planalto"
+      ],
+      "http_fontes": {
+        "chamadas": 48,
+        "falhas": 9,
+        "cache": 0,
+        "tempo_total": 132.54,
+        "por_orgao": {
+          "anpd": {
+            "chamadas": 17,
+            "falhas": 0,
+            "tempo_total": 11.42
+          },
+          "cnj": {
+            "chamadas": 5,
+            "falhas": 0,
+            "tempo_total": 4.8
+          },
+          "tse": {
+            "chamadas": 8,
+            "falhas": 6,
+            "tempo_total": 6.16
+          },
+          "dou": {
+            "chamadas": 1,
+            "falhas": 0,
+            "tempo_total": 1.63
+          },
+          "planalto": {
+            "chamadas": 11,
+            "falhas": 0,
+            "tempo_total": 17.03
+          },
+          "mcti": {
+            "chamadas": 6,
+            "falhas": 3,
+            "tempo_total": 91.5
+          }
+        }
+      },
+      "mudancas_multiorgao": 4
+    },
     {
       "id": "run_2026_12_11_2201",
       "data_hora": "2026-12-11T22:01:53-03:00",
       "fim": "2026-12-11T22:05:23-03:00",
       "ts": "2026-12-12T01:01:53+00:00",
       "ts_fim": "2026-12-12T01:05:23+00:00",
-      "idade_horas": 0.0,
+      "idade_horas": 6.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 209,
@@ -1215,7 +2411,7 @@
       "fim": "2026-12-11T17:54:01-03:00",
       "ts": "2026-12-11T20:50:18+00:00",
       "ts_fim": "2026-12-11T20:54:01+00:00",
-      "idade_horas": 4.2,
+      "idade_horas": 10.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 223,
@@ -2423,7 +3619,7 @@
       "fim": "2026-12-11T00:29:21-03:00",
       "ts": "2026-12-11T03:24:48+00:00",
       "ts_fim": "2026-12-11T03:29:21+00:00",
-      "idade_horas": 21.6,
+      "idade_horas": 27.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 272,
@@ -3631,7 +4827,7 @@
       "fim": "2026-12-10T06:38:00-03:00",
       "ts": "2026-12-10T09:33:49+00:00",
       "ts_fim": "2026-12-10T09:38:00+00:00",
-      "idade_horas": 39.5,
+      "idade_horas": 45.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 251,
@@ -4839,7 +6035,7 @@
       "fim": "2026-12-09T17:58:56-03:00",
       "ts": "2026-12-09T20:54:45+00:00",
       "ts_fim": "2026-12-09T20:58:56+00:00",
-      "idade_horas": 52.1,
+      "idade_horas": 58.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 251,
@@ -6054,7 +7250,7 @@
       "fim": "2026-12-09T02:46:09-03:00",
       "ts": "2026-12-09T05:42:07+00:00",
       "ts_fim": "2026-12-09T05:46:09+00:00",
-      "idade_horas": 67.3,
+      "idade_horas": 73.3,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 242,
@@ -7262,7 +8458,7 @@
       "fim": "2026-12-08T17:28:40-03:00",
       "ts": "2026-12-08T20:24:24+00:00",
       "ts_fim": "2026-12-08T20:28:40+00:00",
-      "idade_horas": 76.6,
+      "idade_horas": 82.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 255,
@@ -8470,7 +9666,7 @@
       "fim": "2026-12-08T10:34:36-03:00",
       "ts": "2026-12-08T13:31:05+00:00",
       "ts_fim": "2026-12-08T13:34:36+00:00",
-      "idade_horas": 83.5,
+      "idade_horas": 89.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 210,
@@ -9678,7 +10874,7 @@
       "fim": "2026-12-08T10:30:20-03:00",
       "ts": "2026-12-08T13:24:54+00:00",
       "ts_fim": "2026-12-08T13:30:20+00:00",
-      "idade_horas": 83.6,
+      "idade_horas": 89.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 326,
@@ -10888,7 +12084,7 @@
       "fim": "2026-12-08T06:55:07-03:00",
       "ts": "2026-12-08T09:49:35+00:00",
       "ts_fim": "2026-12-08T09:55:07+00:00",
-      "idade_horas": 87.2,
+      "idade_horas": 93.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 331,
@@ -11908,7 +13104,7 @@
       "fim": "2026-12-08T04:44:46-03:00",
       "ts": "2026-12-08T07:40:49+00:00",
       "ts_fim": "2026-12-08T07:44:46+00:00",
-      "idade_horas": 89.3,
+      "idade_horas": 95.3,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 236,
@@ -12911,7 +14107,7 @@
       "fim": "2026-12-07T21:34:21-03:00",
       "ts": "2026-12-08T00:29:21+00:00",
       "ts_fim": "2026-12-08T00:34:21+00:00",
-      "idade_horas": 96.5,
+      "idade_horas": 102.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 299,
@@ -13914,7 +15110,7 @@
       "fim": "2026-12-07T18:57:03-03:00",
       "ts": "2026-12-07T21:51:47+00:00",
       "ts_fim": "2026-12-07T21:57:03+00:00",
-      "idade_horas": 99.1,
+      "idade_horas": 105.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 315,
@@ -14900,7 +16096,7 @@
       "fim": "2026-12-07T05:08:32-03:00",
       "ts": "2026-12-07T08:05:32+00:00",
       "ts_fim": "2026-12-07T08:08:32+00:00",
-      "idade_horas": 112.9,
+      "idade_horas": 118.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 179,
@@ -15886,7 +17082,7 @@
       "fim": "2026-12-06T20:23:08-03:00",
       "ts": "2026-12-06T23:20:32+00:00",
       "ts_fim": "2026-12-06T23:23:08+00:00",
-      "idade_horas": 121.7,
+      "idade_horas": 127.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 156,
@@ -16870,7 +18066,7 @@
       "fim": "2026-12-06T19:26:21-03:00",
       "ts": "2026-12-06T22:23:04+00:00",
       "ts_fim": "2026-12-06T22:26:21+00:00",
-      "idade_horas": 122.7,
+      "idade_horas": 128.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 197,
@@ -17856,7 +19052,7 @@
       "fim": "2026-12-06T14:11:56-03:00",
       "ts": "2026-12-06T17:06:42+00:00",
       "ts_fim": "2026-12-06T17:11:56+00:00",
-      "idade_horas": 127.9,
+      "idade_horas": 133.8,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 314,
@@ -18842,7 +20038,7 @@
       "fim": "2026-12-06T04:33:34-03:00",
       "ts": "2026-12-06T07:29:23+00:00",
       "ts_fim": "2026-12-06T07:33:34+00:00",
-      "idade_horas": 137.5,
+      "idade_horas": 143.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 251,
@@ -19828,7 +21024,7 @@
       "fim": "2026-12-05T21:04:22-03:00",
       "ts": "2026-12-06T00:01:26+00:00",
       "ts_fim": "2026-12-06T00:04:22+00:00",
-      "idade_horas": 145.0,
+      "idade_horas": 151.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 175,
@@ -20814,7 +22010,7 @@
       "fim": "2026-12-05T15:00:57-03:00",
       "ts": "2026-12-05T17:57:14+00:00",
       "ts_fim": "2026-12-05T18:00:57+00:00",
-      "idade_horas": 151.1,
+      "idade_horas": 157.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 222,
@@ -21803,7 +22999,7 @@
       "fim": "2026-12-05T06:04:34-03:00",
       "ts": "2026-12-05T09:01:15+00:00",
       "ts_fim": "2026-12-05T09:04:34+00:00",
-      "idade_horas": 160.0,
+      "idade_horas": 166.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 199,
@@ -22787,7 +23983,7 @@
       "fim": "2026-12-04T21:59:12-03:00",
       "ts": "2026-12-05T00:56:02+00:00",
       "ts_fim": "2026-12-05T00:59:12+00:00",
-      "idade_horas": 168.1,
+      "idade_horas": 174.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 190,
@@ -23773,7 +24969,7 @@
       "fim": "2026-12-04T14:59:18-03:00",
       "ts": "2026-12-04T17:56:17+00:00",
       "ts_fim": "2026-12-04T17:59:18+00:00",
-      "idade_horas": 175.1,
+      "idade_horas": 181.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 181,
@@ -24765,7 +25961,7 @@
       "fim": "2026-12-04T05:40:57-03:00",
       "ts": "2026-12-04T08:35:31+00:00",
       "ts_fim": "2026-12-04T08:40:57+00:00",
-      "idade_horas": 184.4,
+      "idade_horas": 190.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 326,
@@ -25754,7 +26950,7 @@
       "fim": "2026-12-03T10:27:39-03:00",
       "ts": "2026-12-03T13:22:15+00:00",
       "ts_fim": "2026-12-03T13:27:39+00:00",
-      "idade_horas": 203.6,
+      "idade_horas": 209.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 324,
@@ -26746,7 +27942,7 @@
       "fim": "2026-12-02T07:53:24-03:00",
       "ts": "2026-12-02T10:49:58+00:00",
       "ts_fim": "2026-12-02T10:53:24+00:00",
-      "idade_horas": 230.2,
+      "idade_horas": 236.2,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 206,
@@ -27732,7 +28928,7 @@
       "fim": "2026-12-01T08:54:31-03:00",
       "ts": "2026-12-01T11:47:17+00:00",
       "ts_fim": "2026-12-01T11:54:31+00:00",
-      "idade_horas": 253.2,
+      "idade_horas": 259.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 433,
@@ -28649,7 +29845,7 @@
       "fim": "2026-11-30T19:40:26-03:00",
       "ts": "2026-11-30T22:31:38+00:00",
       "ts_fim": "2026-11-30T22:40:26+00:00",
-      "idade_horas": 266.4,
+      "idade_horas": 272.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 527,
@@ -29578,7 +30774,7 @@
       "fim": "2026-11-30T05:27:29-03:00",
       "ts": "2026-11-30T08:19:54+00:00",
       "ts_fim": "2026-11-30T08:27:29+00:00",
-      "idade_horas": 280.6,
+      "idade_horas": 286.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 454,
@@ -30494,7 +31690,7 @@
       "fim": "2026-11-29T21:18:59-03:00",
       "ts": "2026-11-30T00:12:21+00:00",
       "ts_fim": "2026-11-30T00:18:59+00:00",
-      "idade_horas": 288.8,
+      "idade_horas": 294.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 398,
@@ -31408,7 +32604,7 @@
       "fim": "2026-11-29T14:55:48-03:00",
       "ts": "2026-11-29T17:49:22+00:00",
       "ts_fim": "2026-11-29T17:55:48+00:00",
-      "idade_horas": 295.2,
+      "idade_horas": 301.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 386,
@@ -32322,7 +33518,7 @@
       "fim": "2026-11-29T05:51:36-03:00",
       "ts": "2026-11-29T08:45:03+00:00",
       "ts_fim": "2026-11-29T08:51:36+00:00",
-      "idade_horas": 304.2,
+      "idade_horas": 310.2,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 392,
@@ -33239,7 +34435,7 @@
       "fim": "2026-11-28T21:45:09-03:00",
       "ts": "2026-11-29T00:37:11+00:00",
       "ts_fim": "2026-11-29T00:45:09+00:00",
-      "idade_horas": 312.3,
+      "idade_horas": 318.3,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 477,
@@ -34155,7 +35351,7 @@
       "fim": "2026-11-28T16:02:14-03:00",
       "ts": "2026-11-28T18:55:57+00:00",
       "ts_fim": "2026-11-28T19:02:14+00:00",
-      "idade_horas": 318.1,
+      "idade_horas": 324.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 376,
@@ -35069,7 +36265,7 @@
       "fim": "2026-11-28T07:31:09-03:00",
       "ts": "2026-11-28T10:24:56+00:00",
       "ts_fim": "2026-11-28T10:31:09+00:00",
-      "idade_horas": 326.6,
+      "idade_horas": 332.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 373,
@@ -35986,7 +37182,7 @@
       "fim": "2026-11-27T23:04:46-03:00",
       "ts": "2026-11-28T01:58:22+00:00",
       "ts_fim": "2026-11-28T02:04:46+00:00",
-      "idade_horas": 335.0,
+      "idade_horas": 341.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 383,
@@ -36903,7 +38099,7 @@
       "fim": "2026-11-27T16:06:58-03:00",
       "ts": "2026-11-27T18:57:33+00:00",
       "ts_fim": "2026-11-27T19:06:58+00:00",
-      "idade_horas": 342.0,
+      "idade_horas": 347.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 565,
@@ -37817,7 +39013,7 @@
       "fim": "2026-11-27T05:36:50-03:00",
       "ts": "2026-11-27T08:28:48+00:00",
       "ts_fim": "2026-11-27T08:36:50+00:00",
-      "idade_horas": 352.5,
+      "idade_horas": 358.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 482,
@@ -38729,7 +39925,7 @@
       "fim": "2026-11-26T20:59:25-03:00",
       "ts": "2026-11-26T23:51:23+00:00",
       "ts_fim": "2026-11-26T23:59:25+00:00",
-      "idade_horas": 361.1,
+      "idade_horas": 367.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 481,
@@ -39644,7 +40840,7 @@
       "fim": "2026-11-26T12:21:24-03:00",
       "ts": "2026-11-26T15:13:27+00:00",
       "ts_fim": "2026-11-26T15:21:24+00:00",
-      "idade_horas": 369.7,
+      "idade_horas": 375.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 477,
@@ -40564,7 +41760,7 @@
       "fim": "2026-11-26T02:09:26-03:00",
       "ts": "2026-11-26T05:01:35+00:00",
       "ts_fim": "2026-11-26T05:09:26+00:00",
-      "idade_horas": 379.9,
+      "idade_horas": 385.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 470,
@@ -41485,7 +42681,7 @@
       "fim": "2026-11-25T19:37:34-03:00",
       "ts": "2026-11-25T22:30:59+00:00",
       "ts_fim": "2026-11-25T22:37:34+00:00",
-      "idade_horas": 386.5,
+      "idade_horas": 392.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 395,
@@ -42453,7 +43649,7 @@
       "fim": "2026-11-25T10:00:45-03:00",
       "ts": "2026-11-25T12:52:42+00:00",
       "ts_fim": "2026-11-25T13:00:45+00:00",
-      "idade_horas": 396.1,
+      "idade_horas": 402.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 482,
@@ -43369,7 +44565,7 @@
       "fim": "2026-11-24T23:29:32-03:00",
       "ts": "2026-11-25T02:26:10+00:00",
       "ts_fim": "2026-11-25T02:29:32+00:00",
-      "idade_horas": 406.6,
+      "idade_horas": 412.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 201,
@@ -44400,7 +45596,7 @@
       "fim": "2026-11-24T14:49:53-03:00",
       "ts": "2026-11-24T17:42:05+00:00",
       "ts_fim": "2026-11-24T17:49:53+00:00",
-      "idade_horas": 415.3,
+      "idade_horas": 421.2,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 467,
@@ -45342,7 +46538,7 @@
       "fim": "2026-11-24T03:08:06-03:00",
       "ts": "2026-11-24T06:00:17+00:00",
       "ts_fim": "2026-11-24T06:08:06+00:00",
-      "idade_horas": 427.0,
+      "idade_horas": 432.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 468,
@@ -46316,7 +47512,7 @@
       "fim": "2026-11-23T18:29:25-03:00",
       "ts": "2026-11-23T21:21:43+00:00",
       "ts_fim": "2026-11-23T21:29:25+00:00",
-      "idade_horas": 435.6,
+      "idade_horas": 441.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 462,
@@ -47234,7 +48430,7 @@
       "fim": "2026-11-23T06:15:33-03:00",
       "ts": "2026-11-23T09:02:06+00:00",
       "ts_fim": "2026-11-23T09:15:33+00:00",
-      "idade_horas": 447.8,
+      "idade_horas": 453.8,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 807,
@@ -48139,7 +49335,7 @@
       "fim": "2026-11-22T21:59:59-03:00",
       "ts": "2026-11-23T00:51:31+00:00",
       "ts_fim": "2026-11-23T00:59:59+00:00",
-      "idade_horas": 456.1,
+      "idade_horas": 462.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 507,
@@ -49085,7 +50281,7 @@
       "fim": "2026-11-22T16:45:15-03:00",
       "ts": "2026-11-22T19:37:34+00:00",
       "ts_fim": "2026-11-22T19:45:15+00:00",
-      "idade_horas": 461.3,
+      "idade_horas": 467.3,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 461,
@@ -50051,7 +51247,7 @@
       "fim": "2026-11-22T08:29:22-03:00",
       "ts": "2026-11-22T11:22:06+00:00",
       "ts_fim": "2026-11-22T11:29:22+00:00",
-      "idade_horas": 469.6,
+      "idade_horas": 475.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 436,
@@ -51016,7 +52212,7 @@
       "fim": "2026-11-22T00:19:24-03:00",
       "ts": "2026-11-22T03:11:46+00:00",
       "ts_fim": "2026-11-22T03:19:24+00:00",
-      "idade_horas": 477.8,
+      "idade_horas": 483.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 457,
@@ -51943,7 +53139,7 @@
       "fim": "2026-11-21T20:21:34-03:00",
       "ts": "2026-11-21T23:14:19+00:00",
       "ts_fim": "2026-11-21T23:21:34+00:00",
-      "idade_horas": 481.7,
+      "idade_horas": 487.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 434,
@@ -52909,7 +54105,7 @@
       "fim": "2026-11-21T14:37:29-03:00",
       "ts": "2026-11-21T17:30:05+00:00",
       "ts_fim": "2026-11-21T17:37:29+00:00",
-      "idade_horas": 487.5,
+      "idade_horas": 493.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 444,
@@ -53875,7 +55071,7 @@
       "fim": "2026-11-21T06:56:47-03:00",
       "ts": "2026-11-21T09:48:46+00:00",
       "ts_fim": "2026-11-21T09:56:47+00:00",
-      "idade_horas": 495.1,
+      "idade_horas": 501.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 480,
@@ -54841,7 +56037,7 @@
       "fim": "2026-11-20T22:41:29-03:00",
       "ts": "2026-11-21T01:33:31+00:00",
       "ts_fim": "2026-11-21T01:41:29+00:00",
-      "idade_horas": 503.4,
+      "idade_horas": 509.3,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 477,
@@ -55799,7 +56995,7 @@
       "fim": "2026-11-20T17:22:47-03:00",
       "ts": "2026-11-20T20:15:39+00:00",
       "ts_fim": "2026-11-20T20:22:47+00:00",
-      "idade_horas": 508.7,
+      "idade_horas": 514.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 427,
@@ -56758,7 +57954,7 @@
       "fim": "2026-11-20T08:43:58-03:00",
       "ts": "2026-11-20T11:40:10+00:00",
       "ts_fim": "2026-11-20T11:43:58+00:00",
-      "idade_horas": 517.4,
+      "idade_horas": 523.3,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 227,
@@ -57786,7 +58982,7 @@
       "fim": "2026-11-20T00:17:36-03:00",
       "ts": "2026-11-20T03:13:19+00:00",
       "ts_fim": "2026-11-20T03:17:36+00:00",
-      "idade_horas": 525.8,
+      "idade_horas": 531.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 256,
@@ -58811,7 +60007,7 @@
       "fim": "2026-11-19T18:35:39-03:00",
       "ts": "2026-11-19T21:31:45+00:00",
       "ts_fim": "2026-11-19T21:35:39+00:00",
-      "idade_horas": 531.5,
+      "idade_horas": 537.4,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 234,
@@ -59844,7 +61040,7 @@
       "fim": "2026-11-19T10:08:19-03:00",
       "ts": "2026-11-19T13:03:26+00:00",
       "ts_fim": "2026-11-19T13:08:19+00:00",
-      "idade_horas": 540.0,
+      "idade_horas": 545.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 293,
@@ -60875,7 +62071,7 @@
       "fim": "2026-11-19T00:29:02-03:00",
       "ts": "2026-11-19T03:25:15+00:00",
       "ts_fim": "2026-11-19T03:29:02+00:00",
-      "idade_horas": 549.6,
+      "idade_horas": 555.6,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 227,
@@ -61903,7 +63099,7 @@
       "fim": "2026-11-18T18:59:45-03:00",
       "ts": "2026-11-18T21:55:31+00:00",
       "ts_fim": "2026-11-18T21:59:45+00:00",
-      "idade_horas": 555.1,
+      "idade_horas": 561.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 253,
@@ -62936,7 +64132,7 @@
       "fim": "2026-11-18T11:02:55-03:00",
       "ts": "2026-11-18T13:56:47+00:00",
       "ts_fim": "2026-11-18T14:02:55+00:00",
-      "idade_horas": 563.0,
+      "idade_horas": 569.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 367,
@@ -63906,7 +65102,7 @@
       "fim": "2026-11-18T01:23:39-03:00",
       "ts": "2026-11-18T04:19:07+00:00",
       "ts_fim": "2026-11-18T04:23:39+00:00",
-      "idade_horas": 572.7,
+      "idade_horas": 578.6,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 272,
@@ -64919,7 +66115,7 @@
       "fim": "2026-11-17T19:25:46-03:00",
       "ts": "2026-11-17T22:21:51+00:00",
       "ts_fim": "2026-11-17T22:25:46+00:00",
-      "idade_horas": 578.7,
+      "idade_horas": 584.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 235,
@@ -65941,7 +67137,7 @@
       "fim": "2026-11-17T10:32:30-03:00",
       "ts": "2026-11-17T13:23:50+00:00",
       "ts_fim": "2026-11-17T13:32:30+00:00",
-      "idade_horas": 587.5,
+      "idade_horas": 593.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 520,
@@ -66881,7 +68077,7 @@
       "fim": "2026-11-17T00:58:48-03:00",
       "ts": "2026-11-17T03:52:05+00:00",
       "ts_fim": "2026-11-17T03:58:48+00:00",
-      "idade_horas": 597.1,
+      "idade_horas": 603.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 403,
@@ -67864,7 +69060,7 @@
       "fim": "2026-11-16T17:32:09-03:00",
       "ts": "2026-11-16T20:27:51+00:00",
       "ts_fim": "2026-11-16T20:32:09+00:00",
-      "idade_horas": 604.6,
+      "idade_horas": 610.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 258,
@@ -68871,7 +70067,7 @@
       "fim": "2026-11-16T06:44:57-03:00",
       "ts": "2026-11-16T09:40:37+00:00",
       "ts_fim": "2026-11-16T09:44:57+00:00",
-      "idade_horas": 615.3,
+      "idade_horas": 621.3,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 259,
@@ -69869,7 +71065,7 @@
       "fim": "2026-11-15T23:08:41-03:00",
       "ts": "2026-11-16T02:05:19+00:00",
       "ts_fim": "2026-11-16T02:08:41+00:00",
-      "idade_horas": 622.9,
+      "idade_horas": 628.9,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 202,
@@ -70867,7 +72063,7 @@
       "fim": "2026-11-15T18:52:02-03:00",
       "ts": "2026-11-15T21:48:14+00:00",
       "ts_fim": "2026-11-15T21:52:02+00:00",
-      "idade_horas": 627.2,
+      "idade_horas": 633.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 227,
@@ -71865,7 +73061,7 @@
       "fim": "2026-11-15T14:12:39-03:00",
       "ts": "2026-11-15T17:08:49+00:00",
       "ts_fim": "2026-11-15T17:12:39+00:00",
-      "idade_horas": 631.9,
+      "idade_horas": 637.8,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 229,
@@ -72863,7 +74059,7 @@
       "fim": "2026-11-15T06:28:14-03:00",
       "ts": "2026-11-15T09:23:54+00:00",
       "ts_fim": "2026-11-15T09:28:14+00:00",
-      "idade_horas": 639.6,
+      "idade_horas": 645.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 259,
@@ -73864,7 +75060,7 @@
       "fim": "2026-11-14T22:58:36-03:00",
       "ts": "2026-11-15T01:54:35+00:00",
       "ts_fim": "2026-11-15T01:58:36+00:00",
-      "idade_horas": 647.1,
+      "idade_horas": 653.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 241,
@@ -74865,7 +76061,7 @@
       "fim": "2026-11-14T18:32:53-03:00",
       "ts": "2026-11-14T21:28:36+00:00",
       "ts_fim": "2026-11-14T21:32:53+00:00",
-      "idade_horas": 651.5,
+      "idade_horas": 657.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 256,
@@ -75863,7 +77059,7 @@
       "fim": "2026-11-14T14:10:10-03:00",
       "ts": "2026-11-14T17:05:53+00:00",
       "ts_fim": "2026-11-14T17:10:10+00:00",
-      "idade_horas": 655.9,
+      "idade_horas": 661.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 256,
@@ -76848,7 +78044,7 @@
       "fim": "2026-11-14T07:30:38-03:00",
       "ts": "2026-11-14T10:26:43+00:00",
       "ts_fim": "2026-11-14T10:30:38+00:00",
-      "idade_horas": 662.6,
+      "idade_horas": 668.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 235,
@@ -77849,7 +79045,7 @@
       "fim": "2026-11-14T00:17:22-03:00",
       "ts": "2026-11-14T03:13:26+00:00",
       "ts_fim": "2026-11-14T03:17:22+00:00",
-      "idade_horas": 669.8,
+      "idade_horas": 675.8,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 235,
@@ -78856,7 +80052,7 @@
       "fim": "2026-11-13T19:40:44-03:00",
       "ts": "2026-11-13T22:36:34+00:00",
       "ts_fim": "2026-11-13T22:40:44+00:00",
-      "idade_horas": 674.4,
+      "idade_horas": 680.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 250,
@@ -79851,7 +81047,7 @@
       "fim": "2026-11-13T13:25:45-03:00",
       "ts": "2026-11-13T16:21:14+00:00",
       "ts_fim": "2026-11-13T16:25:45+00:00",
-      "idade_horas": 680.7,
+      "idade_horas": 686.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 271,
@@ -80852,7 +82048,7 @@
       "fim": "2026-11-13T04:59:56-03:00",
       "ts": "2026-11-13T07:56:19+00:00",
       "ts_fim": "2026-11-13T07:59:56+00:00",
-      "idade_horas": 689.1,
+      "idade_horas": 695.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 217,
@@ -81856,7 +83052,7 @@
       "fim": "2026-11-12T21:25:50-03:00",
       "ts": "2026-11-13T00:21:29+00:00",
       "ts_fim": "2026-11-13T00:25:50+00:00",
-      "idade_horas": 696.7,
+      "idade_horas": 702.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 261,
@@ -82861,7 +84057,7 @@
       "fim": "2026-11-12T15:58:24-03:00",
       "ts": "2026-11-12T18:54:28+00:00",
       "ts_fim": "2026-11-12T18:58:24+00:00",
-      "idade_horas": 702.1,
+      "idade_horas": 708.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 236,
@@ -83859,7 +85055,7 @@
       "fim": "2026-11-12T08:09:35-03:00",
       "ts": "2026-11-12T11:05:27+00:00",
       "ts_fim": "2026-11-12T11:09:35+00:00",
-      "idade_horas": 709.9,
+      "idade_horas": 715.9,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 247,
@@ -84866,7 +86062,7 @@
       "fim": "2026-11-12T00:01:56-03:00",
       "ts": "2026-11-12T02:57:50+00:00",
       "ts_fim": "2026-11-12T03:01:56+00:00",
-      "idade_horas": 718.1,
+      "idade_horas": 724.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 245,
@@ -85871,7 +87067,7 @@
       "fim": "2026-11-11T19:01:23-03:00",
       "ts": "2026-11-11T21:56:35+00:00",
       "ts_fim": "2026-11-11T22:01:23+00:00",
-      "idade_horas": 723.1,
+      "idade_horas": 729.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 288,
@@ -86885,7 +88081,7 @@
       "fim": "2026-11-11T11:33:14-03:00",
       "ts": "2026-11-11T14:28:50+00:00",
       "ts_fim": "2026-11-11T14:33:14+00:00",
-      "idade_horas": 730.5,
+      "idade_horas": 736.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 264,
@@ -87890,7 +89086,7 @@
       "fim": "2026-11-11T03:20:37-03:00",
       "ts": "2026-11-11T06:16:03+00:00",
       "ts_fim": "2026-11-11T06:20:37+00:00",
-      "idade_horas": 738.7,
+      "idade_horas": 744.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 273,
@@ -88895,7 +90091,7 @@
       "fim": "2026-11-10T20:23:18-03:00",
       "ts": "2026-11-10T23:19:04+00:00",
       "ts_fim": "2026-11-10T23:23:18+00:00",
-      "idade_horas": 745.7,
+      "idade_horas": 751.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 253,
@@ -89894,7 +91090,7 @@
       "fim": "2026-11-10T14:51:04-03:00",
       "ts": "2026-11-10T17:48:55+00:00",
       "ts_fim": "2026-11-10T17:51:04+00:00",
-      "idade_horas": 751.2,
+      "idade_horas": 757.2,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 128,
@@ -90838,7 +92034,7 @@
       "fim": "2026-11-10T06:53:32-03:00",
       "ts": "2026-11-10T09:47:50+00:00",
       "ts_fim": "2026-11-10T09:53:32+00:00",
-      "idade_horas": 759.2,
+      "idade_horas": 765.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 341,
@@ -91809,7 +93005,7 @@
       "fim": "2026-11-09T23:10:46-03:00",
       "ts": "2026-11-10T02:07:04+00:00",
       "ts_fim": "2026-11-10T02:10:46+00:00",
-      "idade_horas": 766.9,
+      "idade_horas": 772.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 221,
@@ -92814,7 +94010,7 @@
       "fim": "2026-11-09T15:51:37-03:00",
       "ts": "2026-11-09T18:46:58+00:00",
       "ts_fim": "2026-11-09T18:51:37+00:00",
-      "idade_horas": 774.2,
+      "idade_horas": 780.2,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 279,
@@ -93813,7 +95009,7 @@
       "fim": "2026-11-09T05:03:52-03:00",
       "ts": "2026-11-09T07:57:44+00:00",
       "ts_fim": "2026-11-09T08:03:52+00:00",
-      "idade_horas": 785.0,
+      "idade_horas": 791.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 368,
@@ -94818,7 +96014,7 @@
       "fim": "2026-11-08T21:58:11-03:00",
       "ts": "2026-11-09T00:53:40+00:00",
       "ts_fim": "2026-11-09T00:58:11+00:00",
-      "idade_horas": 792.1,
+      "idade_horas": 798.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 270,
@@ -95820,7 +97016,7 @@
       "fim": "2026-11-08T18:14:40-03:00",
       "ts": "2026-11-08T21:09:48+00:00",
       "ts_fim": "2026-11-08T21:14:40+00:00",
-      "idade_horas": 795.8,
+      "idade_horas": 801.8,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 292,
@@ -96825,7 +98021,7 @@
       "fim": "2026-11-08T14:06:18-03:00",
       "ts": "2026-11-08T17:03:04+00:00",
       "ts_fim": "2026-11-08T17:06:18+00:00",
-      "idade_horas": 800.0,
+      "idade_horas": 805.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 193,
@@ -97408,7 +98604,7 @@
       "fim": "2026-11-08T07:23:18-03:00",
       "ts": "2026-11-08T10:19:50+00:00",
       "ts_fim": "2026-11-08T10:23:18+00:00",
-      "idade_horas": 806.7,
+      "idade_horas": 812.7,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 208,
@@ -98410,7 +99606,7 @@
       "fim": "2026-11-07T23:33:03-03:00",
       "ts": "2026-11-08T02:29:21+00:00",
       "ts_fim": "2026-11-08T02:33:03+00:00",
-      "idade_horas": 814.5,
+      "idade_horas": 820.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 222,
@@ -99412,7 +100608,7 @@
       "fim": "2026-11-07T19:49:50-03:00",
       "ts": "2026-11-07T22:44:48+00:00",
       "ts_fim": "2026-11-07T22:49:50+00:00",
-      "idade_horas": 818.3,
+      "idade_horas": 824.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 302,
@@ -100414,7 +101610,7 @@
       "fim": "2026-11-07T15:51:20-03:00",
       "ts": "2026-11-07T18:46:59+00:00",
       "ts_fim": "2026-11-07T18:51:20+00:00",
-      "idade_horas": 822.2,
+      "idade_horas": 828.2,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 260,
@@ -101401,7 +102597,7 @@
       "fim": "2026-11-07T11:04:37-03:00",
       "ts": "2026-11-07T14:00:59+00:00",
       "ts_fim": "2026-11-07T14:04:37+00:00",
-      "idade_horas": 827.0,
+      "idade_horas": 833.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 218,
@@ -102407,7 +103603,7 @@
       "fim": "2026-11-07T04:12:49-03:00",
       "ts": "2026-11-07T07:09:17+00:00",
       "ts_fim": "2026-11-07T07:12:49+00:00",
-      "idade_horas": 833.9,
+      "idade_horas": 839.8,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 211,
@@ -103409,7 +104605,7 @@
       "fim": "2026-11-06T22:00:18-03:00",
       "ts": "2026-11-07T00:55:52+00:00",
       "ts_fim": "2026-11-07T01:00:18+00:00",
-      "idade_horas": 840.1,
+      "idade_horas": 846.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 265,
@@ -104411,7 +105607,7 @@
       "fim": "2026-11-06T17:57:32-03:00",
       "ts": "2026-11-06T20:53:37+00:00",
       "ts_fim": "2026-11-06T20:57:32+00:00",
-      "idade_horas": 844.1,
+      "idade_horas": 850.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 235,
@@ -105413,7 +106609,7 @@
       "fim": "2026-11-06T12:06:12-03:00",
       "ts": "2026-11-06T15:01:54+00:00",
       "ts_fim": "2026-11-06T15:06:12+00:00",
-      "idade_horas": 850.0,
+      "idade_horas": 855.9,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 258,
@@ -106415,7 +107611,7 @@
       "fim": "2026-11-06T03:58:52-03:00",
       "ts": "2026-11-06T06:54:14+00:00",
       "ts_fim": "2026-11-06T06:58:52+00:00",
-      "idade_horas": 858.1,
+      "idade_horas": 864.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 277,
@@ -107417,7 +108613,7 @@
       "fim": "2026-11-05T21:21:35-03:00",
       "ts": "2026-11-06T00:15:53+00:00",
       "ts_fim": "2026-11-06T00:21:35+00:00",
-      "idade_horas": 864.7,
+      "idade_horas": 870.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 342,
@@ -108409,7 +109605,7 @@
       "fim": "2026-11-05T18:21:49-03:00",
       "ts": "2026-11-05T21:14:38+00:00",
       "ts_fim": "2026-11-05T21:21:49+00:00",
-      "idade_horas": 867.7,
+      "idade_horas": 873.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 430,
@@ -109378,7 +110574,7 @@
       "fim": "2026-11-05T15:48:49-03:00",
       "ts": "2026-11-05T18:44:33+00:00",
       "ts_fim": "2026-11-05T18:48:49+00:00",
-      "idade_horas": 870.3,
+      "idade_horas": 876.2,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 256,
@@ -110382,7 +111578,7 @@
       "fim": "2026-11-05T08:01:38-03:00",
       "ts": "2026-11-05T10:53:44+00:00",
       "ts_fim": "2026-11-05T11:01:38+00:00",
-      "idade_horas": 878.1,
+      "idade_horas": 884.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 474,
@@ -111387,7 +112583,7 @@
       "fim": "2026-11-04T23:33:19-03:00",
       "ts": "2026-11-05T02:27:14+00:00",
       "ts_fim": "2026-11-05T02:33:19+00:00",
-      "idade_horas": 886.5,
+      "idade_horas": 892.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 365,
@@ -112368,7 +113564,7 @@
       "fim": "2026-11-04T18:57:18-03:00",
       "ts": "2026-11-04T21:52:03+00:00",
       "ts_fim": "2026-11-04T21:57:18+00:00",
-      "idade_horas": 891.1,
+      "idade_horas": 897.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 315,
@@ -113370,7 +114566,7 @@
       "fim": "2026-11-04T12:31:56-03:00",
       "ts": "2026-11-04T15:25:00+00:00",
       "ts_fim": "2026-11-04T15:31:56+00:00",
-      "idade_horas": 897.6,
+      "idade_horas": 903.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 416,
@@ -114375,7 +115571,7 @@
       "fim": "2026-11-04T03:23:28-03:00",
       "ts": "2026-11-04T06:19:31+00:00",
       "ts_fim": "2026-11-04T06:23:28+00:00",
-      "idade_horas": 906.7,
+      "idade_horas": 912.6,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 237,
@@ -115383,7 +116579,7 @@
       "fim": "2026-11-03T21:02:08-03:00",
       "ts": "2026-11-03T23:58:35+00:00",
       "ts_fim": "2026-11-04T00:02:08+00:00",
-      "idade_horas": 913.1,
+      "idade_horas": 919.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 213,
@@ -116396,7 +117592,7 @@
       "fim": "2026-11-03T15:30:41-03:00",
       "ts": "2026-11-03T18:26:09+00:00",
       "ts_fim": "2026-11-03T18:30:41+00:00",
-      "idade_horas": 918.6,
+      "idade_horas": 924.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 272,
@@ -117404,7 +118600,7 @@
       "fim": "2026-11-03T07:55:12-03:00",
       "ts": "2026-11-03T10:51:02+00:00",
       "ts_fim": "2026-11-03T10:55:12+00:00",
-      "idade_horas": 926.2,
+      "idade_horas": 932.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 249,
@@ -118397,7 +119593,7 @@
       "fim": "2026-11-02T23:58:55-03:00",
       "ts": "2026-11-03T02:54:38+00:00",
       "ts_fim": "2026-11-03T02:58:55+00:00",
-      "idade_horas": 934.1,
+      "idade_horas": 940.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 257,
@@ -119380,7 +120576,7 @@
       "fim": "2026-11-02T17:49:30-03:00",
       "ts": "2026-11-02T20:46:07+00:00",
       "ts_fim": "2026-11-02T20:49:30+00:00",
-      "idade_horas": 940.3,
+      "idade_horas": 946.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 202,
@@ -120373,7 +121569,7 @@
       "fim": "2026-11-02T08:05:40-03:00",
       "ts": "2026-11-02T11:02:24+00:00",
       "ts_fim": "2026-11-02T11:05:40+00:00",
-      "idade_horas": 950.0,
+      "idade_horas": 955.9,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 195,
@@ -121366,7 +122562,7 @@
       "fim": "2026-11-01T23:33:30-03:00",
       "ts": "2026-11-02T02:29:41+00:00",
       "ts_fim": "2026-11-02T02:33:30+00:00",
-      "idade_horas": 958.5,
+      "idade_horas": 964.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 229,
@@ -122359,7 +123555,7 @@
       "fim": "2026-11-01T19:52:44-03:00",
       "ts": "2026-11-01T22:48:36+00:00",
       "ts_fim": "2026-11-01T22:52:44+00:00",
-      "idade_horas": 962.2,
+      "idade_horas": 968.2,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 248,
@@ -123355,7 +124551,7 @@
       "fim": "2026-11-01T15:59:58-03:00",
       "ts": "2026-11-01T18:55:32+00:00",
       "ts_fim": "2026-11-01T18:59:58+00:00",
-      "idade_horas": 966.1,
+      "idade_horas": 972.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 266,
@@ -124351,7 +125547,7 @@
       "fim": "2026-11-01T13:04:51-03:00",
       "ts": "2026-11-01T15:59:01+00:00",
       "ts_fim": "2026-11-01T16:04:51+00:00",
-      "idade_horas": 969.0,
+      "idade_horas": 975.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 349,
@@ -125347,7 +126543,7 @@
       "fim": "2026-11-01T10:26:01-03:00",
       "ts": "2026-11-01T13:21:30+00:00",
       "ts_fim": "2026-11-01T13:26:01+00:00",
-      "idade_horas": 971.7,
+      "idade_horas": 977.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 270,
@@ -126343,7 +127539,7 @@
       "fim": "2026-11-01T03:09:36-03:00",
       "ts": "2026-11-01T06:01:27+00:00",
       "ts_fim": "2026-11-01T06:09:36+00:00",
-      "idade_horas": 978.9,
+      "idade_horas": 984.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 488,
@@ -127339,7 +128535,7 @@
       "fim": "2026-10-31T20:28:36-03:00",
       "ts": "2026-10-31T23:23:22+00:00",
       "ts_fim": "2026-10-31T23:28:36+00:00",
-      "idade_horas": 985.6,
+      "idade_horas": 991.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 314,
@@ -128335,7 +129531,7 @@
       "fim": "2026-10-31T17:03:20-03:00",
       "ts": "2026-10-31T19:58:15+00:00",
       "ts_fim": "2026-10-31T20:03:20+00:00",
-      "idade_horas": 989.0,
+      "idade_horas": 995.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 304,
@@ -129331,7 +130527,7 @@
       "fim": "2026-10-31T12:48:10-03:00",
       "ts": "2026-10-31T15:43:49+00:00",
       "ts_fim": "2026-10-31T15:48:10+00:00",
-      "idade_horas": 993.3,
+      "idade_horas": 999.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 261,
@@ -130324,7 +131520,7 @@
       "fim": "2026-10-31T06:43:42-03:00",
       "ts": "2026-10-31T09:37:34+00:00",
       "ts_fim": "2026-10-31T09:43:42+00:00",
-      "idade_horas": 999.4,
+      "idade_horas": 1005.3,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 368,
@@ -131320,7 +132516,7 @@
       "fim": "2026-10-30T23:26:39-03:00",
       "ts": "2026-10-31T02:21:51+00:00",
       "ts_fim": "2026-10-31T02:26:39+00:00",
-      "idade_horas": 1006.6,
+      "idade_horas": 1012.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 288,
@@ -132316,7 +133512,7 @@
       "fim": "2026-10-30T20:03:39-03:00",
       "ts": "2026-10-30T22:57:49+00:00",
       "ts_fim": "2026-10-30T23:03:39+00:00",
-      "idade_horas": 1010.0,
+      "idade_horas": 1016.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 349,
@@ -133312,7 +134508,7 @@
       "fim": "2026-10-30T15:40:31-03:00",
       "ts": "2026-10-30T18:37:00+00:00",
       "ts_fim": "2026-10-30T18:40:31+00:00",
-      "idade_horas": 1014.4,
+      "idade_horas": 1020.4,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 210,
@@ -134305,7 +135501,7 @@
       "fim": "2026-10-30T09:58:32-03:00",
       "ts": "2026-10-30T12:53:42+00:00",
       "ts_fim": "2026-10-30T12:58:32+00:00",
-      "idade_horas": 1020.1,
+      "idade_horas": 1026.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 289,
@@ -135301,7 +136497,7 @@
       "fim": "2026-10-30T02:51:18-03:00",
       "ts": "2026-10-30T05:46:49+00:00",
       "ts_fim": "2026-10-30T05:51:18+00:00",
-      "idade_horas": 1027.2,
+      "idade_horas": 1033.2,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 269,
@@ -136297,7 +137493,7 @@
       "fim": "2026-10-29T21:01:09-03:00",
       "ts": "2026-10-29T23:56:29+00:00",
       "ts_fim": "2026-10-30T00:01:09+00:00",
-      "idade_horas": 1033.1,
+      "idade_horas": 1039.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 279,
@@ -137295,7 +138491,7 @@
       "fim": "2026-10-29T16:46:07-03:00",
       "ts": "2026-10-29T19:41:54+00:00",
       "ts_fim": "2026-10-29T19:46:07+00:00",
-      "idade_horas": 1037.3,
+      "idade_horas": 1043.3,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 252,
@@ -138293,7 +139489,7 @@
       "fim": "2026-10-29T11:21:16-03:00",
       "ts": "2026-10-29T14:17:06+00:00",
       "ts_fim": "2026-10-29T14:21:16+00:00",
-      "idade_horas": 1042.7,
+      "idade_horas": 1048.7,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 249,
@@ -139286,7 +140482,7 @@
       "fim": "2026-10-29T08:38:48-03:00",
       "ts": "2026-10-29T11:35:09+00:00",
       "ts_fim": "2026-10-29T11:38:48+00:00",
-      "idade_horas": 1045.4,
+      "idade_horas": 1051.4,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 219,
@@ -140279,7 +141475,7 @@
       "fim": "2026-10-29T04:07:32-03:00",
       "ts": "2026-10-29T07:03:34+00:00",
       "ts_fim": "2026-10-29T07:07:32+00:00",
-      "idade_horas": 1050.0,
+      "idade_horas": 1055.9,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 238,
@@ -141272,7 +142468,7 @@
       "fim": "2026-10-28T21:58:31-03:00",
       "ts": "2026-10-29T00:54:56+00:00",
       "ts_fim": "2026-10-29T00:58:31+00:00",
-      "idade_horas": 1056.1,
+      "idade_horas": 1062.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 214,
@@ -142265,7 +143461,7 @@
       "fim": "2026-10-28T18:06:28-03:00",
       "ts": "2026-10-28T21:02:58+00:00",
       "ts_fim": "2026-10-28T21:06:28+00:00",
-      "idade_horas": 1060.0,
+      "idade_horas": 1065.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 210,
@@ -143267,7 +144463,7 @@
       "fim": "2026-10-28T13:05:00-03:00",
       "ts": "2026-10-28T16:01:02+00:00",
       "ts_fim": "2026-10-28T16:05:00+00:00",
-      "idade_horas": 1065.0,
+      "idade_horas": 1071.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 237,
@@ -144274,7 +145470,7 @@
       "fim": "2026-10-28T05:33:53-03:00",
       "ts": "2026-10-28T08:28:59+00:00",
       "ts_fim": "2026-10-28T08:33:53+00:00",
-      "idade_horas": 1072.5,
+      "idade_horas": 1078.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 293,
@@ -145257,7 +146453,7 @@
       "fim": "2026-10-27T22:24:22-03:00",
       "ts": "2026-10-28T01:20:23+00:00",
       "ts_fim": "2026-10-28T01:24:22+00:00",
-      "idade_horas": 1079.7,
+      "idade_horas": 1085.6,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 239,
@@ -146250,7 +147446,7 @@
       "fim": "2026-10-27T18:22:20-03:00",
       "ts": "2026-10-27T21:18:09+00:00",
       "ts_fim": "2026-10-27T21:22:20+00:00",
-      "idade_horas": 1083.7,
+      "idade_horas": 1089.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 251,
@@ -147255,7 +148451,7 @@
       "fim": "2026-10-27T13:40:44-03:00",
       "ts": "2026-10-27T16:37:08+00:00",
       "ts_fim": "2026-10-27T16:40:44+00:00",
-      "idade_horas": 1088.4,
+      "idade_horas": 1094.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 215,
@@ -148248,7 +149444,7 @@
       "fim": "2026-10-27T08:44:53-03:00",
       "ts": "2026-10-27T11:38:11+00:00",
       "ts_fim": "2026-10-27T11:44:53+00:00",
-      "idade_horas": 1093.3,
+      "idade_horas": 1099.3,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 402,
@@ -149223,7 +150419,7 @@
       "fim": "2026-10-27T07:37:54-03:00",
       "ts": "2026-10-27T10:32:30+00:00",
       "ts_fim": "2026-10-27T10:37:54+00:00",
-      "idade_horas": 1094.5,
+      "idade_horas": 1100.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 323,
@@ -149794,7 +150990,7 @@
       "fim": "2026-10-27T02:06:58-03:00",
       "ts": "2026-10-27T05:02:43+00:00",
       "ts_fim": "2026-10-27T05:06:58+00:00",
-      "idade_horas": 1100.0,
+      "idade_horas": 1105.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 255,
@@ -150797,7 +151993,7 @@
       "fim": "2026-10-26T20:56:10-03:00",
       "ts": "2026-10-26T23:52:11+00:00",
       "ts_fim": "2026-10-26T23:56:10+00:00",
-      "idade_horas": 1105.2,
+      "idade_horas": 1111.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 238,
@@ -151791,7 +152987,7 @@
       "fim": "2026-10-26T16:21:54-03:00",
       "ts": "2026-10-26T19:18:07+00:00",
       "ts_fim": "2026-10-26T19:21:54+00:00",
-      "idade_horas": 1109.7,
+      "idade_horas": 1115.7,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 227,
@@ -152780,7 +153976,7 @@
       "fim": "2026-10-26T10:03:37-03:00",
       "ts": "2026-10-26T13:00:06+00:00",
       "ts_fim": "2026-10-26T13:03:37+00:00",
-      "idade_horas": 1116.0,
+      "idade_horas": 1122.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 211,
@@ -153769,7 +154965,7 @@
       "fim": "2026-10-26T03:17:54-03:00",
       "ts": "2026-10-26T06:11:57+00:00",
       "ts_fim": "2026-10-26T06:17:54+00:00",
-      "idade_horas": 1122.8,
+      "idade_horas": 1128.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 357,
@@ -154714,7 +155910,7 @@
       "fim": "2026-10-25T21:29:35-03:00",
       "ts": "2026-10-26T00:22:24+00:00",
       "ts_fim": "2026-10-26T00:29:35+00:00",
-      "idade_horas": 1128.6,
+      "idade_horas": 1134.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 431,
@@ -155664,7 +156860,7 @@
       "fim": "2026-10-25T18:54:21-03:00",
       "ts": "2026-10-25T21:47:00+00:00",
       "ts_fim": "2026-10-25T21:54:21+00:00",
-      "idade_horas": 1131.2,
+      "idade_horas": 1137.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 441,
@@ -156581,7 +157777,7 @@
       "fim": "2026-10-25T16:10:38-03:00",
       "ts": "2026-10-25T19:05:50+00:00",
       "ts_fim": "2026-10-25T19:10:38+00:00",
-      "idade_horas": 1133.9,
+      "idade_horas": 1139.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 287,
@@ -157524,7 +158720,7 @@
       "fim": "2026-10-25T13:21:12-03:00",
       "ts": "2026-10-25T16:16:47+00:00",
       "ts_fim": "2026-10-25T16:21:12+00:00",
-      "idade_horas": 1136.7,
+      "idade_horas": 1142.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 264,
@@ -158474,7 +159670,7 @@
       "fim": "2026-10-25T03:13:10-03:00",
       "ts": "2026-10-25T06:06:45+00:00",
       "ts_fim": "2026-10-25T06:13:10+00:00",
-      "idade_horas": 1146.9,
+      "idade_horas": 1152.8,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 385,
@@ -159426,7 +160622,7 @@
       "fim": "2026-10-24T22:18:16-03:00",
       "ts": "2026-10-25T01:09:57+00:00",
       "ts_fim": "2026-10-25T01:18:16+00:00",
-      "idade_horas": 1151.8,
+      "idade_horas": 1157.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 498,
@@ -160349,7 +161545,7 @@
       "fim": "2026-10-24T20:18:38-03:00",
       "ts": "2026-10-24T23:12:39+00:00",
       "ts_fim": "2026-10-24T23:18:38+00:00",
-      "idade_horas": 1153.8,
+      "idade_horas": 1159.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 359,
@@ -161283,7 +162479,7 @@
       "fim": "2026-10-24T17:56:08-03:00",
       "ts": "2026-10-24T20:47:58+00:00",
       "ts_fim": "2026-10-24T20:56:08+00:00",
-      "idade_horas": 1156.2,
+      "idade_horas": 1162.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 490,
@@ -162206,7 +163402,7 @@
       "fim": "2026-10-24T15:14:58-03:00",
       "ts": "2026-10-24T18:08:17+00:00",
       "ts_fim": "2026-10-24T18:14:58+00:00",
-      "idade_horas": 1158.8,
+      "idade_horas": 1164.8,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 401,
@@ -163141,7 +164337,7 @@
       "fim": "2026-10-24T11:34:19-03:00",
       "ts": "2026-10-24T14:31:34+00:00",
       "ts_fim": "2026-10-24T14:34:19+00:00",
-      "idade_horas": 1162.5,
+      "idade_horas": 1168.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 165,
@@ -164134,7 +165330,7 @@
       "fim": "2026-10-24T08:02:06-03:00",
       "ts": "2026-10-24T10:58:04+00:00",
       "ts_fim": "2026-10-24T11:02:06+00:00",
-      "idade_horas": 1166.1,
+      "idade_horas": 1172.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 242,
@@ -165127,7 +166323,7 @@
       "fim": "2026-10-24T02:55:00-03:00",
       "ts": "2026-10-24T05:51:48+00:00",
       "ts_fim": "2026-10-24T05:55:00+00:00",
-      "idade_horas": 1171.2,
+      "idade_horas": 1177.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 192,
@@ -166120,7 +167316,7 @@
       "fim": "2026-10-23T21:44:55-03:00",
       "ts": "2026-10-24T00:40:49+00:00",
       "ts_fim": "2026-10-24T00:44:55+00:00",
-      "idade_horas": 1176.3,
+      "idade_horas": 1182.3,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 246,
@@ -167113,7 +168309,7 @@
       "fim": "2026-10-23T19:13:23-03:00",
       "ts": "2026-10-23T22:09:46+00:00",
       "ts_fim": "2026-10-23T22:13:23+00:00",
-      "idade_horas": 1178.9,
+      "idade_horas": 1184.8,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 217,
@@ -168106,7 +169302,7 @@
       "fim": "2026-10-23T15:23:08-03:00",
       "ts": "2026-10-23T18:20:12+00:00",
       "ts_fim": "2026-10-23T18:23:08+00:00",
-      "idade_horas": 1182.7,
+      "idade_horas": 1188.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 175,
@@ -169103,7 +170299,7 @@
       "fim": "2026-10-23T10:29:04-03:00",
       "ts": "2026-10-23T13:25:19+00:00",
       "ts_fim": "2026-10-23T13:29:04+00:00",
-      "idade_horas": 1187.6,
+      "idade_horas": 1193.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 225,
@@ -170108,7 +171304,7 @@
       "fim": "2026-10-23T04:34:34-03:00",
       "ts": "2026-10-23T07:30:47+00:00",
       "ts_fim": "2026-10-23T07:34:34+00:00",
-      "idade_horas": 1193.5,
+      "idade_horas": 1199.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 226,
@@ -171101,7 +172297,7 @@
       "fim": "2026-10-22T22:34:24-03:00",
       "ts": "2026-10-23T01:30:07+00:00",
       "ts_fim": "2026-10-23T01:34:24+00:00",
-      "idade_horas": 1199.5,
+      "idade_horas": 1205.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 257,
@@ -172090,7 +173286,7 @@
       "fim": "2026-10-22T19:24:47-03:00",
       "ts": "2026-10-22T22:19:59+00:00",
       "ts_fim": "2026-10-22T22:24:47+00:00",
-      "idade_horas": 1202.7,
+      "idade_horas": 1208.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 288,
@@ -173087,7 +174283,7 @@
       "fim": "2026-10-22T15:36:08-03:00",
       "ts": "2026-10-22T18:32:03+00:00",
       "ts_fim": "2026-10-22T18:36:08+00:00",
-      "idade_horas": 1206.5,
+      "idade_horas": 1212.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 245,
@@ -173794,7 +174990,7 @@
       "fim": "2026-10-22T10:51:59-03:00",
       "ts": "2026-10-22T13:47:02+00:00",
       "ts_fim": "2026-10-22T13:51:59+00:00",
-      "idade_horas": 1211.2,
+      "idade_horas": 1217.2,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 296,
@@ -174793,7 +175989,7 @@
       "fim": "2026-10-22T04:37:36-03:00",
       "ts": "2026-10-22T07:34:04+00:00",
       "ts_fim": "2026-10-22T07:37:36+00:00",
-      "idade_horas": 1217.5,
+      "idade_horas": 1223.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 212,
@@ -175791,7 +176987,7 @@
       "fim": "2026-10-21T22:35:03-03:00",
       "ts": "2026-10-22T01:31:06+00:00",
       "ts_fim": "2026-10-22T01:35:03+00:00",
-      "idade_horas": 1223.5,
+      "idade_horas": 1229.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 236,
@@ -176723,7 +177919,7 @@
       "fim": "2026-10-21T19:23:32-03:00",
       "ts": "2026-10-21T22:20:13+00:00",
       "ts_fim": "2026-10-21T22:23:32+00:00",
-      "idade_horas": 1226.7,
+      "idade_horas": 1232.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 199,
@@ -177323,7 +178519,7 @@
       "fim": "2026-10-21T15:41:35-03:00",
       "ts": "2026-10-21T18:38:06+00:00",
       "ts_fim": "2026-10-21T18:41:35+00:00",
-      "idade_horas": 1230.4,
+      "idade_horas": 1236.3,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 208,
@@ -178316,7 +179512,7 @@
       "fim": "2026-10-21T10:50:30-03:00",
       "ts": "2026-10-21T13:47:18+00:00",
       "ts_fim": "2026-10-21T13:50:30+00:00",
-      "idade_horas": 1235.2,
+      "idade_horas": 1241.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 192,
@@ -179309,7 +180505,7 @@
       "fim": "2026-10-21T04:41:41-03:00",
       "ts": "2026-10-21T07:38:20+00:00",
       "ts_fim": "2026-10-21T07:41:41+00:00",
-      "idade_horas": 1241.4,
+      "idade_horas": 1247.3,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 201,
@@ -180302,7 +181498,7 @@
       "fim": "2026-10-20T22:38:46-03:00",
       "ts": "2026-10-21T01:34:58+00:00",
       "ts_fim": "2026-10-21T01:38:46+00:00",
-      "idade_horas": 1247.4,
+      "idade_horas": 1253.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 228,
@@ -181299,7 +182495,7 @@
       "fim": "2026-10-20T19:23:24-03:00",
       "ts": "2026-10-20T22:19:45+00:00",
       "ts_fim": "2026-10-20T22:23:24+00:00",
-      "idade_horas": 1250.7,
+      "idade_horas": 1256.7,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 218,
@@ -182292,7 +183488,7 @@
       "fim": "2026-10-20T16:18:37-03:00",
       "ts": "2026-10-20T19:15:31+00:00",
       "ts_fim": "2026-10-20T19:18:37+00:00",
-      "idade_horas": 1253.8,
+      "idade_horas": 1259.7,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 186,
@@ -183285,7 +184481,7 @@
       "fim": "2026-10-20T12:08:58-03:00",
       "ts": "2026-10-20T15:05:03+00:00",
       "ts_fim": "2026-10-20T15:08:58+00:00",
-      "idade_horas": 1257.9,
+      "idade_horas": 1263.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 235,
@@ -184282,7 +185478,7 @@
       "fim": "2026-10-20T07:07:51-03:00",
       "ts": "2026-10-20T10:03:22+00:00",
       "ts_fim": "2026-10-20T10:07:51+00:00",
-      "idade_horas": 1263.0,
+      "idade_horas": 1268.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 269,
@@ -185281,7 +186477,7 @@
       "fim": "2026-10-20T01:52:38-03:00",
       "ts": "2026-10-20T04:49:07+00:00",
       "ts_fim": "2026-10-20T04:52:38+00:00",
-      "idade_horas": 1268.2,
+      "idade_horas": 1274.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 211,
@@ -186274,7 +187470,7 @@
       "fim": "2026-10-19T20:44:11-03:00",
       "ts": "2026-10-19T23:40:07+00:00",
       "ts_fim": "2026-10-19T23:44:11+00:00",
-      "idade_horas": 1273.4,
+      "idade_horas": 1279.3,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 244,
@@ -187267,7 +188463,7 @@
       "fim": "2026-10-19T16:58:54-03:00",
       "ts": "2026-10-19T19:55:36+00:00",
       "ts_fim": "2026-10-19T19:58:54+00:00",
-      "idade_horas": 1277.1,
+      "idade_horas": 1283.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 198,
@@ -188260,7 +189456,7 @@
       "fim": "2026-10-19T10:27:55-03:00",
       "ts": "2026-10-19T13:24:49+00:00",
       "ts_fim": "2026-10-19T13:27:55+00:00",
-      "idade_horas": 1283.6,
+      "idade_horas": 1289.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 186,
@@ -189257,7 +190453,7 @@
       "fim": "2026-10-19T03:19:00-03:00",
       "ts": "2026-10-19T06:15:39+00:00",
       "ts_fim": "2026-10-19T06:19:00+00:00",
-      "idade_horas": 1290.8,
+      "idade_horas": 1296.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 201,
@@ -190257,7 +191453,7 @@
       "fim": "2026-10-18T22:19:07-03:00",
       "ts": "2026-10-19T01:15:45+00:00",
       "ts_fim": "2026-10-19T01:19:07+00:00",
-      "idade_horas": 1295.8,
+      "idade_horas": 1301.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 201,
@@ -191258,7 +192454,7 @@
       "fim": "2026-10-18T20:14:05-03:00",
       "ts": "2026-10-18T23:11:13+00:00",
       "ts_fim": "2026-10-18T23:14:05+00:00",
-      "idade_horas": 1297.9,
+      "idade_horas": 1303.8,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 172,
@@ -192141,7 +193337,7 @@
       "fim": "2026-10-18T17:46:49-03:00",
       "ts": "2026-10-18T20:41:19+00:00",
       "ts_fim": "2026-10-18T20:46:49+00:00",
-      "idade_horas": 1300.3,
+      "idade_horas": 1306.3,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 330,
@@ -193086,7 +194282,7 @@
       "fim": "2026-10-18T14:25:29-03:00",
       "ts": "2026-10-18T17:22:19+00:00",
       "ts_fim": "2026-10-18T17:25:29+00:00",
-      "idade_horas": 1303.7,
+      "idade_horas": 1309.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 190,
@@ -194083,7 +195279,7 @@
       "fim": "2026-10-18T11:04:50-03:00",
       "ts": "2026-10-18T14:01:05+00:00",
       "ts_fim": "2026-10-18T14:04:50+00:00",
-      "idade_horas": 1307.0,
+      "idade_horas": 1313.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 224,
@@ -195076,7 +196272,7 @@
       "fim": "2026-10-18T06:40:22-03:00",
       "ts": "2026-10-18T09:37:00+00:00",
       "ts_fim": "2026-10-18T09:40:22+00:00",
-      "idade_horas": 1311.4,
+      "idade_horas": 1317.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 202,
@@ -196075,7 +197271,7 @@
       "fim": "2026-10-18T01:34:42-03:00",
       "ts": "2026-10-18T04:31:31+00:00",
       "ts_fim": "2026-10-18T04:34:42+00:00",
-      "idade_horas": 1316.5,
+      "idade_horas": 1322.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 191,
@@ -197068,7 +198264,7 @@
       "fim": "2026-10-17T21:05:48-03:00",
       "ts": "2026-10-18T00:02:23+00:00",
       "ts_fim": "2026-10-18T00:05:48+00:00",
-      "idade_horas": 1321.0,
+      "idade_horas": 1326.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 204,
@@ -198066,7 +199262,7 @@
       "fim": "2026-10-17T18:31:31-03:00",
       "ts": "2026-10-17T21:27:40+00:00",
       "ts_fim": "2026-10-17T21:31:31+00:00",
-      "idade_horas": 1323.6,
+      "idade_horas": 1329.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 230,
@@ -199063,7 +200259,7 @@
       "fim": "2026-10-17T15:34:17-03:00",
       "ts": "2026-10-17T18:30:15+00:00",
       "ts_fim": "2026-10-17T18:34:17+00:00",
-      "idade_horas": 1326.5,
+      "idade_horas": 1332.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 241,
@@ -200062,7 +201258,7 @@
       "fim": "2026-10-17T12:36:47-03:00",
       "ts": "2026-10-17T15:33:17+00:00",
       "ts_fim": "2026-10-17T15:36:47+00:00",
-      "idade_horas": 1329.5,
+      "idade_horas": 1335.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 209,
@@ -200674,7 +201870,7 @@
       "fim": "2026-10-17T08:40:08-03:00",
       "ts": "2026-10-17T11:36:51+00:00",
       "ts_fim": "2026-10-17T11:40:08+00:00",
-      "idade_horas": 1333.4,
+      "idade_horas": 1339.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 196,
@@ -201611,7 +202807,7 @@
       "fim": "2026-10-17T04:00:13-03:00",
       "ts": "2026-10-17T06:56:29+00:00",
       "ts_fim": "2026-10-17T07:00:13+00:00",
-      "idade_horas": 1338.1,
+      "idade_horas": 1344.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 223,
@@ -202581,7 +203777,7 @@
       "fim": "2026-10-16T22:21:42-03:00",
       "ts": "2026-10-17T01:18:41+00:00",
       "ts_fim": "2026-10-17T01:21:42+00:00",
-      "idade_horas": 1343.7,
+      "idade_horas": 1349.7,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 180,
@@ -203574,7 +204770,7 @@
       "fim": "2026-10-16T19:54:21-03:00",
       "ts": "2026-10-16T22:50:44+00:00",
       "ts_fim": "2026-10-16T22:54:21+00:00",
-      "idade_horas": 1346.2,
+      "idade_horas": 1352.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 217,
@@ -204567,7 +205763,7 @@
       "fim": "2026-10-16T17:01:30-03:00",
       "ts": "2026-10-16T19:57:37+00:00",
       "ts_fim": "2026-10-16T20:01:30+00:00",
-      "idade_horas": 1349.1,
+      "idade_horas": 1355.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 233,
@@ -205560,7 +206756,7 @@
       "fim": "2026-10-16T13:42:15-03:00",
       "ts": "2026-10-16T16:38:27+00:00",
       "ts_fim": "2026-10-16T16:42:15+00:00",
-      "idade_horas": 1352.4,
+      "idade_horas": 1358.3,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 227,
@@ -206557,7 +207753,7 @@
       "fim": "2026-10-16T08:26:08-03:00",
       "ts": "2026-10-16T11:22:39+00:00",
       "ts_fim": "2026-10-16T11:26:08+00:00",
-      "idade_horas": 1357.7,
+      "idade_horas": 1363.6,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 208,
@@ -207550,7 +208746,7 @@
       "fim": "2026-10-16T02:54:40-03:00",
       "ts": "2026-10-16T05:51:27+00:00",
       "ts_fim": "2026-10-16T05:54:40+00:00",
-      "idade_horas": 1363.2,
+      "idade_horas": 1369.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 193,
@@ -208543,7 +209739,7 @@
       "fim": "2026-10-15T21:31:31-03:00",
       "ts": "2026-10-16T00:27:18+00:00",
       "ts_fim": "2026-10-16T00:31:31+00:00",
-      "idade_horas": 1368.6,
+      "idade_horas": 1374.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 252,
@@ -209540,7 +210736,7 @@
       "fim": "2026-10-15T19:19:57-03:00",
       "ts": "2026-10-15T22:16:36+00:00",
       "ts_fim": "2026-10-15T22:19:57+00:00",
-      "idade_horas": 1370.8,
+      "idade_horas": 1376.7,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 201,
@@ -210533,7 +211729,7 @@
       "fim": "2026-10-15T15:23:03-03:00",
       "ts": "2026-10-15T18:17:30+00:00",
       "ts_fim": "2026-10-15T18:23:03+00:00",
-      "idade_horas": 1374.7,
+      "idade_horas": 1380.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 333,
@@ -211106,7 +212302,7 @@
       "fim": "2026-10-15T04:28:47-03:00",
       "ts": "2026-10-15T07:25:30+00:00",
       "ts_fim": "2026-10-15T07:28:47+00:00",
-      "idade_horas": 1385.6,
+      "idade_horas": 1391.6,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 197,
@@ -212099,7 +213295,7 @@
       "fim": "2026-10-14T22:33:02-03:00",
       "ts": "2026-10-15T01:29:23+00:00",
       "ts_fim": "2026-10-15T01:33:02+00:00",
-      "idade_horas": 1391.5,
+      "idade_horas": 1397.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 218,
@@ -212729,7 +213925,7 @@
       "fim": "2026-10-14T20:17:30-03:00",
       "ts": "2026-10-14T23:13:22+00:00",
       "ts_fim": "2026-10-14T23:17:30+00:00",
-      "idade_horas": 1393.8,
+      "idade_horas": 1399.7,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 248,
@@ -213722,7 +214918,7 @@
       "fim": "2026-10-14T16:26:28-03:00",
       "ts": "2026-10-14T19:22:39+00:00",
       "ts_fim": "2026-10-14T19:26:28+00:00",
-      "idade_horas": 1397.6,
+      "idade_horas": 1403.6,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 228,
@@ -214715,7 +215911,7 @@
       "fim": "2026-10-14T12:11:34-03:00",
       "ts": "2026-10-14T15:08:23+00:00",
       "ts_fim": "2026-10-14T15:11:34+00:00",
-      "idade_horas": 1401.9,
+      "idade_horas": 1407.8,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 191,
@@ -215665,7 +216861,7 @@
       "fim": "2026-10-14T07:15:07-03:00",
       "ts": "2026-10-14T10:11:39+00:00",
       "ts_fim": "2026-10-14T10:15:07+00:00",
-      "idade_horas": 1406.8,
+      "idade_horas": 1412.8,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 208,
@@ -216658,7 +217854,7 @@
       "fim": "2026-10-14T01:56:10-03:00",
       "ts": "2026-10-14T04:52:01+00:00",
       "ts_fim": "2026-10-14T04:56:10+00:00",
-      "idade_horas": 1412.2,
+      "idade_horas": 1418.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 248,
@@ -217650,7 +218846,7 @@
       "fim": "2026-10-13T20:21:58-03:00",
       "ts": "2026-10-13T23:18:08+00:00",
       "ts_fim": "2026-10-13T23:21:58+00:00",
-      "idade_horas": 1417.7,
+      "idade_horas": 1423.7,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 230,
@@ -218643,7 +219839,7 @@
       "fim": "2026-10-13T16:20:02-03:00",
       "ts": "2026-10-13T19:16:20+00:00",
       "ts_fim": "2026-10-13T19:20:02+00:00",
-      "idade_horas": 1421.8,
+      "idade_horas": 1427.7,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 222,
@@ -219636,7 +220832,7 @@
       "fim": "2026-10-13T08:51:11-03:00",
       "ts": "2026-10-13T11:46:47+00:00",
       "ts_fim": "2026-10-13T11:51:11+00:00",
-      "idade_horas": 1429.2,
+      "idade_horas": 1435.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 263,
@@ -220629,7 +221825,7 @@
       "fim": "2026-10-13T08:38:00-03:00",
       "ts": "2026-10-13T11:34:31+00:00",
       "ts_fim": "2026-10-13T11:38:00+00:00",
-      "idade_horas": 1429.5,
+      "idade_horas": 1435.4,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 208,
@@ -221622,7 +222818,7 @@
       "fim": "2026-10-13T00:37:38-03:00",
       "ts": "2026-10-13T03:33:25+00:00",
       "ts_fim": "2026-10-13T03:37:38+00:00",
-      "idade_horas": 1437.5,
+      "idade_horas": 1443.4,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 253,
@@ -222615,7 +223811,7 @@
       "fim": "2026-10-12T20:02:07-03:00",
       "ts": "2026-10-12T22:58:31+00:00",
       "ts_fim": "2026-10-12T23:02:07+00:00",
-      "idade_horas": 1442.1,
+      "idade_horas": 1448.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 216,
@@ -223608,7 +224804,7 @@
       "fim": "2026-10-12T12:26:40-03:00",
       "ts": "2026-10-12T15:22:44+00:00",
       "ts_fim": "2026-10-12T15:26:40+00:00",
-      "idade_horas": 1449.6,
+      "idade_horas": 1455.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 236,
@@ -224605,7 +225801,7 @@
       "fim": "2026-10-12T02:58:54-03:00",
       "ts": "2026-10-12T05:55:59+00:00",
       "ts_fim": "2026-10-12T05:58:54+00:00",
-      "idade_horas": 1459.1,
+      "idade_horas": 1465.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 174,
@@ -225598,7 +226794,7 @@
       "fim": "2026-10-11T20:45:40-03:00",
       "ts": "2026-10-11T23:42:28+00:00",
       "ts_fim": "2026-10-11T23:45:40+00:00",
-      "idade_horas": 1465.3,
+      "idade_horas": 1471.3,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 192,
@@ -226591,7 +227787,7 @@
       "fim": "2026-10-11T17:19:10-03:00",
       "ts": "2026-10-11T20:15:59+00:00",
       "ts_fim": "2026-10-11T20:19:10+00:00",
-      "idade_horas": 1468.8,
+      "idade_horas": 1474.7,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 191,
@@ -227584,7 +228780,7 @@
       "fim": "2026-10-11T12:42:58-03:00",
       "ts": "2026-10-11T15:39:51+00:00",
       "ts_fim": "2026-10-11T15:42:58+00:00",
-      "idade_horas": 1473.4,
+      "idade_horas": 1479.3,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 187,
@@ -228571,7 +229767,7 @@
       "fim": "2026-10-11T05:52:49-03:00",
       "ts": "2026-10-11T08:49:11+00:00",
       "ts_fim": "2026-10-11T08:52:49+00:00",
-      "idade_horas": 1480.2,
+      "idade_horas": 1486.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 218,
@@ -229564,7 +230760,7 @@
       "fim": "2026-10-10T22:56:14-03:00",
       "ts": "2026-10-11T01:52:40+00:00",
       "ts_fim": "2026-10-11T01:56:14+00:00",
-      "idade_horas": 1487.2,
+      "idade_horas": 1493.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 213,
@@ -230557,7 +231753,7 @@
       "fim": "2026-10-10T19:34:21-03:00",
       "ts": "2026-10-10T22:30:37+00:00",
       "ts_fim": "2026-10-10T22:34:21+00:00",
-      "idade_horas": 1490.5,
+      "idade_horas": 1496.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 223,
@@ -231550,7 +232746,7 @@
       "fim": "2026-10-10T15:37:57-03:00",
       "ts": "2026-10-10T18:34:52+00:00",
       "ts_fim": "2026-10-10T18:37:57+00:00",
-      "idade_horas": 1494.5,
+      "idade_horas": 1500.4,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 184,
@@ -232543,7 +233739,7 @@
       "fim": "2026-10-10T10:43:20-03:00",
       "ts": "2026-10-10T13:40:18+00:00",
       "ts_fim": "2026-10-10T13:43:20+00:00",
-      "idade_horas": 1499.4,
+      "idade_horas": 1505.3,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 181,
@@ -233536,7 +234732,7 @@
       "fim": "2026-10-10T04:09:39-03:00",
       "ts": "2026-10-10T07:05:58+00:00",
       "ts_fim": "2026-10-10T07:09:39+00:00",
-      "idade_horas": 1505.9,
+      "idade_horas": 1511.9,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 221,
@@ -234529,7 +235725,7 @@
       "fim": "2026-10-09T21:52:44-03:00",
       "ts": "2026-10-10T00:49:42+00:00",
       "ts_fim": "2026-10-10T00:52:44+00:00",
-      "idade_horas": 1512.2,
+      "idade_horas": 1518.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 182,
@@ -235522,7 +236718,7 @@
       "fim": "2026-10-09T17:57:26-03:00",
       "ts": "2026-10-09T20:53:31+00:00",
       "ts_fim": "2026-10-09T20:57:26+00:00",
-      "idade_horas": 1516.1,
+      "idade_horas": 1522.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 235,
@@ -236515,7 +237711,7 @@
       "fim": "2026-10-09T13:15:58-03:00",
       "ts": "2026-10-09T16:11:40+00:00",
       "ts_fim": "2026-10-09T16:15:58+00:00",
-      "idade_horas": 1520.8,
+      "idade_horas": 1526.8,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 257,
@@ -237508,7 +238704,7 @@
       "fim": "2026-10-09T08:31:46-03:00",
       "ts": "2026-10-09T11:27:40+00:00",
       "ts_fim": "2026-10-09T11:31:46+00:00",
-      "idade_horas": 1525.6,
+      "idade_horas": 1531.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 245,
@@ -238506,7 +239702,7 @@
       "fim": "2026-10-09T06:06:50-03:00",
       "ts": "2026-10-09T09:02:35+00:00",
       "ts_fim": "2026-10-09T09:06:50+00:00",
-      "idade_horas": 1528.0,
+      "idade_horas": 1533.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 254,
@@ -239510,7 +240706,7 @@
       "fim": "2026-10-08T23:12:30-03:00",
       "ts": "2026-10-09T02:08:54+00:00",
       "ts_fim": "2026-10-09T02:12:30+00:00",
-      "idade_horas": 1534.9,
+      "idade_horas": 1540.8,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 215,
@@ -240507,7 +241703,7 @@
       "fim": "2026-10-08T18:22:48-03:00",
       "ts": "2026-10-08T21:19:21+00:00",
       "ts_fim": "2026-10-08T21:22:48+00:00",
-      "idade_horas": 1539.7,
+      "idade_horas": 1545.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 207,
@@ -241512,7 +242708,7 @@
       "fim": "2026-10-08T12:39:45-03:00",
       "ts": "2026-10-08T15:35:59+00:00",
       "ts_fim": "2026-10-08T15:39:45+00:00",
-      "idade_horas": 1545.4,
+      "idade_horas": 1551.4,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 226,
@@ -242505,7 +243701,7 @@
       "fim": "2026-10-08T04:27:22-03:00",
       "ts": "2026-10-08T07:23:48+00:00",
       "ts_fim": "2026-10-08T07:27:22+00:00",
-      "idade_horas": 1553.6,
+      "idade_horas": 1559.6,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 214,
@@ -243498,7 +244694,7 @@
       "fim": "2026-10-07T22:03:16-03:00",
       "ts": "2026-10-08T00:59:41+00:00",
       "ts_fim": "2026-10-08T01:03:16+00:00",
-      "idade_horas": 1560.0,
+      "idade_horas": 1566.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 215,
@@ -244491,7 +245687,7 @@
       "fim": "2026-10-07T17:40:06-03:00",
       "ts": "2026-10-07T20:37:06+00:00",
       "ts_fim": "2026-10-07T20:40:06+00:00",
-      "idade_horas": 1564.4,
+      "idade_horas": 1570.4,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 179,
@@ -245484,7 +246680,7 @@
       "fim": "2026-10-07T11:35:12-03:00",
       "ts": "2026-10-07T14:31:31+00:00",
       "ts_fim": "2026-10-07T14:35:12+00:00",
-      "idade_horas": 1570.5,
+      "idade_horas": 1576.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 220,
@@ -246477,7 +247673,7 @@
       "fim": "2026-10-07T04:16:47-03:00",
       "ts": "2026-10-07T07:13:47+00:00",
       "ts_fim": "2026-10-07T07:16:47+00:00",
-      "idade_horas": 1577.8,
+      "idade_horas": 1583.8,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 179,
@@ -247470,7 +248666,7 @@
       "fim": "2026-10-06T21:45:09-03:00",
       "ts": "2026-10-07T00:41:50+00:00",
       "ts_fim": "2026-10-07T00:45:09+00:00",
-      "idade_horas": 1584.3,
+      "idade_horas": 1590.3,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 198,
@@ -248463,7 +249659,7 @@
       "fim": "2026-10-06T17:23:22-03:00",
       "ts": "2026-10-06T20:19:00+00:00",
       "ts_fim": "2026-10-06T20:23:22+00:00",
-      "idade_horas": 1588.7,
+      "idade_horas": 1594.7,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 262,
@@ -249456,7 +250652,7 @@
       "fim": "2026-10-06T12:15:07-03:00",
       "ts": "2026-10-06T15:11:13+00:00",
       "ts_fim": "2026-10-06T15:15:07+00:00",
-      "idade_horas": 1593.8,
+      "idade_horas": 1599.8,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 234,
@@ -250449,7 +251645,7 @@
       "fim": "2026-10-06T04:36:58-03:00",
       "ts": "2026-10-06T07:33:58+00:00",
       "ts_fim": "2026-10-06T07:36:58+00:00",
-      "idade_horas": 1601.5,
+      "idade_horas": 1607.4,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 180,
@@ -251442,7 +252638,7 @@
       "fim": "2026-10-05T21:52:08-03:00",
       "ts": "2026-10-06T00:48:34+00:00",
       "ts_fim": "2026-10-06T00:52:08+00:00",
-      "idade_horas": 1608.2,
+      "idade_horas": 1614.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 213,
@@ -252435,7 +253631,7 @@
       "fim": "2026-10-05T15:30:51-03:00",
       "ts": "2026-10-05T18:26:50+00:00",
       "ts_fim": "2026-10-05T18:30:51+00:00",
-      "idade_horas": 1614.6,
+      "idade_horas": 1620.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 240,
@@ -253428,7 +254624,7 @@
       "fim": "2026-10-05T06:05:54-03:00",
       "ts": "2026-10-05T09:02:45+00:00",
       "ts_fim": "2026-10-05T09:05:54+00:00",
-      "idade_horas": 1624.0,
+      "idade_horas": 1629.9,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 188,
@@ -254421,7 +255617,7 @@
       "fim": "2026-10-04T23:02:28-03:00",
       "ts": "2026-10-05T02:00:05+00:00",
       "ts_fim": "2026-10-05T02:02:28+00:00",
-      "idade_horas": 1631.0,
+      "idade_horas": 1637.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 142,
@@ -255392,7 +256588,7 @@
       "fim": "2026-10-04T20:14:34-03:00",
       "ts": "2026-10-04T23:08:46+00:00",
       "ts_fim": "2026-10-04T23:14:34+00:00",
-      "idade_horas": 1633.8,
+      "idade_horas": 1639.8,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 347,
@@ -256388,7 +257584,7 @@
       "fim": "2026-10-04T16:39:50-03:00",
       "ts": "2026-10-04T19:36:23+00:00",
       "ts_fim": "2026-10-04T19:39:50+00:00",
-      "idade_horas": 1637.4,
+      "idade_horas": 1643.4,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 206,
@@ -257381,7 +258577,7 @@
       "fim": "2026-10-04T12:25:06-03:00",
       "ts": "2026-10-04T15:21:53+00:00",
       "ts_fim": "2026-10-04T15:25:06+00:00",
-      "idade_horas": 1641.7,
+      "idade_horas": 1647.6,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 192,
@@ -258374,7 +259570,7 @@
       "fim": "2026-10-04T06:49:12-03:00",
       "ts": "2026-10-04T09:46:19+00:00",
       "ts_fim": "2026-10-04T09:49:12+00:00",
-      "idade_horas": 1647.3,
+      "idade_horas": 1653.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 173,
@@ -259367,7 +260563,7 @@
       "fim": "2026-10-03T23:41:59-03:00",
       "ts": "2026-10-04T02:38:19+00:00",
       "ts_fim": "2026-10-04T02:41:59+00:00",
-      "idade_horas": 1654.4,
+      "idade_horas": 1660.3,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 220,
@@ -260360,7 +261556,7 @@
       "fim": "2026-10-03T20:06:37-03:00",
       "ts": "2026-10-03T23:03:11+00:00",
       "ts_fim": "2026-10-03T23:06:37+00:00",
-      "idade_horas": 1658.0,
+      "idade_horas": 1663.9,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 206,
@@ -261353,7 +262549,7 @@
       "fim": "2026-10-03T17:00:23-03:00",
       "ts": "2026-10-03T19:57:26+00:00",
       "ts_fim": "2026-10-03T20:00:23+00:00",
-      "idade_horas": 1661.1,
+      "idade_horas": 1667.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 176,
@@ -262346,7 +263542,7 @@
       "fim": "2026-10-03T14:18:51-03:00",
       "ts": "2026-10-03T17:15:55+00:00",
       "ts_fim": "2026-10-03T17:18:51+00:00",
-      "idade_horas": 1663.8,
+      "idade_horas": 1669.7,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 175,
@@ -263339,7 +264535,7 @@
       "fim": "2026-10-03T09:37:50-03:00",
       "ts": "2026-10-03T12:33:15+00:00",
       "ts_fim": "2026-10-03T12:37:50+00:00",
-      "idade_horas": 1668.5,
+      "idade_horas": 1674.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 274,
@@ -264339,7 +265535,7 @@
       "fim": "2026-10-03T03:35:53-03:00",
       "ts": "2026-10-03T06:32:07+00:00",
       "ts_fim": "2026-10-03T06:35:53+00:00",
-      "idade_horas": 1674.5,
+      "idade_horas": 1680.4,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 226,
@@ -265332,7 +266528,7 @@
       "fim": "2026-10-02T21:33:17-03:00",
       "ts": "2026-10-03T00:29:51+00:00",
       "ts_fim": "2026-10-03T00:33:17+00:00",
-      "idade_horas": 1680.5,
+      "idade_horas": 1686.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 206,
@@ -266325,7 +267521,7 @@
       "fim": "2026-10-02T17:47:19-03:00",
       "ts": "2026-10-02T20:44:04+00:00",
       "ts_fim": "2026-10-02T20:47:19+00:00",
-      "idade_horas": 1684.3,
+      "idade_horas": 1690.3,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 195,
@@ -267318,7 +268514,7 @@
       "fim": "2026-10-02T12:51:47-03:00",
       "ts": "2026-10-02T15:48:18+00:00",
       "ts_fim": "2026-10-02T15:51:47+00:00",
-      "idade_horas": 1689.2,
+      "idade_horas": 1695.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 209,
@@ -268311,7 +269507,7 @@
       "fim": "2026-10-02T11:56:07-03:00",
       "ts": "2026-10-02T14:52:28+00:00",
       "ts_fim": "2026-10-02T14:56:07+00:00",
-      "idade_horas": 1690.2,
+      "idade_horas": 1696.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 219,
@@ -269318,7 +270514,7 @@
       "fim": "2026-10-02T05:37:45-03:00",
       "ts": "2026-10-02T08:34:48+00:00",
       "ts_fim": "2026-10-02T08:37:45+00:00",
-      "idade_horas": 1696.5,
+      "idade_horas": 1702.4,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 177,
@@ -270311,7 +271507,7 @@
       "fim": "2026-10-01T23:18:02-03:00",
       "ts": "2026-10-02T02:15:02+00:00",
       "ts_fim": "2026-10-02T02:18:02+00:00",
-      "idade_horas": 1702.8,
+      "idade_horas": 1708.7,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 180,
@@ -271304,7 +272500,7 @@
       "fim": "2026-10-01T20:15:20-03:00",
       "ts": "2026-10-01T23:11:54+00:00",
       "ts_fim": "2026-10-01T23:15:20+00:00",
-      "idade_horas": 1705.8,
+      "idade_horas": 1711.8,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 206,
@@ -272297,7 +273493,7 @@
       "fim": "2026-10-01T15:56:27-03:00",
       "ts": "2026-10-01T18:53:14+00:00",
       "ts_fim": "2026-10-01T18:56:27+00:00",
-      "idade_horas": 1710.1,
+      "idade_horas": 1716.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 192,
@@ -273290,7 +274486,7 @@
       "fim": "2026-10-01T12:33:25-03:00",
       "ts": "2026-10-01T15:30:31+00:00",
       "ts_fim": "2026-10-01T15:33:25+00:00",
-      "idade_horas": 1713.5,
+      "idade_horas": 1719.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 174,
@@ -274283,7 +275479,7 @@
       "fim": "2026-10-01T12:27:04-03:00",
       "ts": "2026-10-01T15:23:53+00:00",
       "ts_fim": "2026-10-01T15:27:04+00:00",
-      "idade_horas": 1713.6,
+      "idade_horas": 1719.6,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 191,
@@ -275276,7 +276472,7 @@
       "fim": "2026-09-30T20:51:23-03:00",
       "ts": "2026-09-30T23:48:24+00:00",
       "ts_fim": "2026-09-30T23:51:23+00:00",
-      "idade_horas": 1729.2,
+      "idade_horas": 1735.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 179,
@@ -276269,7 +277465,7 @@
       "fim": "2026-09-30T16:25:05-03:00",
       "ts": "2026-09-30T19:18:54+00:00",
       "ts_fim": "2026-09-30T19:25:05+00:00",
-      "idade_horas": 1733.7,
+      "idade_horas": 1739.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 371,
@@ -277264,7 +278460,7 @@
       "fim": "2026-09-30T13:15:04-03:00",
       "ts": "2026-09-30T16:10:57+00:00",
       "ts_fim": "2026-09-30T16:15:04+00:00",
-      "idade_horas": 1736.8,
+      "idade_horas": 1742.8,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 246,
@@ -278263,7 +279459,7 @@
       "fim": "2026-09-29T12:54:10-03:00",
       "ts": "2026-09-29T15:50:53+00:00",
       "ts_fim": "2026-09-29T15:54:10+00:00",
-      "idade_horas": 1761.2,
+      "idade_horas": 1767.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 196,
@@ -279256,7 +280452,7 @@
       "fim": "2026-09-29T05:31:41-03:00",
       "ts": "2026-09-29T08:29:13+00:00",
       "ts_fim": "2026-09-29T08:31:41+00:00",
-      "idade_horas": 1768.6,
+      "idade_horas": 1774.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 148,
@@ -279851,7 +281047,7 @@
       "fim": "2026-09-28T22:59:20-03:00",
       "ts": "2026-09-29T01:56:32+00:00",
       "ts_fim": "2026-09-29T01:59:20+00:00",
-      "idade_horas": 1775.1,
+      "idade_horas": 1781.1,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 167,
@@ -280451,7 +281647,7 @@
       "fim": "2026-09-28T19:04:22-03:00",
       "ts": "2026-09-28T21:59:52+00:00",
       "ts_fim": "2026-09-28T22:04:22+00:00",
-      "idade_horas": 1779.0,
+      "idade_horas": 1785.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 269,
@@ -281368,7 +282564,7 @@
       "fim": "2026-09-28T12:30:22-03:00",
       "ts": "2026-09-28T15:26:54+00:00",
       "ts_fim": "2026-09-28T15:30:22+00:00",
-      "idade_horas": 1785.6,
+      "idade_horas": 1791.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 207,
@@ -282362,7 +283558,7 @@
       "fim": "2026-09-28T03:55:52-03:00",
       "ts": "2026-09-28T06:52:51+00:00",
       "ts_fim": "2026-09-28T06:55:52+00:00",
-      "idade_horas": 1794.2,
+      "idade_horas": 1800.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 181,
@@ -283356,7 +284552,7 @@
       "fim": "2026-09-27T21:49:20-03:00",
       "ts": "2026-09-28T00:45:13+00:00",
       "ts_fim": "2026-09-28T00:49:20+00:00",
-      "idade_horas": 1800.3,
+      "idade_horas": 1806.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 246,
@@ -284350,7 +285546,7 @@
       "fim": "2026-09-27T19:13:10-03:00",
       "ts": "2026-09-27T22:09:48+00:00",
       "ts_fim": "2026-09-27T22:13:10+00:00",
-      "idade_horas": 1802.9,
+      "idade_horas": 1808.8,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 202,
@@ -285344,7 +286540,7 @@
       "fim": "2026-09-27T15:26:01-03:00",
       "ts": "2026-09-27T18:23:16+00:00",
       "ts_fim": "2026-09-27T18:26:01+00:00",
-      "idade_horas": 1806.7,
+      "idade_horas": 1812.6,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 164,
@@ -286338,7 +287534,7 @@
       "fim": "2026-09-27T11:01:26-03:00",
       "ts": "2026-09-27T13:57:47+00:00",
       "ts_fim": "2026-09-27T14:01:26+00:00",
-      "idade_horas": 1811.1,
+      "idade_horas": 1817.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 219,
@@ -287332,7 +288528,7 @@
       "fim": "2026-09-27T05:11:09-03:00",
       "ts": "2026-09-27T08:08:54+00:00",
       "ts_fim": "2026-09-27T08:11:09+00:00",
-      "idade_horas": 1816.9,
+      "idade_horas": 1822.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 134,
@@ -288304,7 +289500,7 @@
       "fim": "2026-09-26T22:29:38-03:00",
       "ts": "2026-09-27T01:26:24+00:00",
       "ts_fim": "2026-09-27T01:29:38+00:00",
-      "idade_horas": 1823.6,
+      "idade_horas": 1829.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 193,
@@ -289298,7 +290494,7 @@
       "fim": "2026-09-26T19:52:15-03:00",
       "ts": "2026-09-26T22:49:15+00:00",
       "ts_fim": "2026-09-26T22:52:15+00:00",
-      "idade_horas": 1826.2,
+      "idade_horas": 1832.2,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 180,
@@ -290255,7 +291451,7 @@
       "fim": "2026-09-26T16:54:47-03:00",
       "ts": "2026-09-26T19:51:20+00:00",
       "ts_fim": "2026-09-26T19:54:47+00:00",
-      "idade_horas": 1829.2,
+      "idade_horas": 1835.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 206,
@@ -291249,7 +292445,7 @@
       "fim": "2026-09-26T14:13:01-03:00",
       "ts": "2026-09-26T17:09:49+00:00",
       "ts_fim": "2026-09-26T17:13:01+00:00",
-      "idade_horas": 1831.9,
+      "idade_horas": 1837.8,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 191,
@@ -292243,7 +293439,7 @@
       "fim": "2026-09-26T10:08:15-03:00",
       "ts": "2026-09-26T13:04:44+00:00",
       "ts_fim": "2026-09-26T13:08:15+00:00",
-      "idade_horas": 1836.0,
+      "idade_horas": 1841.9,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 211,
@@ -293237,7 +294433,7 @@
       "fim": "2026-09-26T04:43:25-03:00",
       "ts": "2026-09-26T07:40:12+00:00",
       "ts_fim": "2026-09-26T07:43:25+00:00",
-      "idade_horas": 1841.4,
+      "idade_horas": 1847.3,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 192,
@@ -294231,7 +295427,7 @@
       "fim": "2026-09-25T22:35:40-03:00",
       "ts": "2026-09-26T01:32:49+00:00",
       "ts_fim": "2026-09-26T01:35:40+00:00",
-      "idade_horas": 1847.5,
+      "idade_horas": 1853.4,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 170,
@@ -295225,7 +296421,7 @@
       "fim": "2026-09-25T19:21:39-03:00",
       "ts": "2026-09-25T22:19:25+00:00",
       "ts_fim": "2026-09-25T22:21:39+00:00",
-      "idade_horas": 1850.7,
+      "idade_horas": 1856.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 134,
@@ -296197,7 +297393,7 @@
       "fim": "2026-09-25T15:38:25-03:00",
       "ts": "2026-09-25T18:36:00+00:00",
       "ts_fim": "2026-09-25T18:38:25+00:00",
-      "idade_horas": 1854.4,
+      "idade_horas": 1860.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 144,
@@ -297169,7 +298365,7 @@
       "fim": "2026-09-25T10:50:13-03:00",
       "ts": "2026-09-25T13:46:34+00:00",
       "ts_fim": "2026-09-25T13:50:13+00:00",
-      "idade_horas": 1859.3,
+      "idade_horas": 1865.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 218,
@@ -298163,7 +299359,7 @@
       "fim": "2026-09-25T04:50:29-03:00",
       "ts": "2026-09-25T07:47:27+00:00",
       "ts_fim": "2026-09-25T07:50:29+00:00",
-      "idade_horas": 1865.2,
+      "idade_horas": 1871.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 182,
@@ -299157,7 +300353,7 @@
       "fim": "2026-09-24T22:33:24-03:00",
       "ts": "2026-09-25T01:29:37+00:00",
       "ts_fim": "2026-09-25T01:33:24+00:00",
-      "idade_horas": 1871.5,
+      "idade_horas": 1877.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 227,
@@ -300151,7 +301347,7 @@
       "fim": "2026-09-24T19:26:05-03:00",
       "ts": "2026-09-24T22:23:34+00:00",
       "ts_fim": "2026-09-24T22:26:05+00:00",
-      "idade_horas": 1874.7,
+      "idade_horas": 1880.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 150,
@@ -301123,7 +302319,7 @@
       "fim": "2026-09-24T16:12:32-03:00",
       "ts": "2026-09-24T19:09:21+00:00",
       "ts_fim": "2026-09-24T19:12:32+00:00",
-      "idade_horas": 1877.9,
+      "idade_horas": 1883.8,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 190,
@@ -302117,7 +303313,7 @@
       "fim": "2026-09-24T12:08:52-03:00",
       "ts": "2026-09-24T15:05:28+00:00",
       "ts_fim": "2026-09-24T15:08:52+00:00",
-      "idade_horas": 1881.9,
+      "idade_horas": 1887.9,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 203,
@@ -303111,7 +304307,7 @@
       "fim": "2026-09-24T07:03:34-03:00",
       "ts": "2026-09-24T10:00:39+00:00",
       "ts_fim": "2026-09-24T10:03:34+00:00",
-      "idade_horas": 1887.0,
+      "idade_horas": 1893.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 174,
@@ -304105,7 +305301,7 @@
       "fim": "2026-09-24T01:52:03-03:00",
       "ts": "2026-09-24T04:49:03+00:00",
       "ts_fim": "2026-09-24T04:52:03+00:00",
-      "idade_horas": 1892.2,
+      "idade_horas": 1898.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 180,
@@ -305099,7 +306295,7 @@
       "fim": "2026-09-23T20:44:44-03:00",
       "ts": "2026-09-23T23:41:28+00:00",
       "ts_fim": "2026-09-23T23:44:44+00:00",
-      "idade_horas": 1897.3,
+      "idade_horas": 1903.3,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 195,
@@ -306093,7 +307289,7 @@
       "fim": "2026-09-23T17:24:54-03:00",
       "ts": "2026-09-23T20:21:24+00:00",
       "ts_fim": "2026-09-23T20:24:54+00:00",
-      "idade_horas": 1900.7,
+      "idade_horas": 1906.6,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 209,
@@ -307087,7 +308283,7 @@
       "fim": "2026-09-23T14:01:37-03:00",
       "ts": "2026-09-23T16:57:14+00:00",
       "ts_fim": "2026-09-23T17:01:37+00:00",
-      "idade_horas": 1904.1,
+      "idade_horas": 1910.0,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 263,
@@ -308085,7 +309281,7 @@
       "fim": "2026-09-23T08:39:02-03:00",
       "ts": "2026-09-23T11:34:47+00:00",
       "ts_fim": "2026-09-23T11:39:02+00:00",
-      "idade_horas": 1909.4,
+      "idade_horas": 1915.4,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 254,
@@ -309042,7 +310238,7 @@
       "fim": "2026-09-23T03:01:01-03:00",
       "ts": "2026-09-23T05:57:50+00:00",
       "ts_fim": "2026-09-23T06:01:01+00:00",
-      "idade_horas": 1915.1,
+      "idade_horas": 1921.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 191,
@@ -310036,7 +311232,7 @@
       "fim": "2026-09-22T21:35:16-03:00",
       "ts": "2026-09-23T00:32:26+00:00",
       "ts_fim": "2026-09-23T00:35:16+00:00",
-      "idade_horas": 1920.5,
+      "idade_horas": 1926.5,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 169,
@@ -310987,7 +312183,7 @@
       "fim": "2026-09-22T18:24:24-03:00",
       "ts": "2026-09-22T21:17:59+00:00",
       "ts_fim": "2026-09-22T21:24:24+00:00",
-      "idade_horas": 1923.7,
+      "idade_horas": 1929.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 385,
@@ -311919,7 +313115,7 @@
       "fim": "2026-09-22T15:07:05-03:00",
       "ts": "2026-09-22T18:04:45+00:00",
       "ts_fim": "2026-09-22T18:07:05+00:00",
-      "idade_horas": 1927.0,
+      "idade_horas": 1932.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 140,
@@ -312891,7 +314087,7 @@
       "fim": "2026-09-22T10:27:22-03:00",
       "ts": "2026-09-22T13:24:28+00:00",
       "ts_fim": "2026-09-22T13:27:22+00:00",
-      "idade_horas": 1931.6,
+      "idade_horas": 1937.6,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 174,
@@ -313885,7 +315081,7 @@
       "fim": "2026-09-22T04:45:04-03:00",
       "ts": "2026-09-22T07:42:05+00:00",
       "ts_fim": "2026-09-22T07:45:04+00:00",
-      "idade_horas": 1937.3,
+      "idade_horas": 1943.3,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 178,
@@ -314879,7 +316075,7 @@
       "fim": "2026-09-21T22:41:25-03:00",
       "ts": "2026-09-22T01:38:27+00:00",
       "ts_fim": "2026-09-22T01:41:25+00:00",
-      "idade_horas": 1943.4,
+      "idade_horas": 1949.4,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 178,
@@ -315873,7 +317069,7 @@
       "fim": "2026-09-21T20:18:51-03:00",
       "ts": "2026-09-21T23:16:35+00:00",
       "ts_fim": "2026-09-21T23:18:51+00:00",
-      "idade_horas": 1945.8,
+      "idade_horas": 1951.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 135,
@@ -316845,7 +318041,7 @@
       "fim": "2026-09-21T16:30:08-03:00",
       "ts": "2026-09-21T19:27:10+00:00",
       "ts_fim": "2026-09-21T19:30:08+00:00",
-      "idade_horas": 1949.6,
+      "idade_horas": 1955.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 178,
@@ -317839,7 +319035,7 @@
       "fim": "2026-09-21T11:11:34-03:00",
       "ts": "2026-09-21T14:07:59+00:00",
       "ts_fim": "2026-09-21T14:11:34+00:00",
-      "idade_horas": 1954.9,
+      "idade_horas": 1960.8,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 215,
@@ -318833,7 +320029,7 @@
       "fim": "2026-09-21T03:22:21-03:00",
       "ts": "2026-09-21T06:19:58+00:00",
       "ts_fim": "2026-09-21T06:22:21+00:00",
-      "idade_horas": 1962.7,
+      "idade_horas": 1968.7,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 143,
@@ -319805,7 +321001,7 @@
       "fim": "2026-09-20T22:12:52-03:00",
       "ts": "2026-09-21T01:08:56+00:00",
       "ts_fim": "2026-09-21T01:12:52+00:00",
-      "idade_horas": 1967.9,
+      "idade_horas": 1973.8,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 236,
@@ -320799,7 +321995,7 @@
       "fim": "2026-09-20T20:19:32-03:00",
       "ts": "2026-09-20T23:15:05+00:00",
       "ts_fim": "2026-09-20T23:19:32+00:00",
-      "idade_horas": 1969.8,
+      "idade_horas": 1975.7,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 266,
@@ -321793,7 +322989,7 @@
       "fim": "2026-09-20T17:51:33-03:00",
       "ts": "2026-09-20T20:48:33+00:00",
       "ts_fim": "2026-09-20T20:51:33+00:00",
-      "idade_horas": 1972.2,
+      "idade_horas": 1978.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 179,
@@ -322787,7 +323983,7 @@
       "fim": "2026-09-20T15:53:12-03:00",
       "ts": "2026-09-20T18:50:59+00:00",
       "ts_fim": "2026-09-20T18:53:12+00:00",
-      "idade_horas": 1974.2,
+      "idade_horas": 1980.2,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 132,
@@ -323759,7 +324955,7 @@
       "fim": "2026-09-20T15:44:29-03:00",
       "ts": "2026-09-20T18:37:29+00:00",
       "ts_fim": "2026-09-20T18:44:29+00:00",
-      "idade_horas": 1974.3,
+      "idade_horas": 1980.3,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 419,
@@ -324290,7 +325486,7 @@
       "fim": "2026-09-20T15:24:08-03:00",
       "ts": "2026-09-20T18:00:37+00:00",
       "ts_fim": "2026-09-20T18:24:08+00:00",
-      "idade_horas": 1974.7,
+      "idade_horas": 1980.6,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 1411,
@@ -324918,7 +326114,7 @@
       "fim": "2026-09-20T14:02:36-03:00",
       "ts": "2026-09-20T16:59:09+00:00",
       "ts_fim": "2026-09-20T17:02:36+00:00",
-      "idade_horas": 1976.0,
+      "idade_horas": 1982.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 207,
@@ -325897,7 +327093,7 @@
       "fim": "2026-09-20T11:17:22-03:00",
       "ts": "2026-09-20T14:14:11+00:00",
       "ts_fim": "2026-09-20T14:17:22+00:00",
-      "idade_horas": 1978.8,
+      "idade_horas": 1984.8,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 190,
@@ -326876,7 +328072,7 @@
       "fim": "2026-09-18T11:35:09-03:00",
       "ts": "2026-09-18T14:31:05+00:00",
       "ts_fim": "2026-09-18T14:35:09+00:00",
-      "idade_horas": 2026.5,
+      "idade_horas": 2032.5,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 243,
@@ -327855,7 +329051,7 @@
       "fim": "2026-09-17T20:45:35-03:00",
       "ts": "2026-09-17T23:41:49+00:00",
       "ts_fim": "2026-09-17T23:45:35+00:00",
-      "idade_horas": 2041.3,
+      "idade_horas": 2047.3,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 226,
@@ -328807,7 +330003,7 @@
       "fim": "2026-09-17T15:08:40-03:00",
       "ts": "2026-09-17T17:45:10+00:00",
       "ts_fim": "2026-09-17T18:08:40+00:00",
-      "idade_horas": 2046.9,
+      "idade_horas": 2052.9,
       "tipo": "atualizacao",
       "status": "parcial",
       "duracao_segundos": 1410,
@@ -329293,7 +330489,7 @@
       "fim": "2026-09-17T12:02:34-03:00",
       "ts": "2026-09-17T14:59:28+00:00",
       "ts_fim": "2026-09-17T15:02:34+00:00",
-      "idade_horas": 2050.0,
+      "idade_horas": 2056.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 185,
@@ -329791,7 +330987,7 @@
       "fim": "2026-09-16T20:53:36-03:00",
       "ts": "2026-09-16T23:51:13+00:00",
       "ts_fim": "2026-09-16T23:53:36+00:00",
-      "idade_horas": 2065.2,
+      "idade_horas": 2071.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 143,
@@ -330289,7 +331485,7 @@
       "fim": "2026-09-16T14:47:13-03:00",
       "ts": "2026-09-16T17:45:02+00:00",
       "ts_fim": "2026-09-16T17:47:13+00:00",
-      "idade_horas": 2071.3,
+      "idade_horas": 2077.3,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 130,
@@ -330787,7 +331983,7 @@
       "fim": "2026-09-16T12:00:58-03:00",
       "ts": "2026-09-16T14:58:03+00:00",
       "ts_fim": "2026-09-16T15:00:58+00:00",
-      "idade_horas": 2074.1,
+      "idade_horas": 2080.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 175,
@@ -331285,7 +332481,7 @@
       "fim": "2026-09-15T21:05:38-03:00",
       "ts": "2026-09-15T23:42:41+00:00",
       "ts_fim": "2026-09-16T00:05:38+00:00",
-      "idade_horas": 2089.0,
+      "idade_horas": 2094.9,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 1376,
@@ -331756,7 +332952,7 @@
       "fim": "2026-09-15T14:48:41-03:00",
       "ts": "2026-09-15T17:46:17+00:00",
       "ts_fim": "2026-09-15T17:48:41+00:00",
-      "idade_horas": 2095.3,
+      "idade_horas": 2101.2,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 144,
@@ -332254,7 +333450,7 @@
       "fim": "2026-09-15T12:02:20-03:00",
       "ts": "2026-09-15T14:59:55+00:00",
       "ts_fim": "2026-09-15T15:02:20+00:00",
-      "idade_horas": 2098.1,
+      "idade_horas": 2104.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 144,
@@ -332752,7 +333948,7 @@
       "fim": "2026-09-14T21:02:08-03:00",
       "ts": "2026-09-14T23:59:06+00:00",
       "ts_fim": "2026-09-15T00:02:08+00:00",
-      "idade_horas": 2113.1,
+      "idade_horas": 2119.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 181,
@@ -333250,7 +334446,7 @@
       "fim": "2026-09-14T18:05:38-03:00",
       "ts": "2026-09-14T21:03:20+00:00",
       "ts_fim": "2026-09-14T21:05:38+00:00",
-      "idade_horas": 2116.0,
+      "idade_horas": 2121.9,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 138,
@@ -333753,7 +334949,7 @@
       "fim": "2026-09-14T13:24:35-03:00",
       "ts": "2026-09-14T16:22:06+00:00",
       "ts_fim": "2026-09-14T16:24:35+00:00",
-      "idade_horas": 2120.7,
+      "idade_horas": 2126.6,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 149,
@@ -334251,7 +335447,7 @@
       "fim": "2026-09-13T11:25:21-03:00",
       "ts": "2026-09-13T14:22:35+00:00",
       "ts_fim": "2026-09-13T14:25:21+00:00",
-      "idade_horas": 2146.7,
+      "idade_horas": 2152.6,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 165,
@@ -334749,7 +335945,7 @@
       "fim": "2026-09-12T10:59:39-03:00",
       "ts": "2026-09-12T13:36:15+00:00",
       "ts_fim": "2026-09-12T13:59:39+00:00",
-      "idade_horas": 2171.1,
+      "idade_horas": 2177.0,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 1403,
@@ -335220,7 +336416,7 @@
       "fim": "2026-09-11T11:28:31-03:00",
       "ts": "2026-09-11T14:25:39+00:00",
       "ts_fim": "2026-09-11T14:28:31+00:00",
-      "idade_horas": 2194.6,
+      "idade_horas": 2200.6,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 172,
@@ -335718,7 +336914,7 @@
       "fim": "2026-09-10T13:39:49-03:00",
       "ts": "2026-09-10T16:35:09+00:00",
       "ts_fim": "2026-09-10T16:39:49+00:00",
-      "idade_horas": 2216.4,
+      "idade_horas": 2222.4,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": 280,
@@ -336221,7 +337417,7 @@
       "fim": null,
       "ts": "2026-09-10T02:58:22+00:00",
       "ts_fim": null,
-      "idade_horas": 2230.1,
+      "idade_horas": 2236.1,
       "tipo": "atualizacao",
       "status": "concluida",
       "duracao_segundos": null,
@@ -336257,7 +337453,7 @@
       "fim": null,
       "ts": "2026-09-08T03:00:00+00:00",
       "ts_fim": null,
-      "idade_horas": 2278.1,
+      "idade_horas": 2284.0,
       "tipo": "bootstrap",
       "status": "concluida",
       "duracao_segundos": null,
@@ -336289,15 +337485,15 @@
     }
   ],
   "ultima": {
-    "id": "run_2026_12_11_2201",
-    "data_hora": "2026-12-11T22:01:53-03:00",
-    "fim": "2026-12-11T22:05:23-03:00",
-    "ts": "2026-12-12T01:01:53+00:00",
-    "ts_fim": "2026-12-12T01:05:23+00:00",
+    "id": "run_2026_12_12_0357",
+    "data_hora": "2026-12-12T03:57:18-03:00",
+    "fim": "2026-12-12T04:02:24-03:00",
+    "ts": "2026-12-12T06:57:18+00:00",
+    "ts_fim": "2026-12-12T07:02:24+00:00",
     "idade_horas": 0.0,
     "tipo": "atualizacao",
     "status": "parcial",
-    "duracao_segundos": 209,
+    "duracao_segundos": 306,
     "orcamento_segundos": 1500,
     "verificadas": 189,
     "monitoradas": 187,
@@ -336308,88 +337504,88 @@
     "eventos": 0,
     "cobertura_pct": 100.0,
     "erros": 0,
-    "chamadas_http": 640,
-    "cache_http": 65,
+    "chamadas_http": 641,
+    "cache_http": 64,
     "falhas_http": 0,
-    "tempo_rede_s": 450.89,
+    "tempo_rede_s": 507.38,
     "por_endpoint": {
       "camara:deputados/{id}": {
-        "chamadas": 42,
+        "chamadas": 43,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 21.06
+        "tempo_total": 23.11
       },
       "camara:eventos": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.15
+        "tempo_total": 1.93
       },
       "camara:proposicoes": {
         "chamadas": 17,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 19.26
+        "tempo_total": 23.79
       },
       "camara:proposicoes/{id}": {
         "chamadas": 170,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 103.03
+        "tempo_total": 117.73
       },
       "camara:proposicoes/{id}/tramitacoes": {
         "chamadas": 157,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 93.03
+        "tempo_total": 104.5
       },
       "camara:proposicoes/{id}/votacoes": {
         "chamadas": 157,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 102.43
+        "tempo_total": 121.15
       },
       "senado:138790": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.91
+        "tempo_total": 0.97
       },
       "senado:139586": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.94
+        "tempo_total": 0.97
       },
       "senado:147434": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.92
+        "tempo_total": 0.98
       },
       "senado:157233": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.1
+        "tempo_total": 1.41
       },
       "senado:158816": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.99
+        "tempo_total": 1.05
       },
       "senado:164831": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.91
+        "tempo_total": 0.99
       },
       "senado:172683": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.9
+        "tempo_total": 0.98
       },
       "senado:172783": {
         "chamadas": 1,
@@ -336401,439 +337597,439 @@
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.16
+        "tempo_total": 0.96
       },
       "senado:172856": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.91
+        "tempo_total": 1.1
       },
       "senado:172900": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.92
+        "tempo_total": 0.96
       },
       "senado:172910": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.94
+        "tempo_total": 0.98
       },
       "senado:172996": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.15
+        "tempo_total": 1.42
       },
       "senado:173016": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.9
+        "tempo_total": 1.25
       },
       "senado:173045": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.15
+        "tempo_total": 0.98
       },
       "senado:173133": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.15
+        "tempo_total": 0.97
       },
       "senado:173258": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.44
+        "tempo_total": 0.97
       },
       "senado:173322": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.02
+        "tempo_total": 1.07
       },
       "senado:173474": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.04
+        "tempo_total": 2.13
       },
       "senado:173567": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.99
+        "tempo_total": 1.41
       },
       "senado:173616": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.27
+        "tempo_total": 1.67
       },
       "senado:174154": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.96
+        "tempo_total": 1.26
       },
       "senado:174212": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.01
+        "tempo_total": 1.14
       },
       "senado:174481": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.06
+        "tempo_total": 1.29
       },
       "senado:174521": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.93
+        "tempo_total": 1.25
       },
       "senado:174866": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.93
+        "tempo_total": 1.2
       },
       "senado:174922": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.43
+        "tempo_total": 1.38
       },
       "senado:174923": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.01
+        "tempo_total": 0.97
       },
       "senado:175362": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.54
+        "tempo_total": 0.97
       },
       "senado:176161": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.93
+        "tempo_total": 0.99
       },
       "senado:176384": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.09
+        "tempo_total": 1.05
       },
       "senado:176454": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.93
+        "tempo_total": 0.98
       },
       "senado:movimentacoes/138790": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 2.21
+        "tempo_total": 2.05
       },
       "senado:movimentacoes/139586": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 2.26
+        "tempo_total": 2.04
       },
       "senado:movimentacoes/147434": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 2.26
+        "tempo_total": 2.36
       },
       "senado:movimentacoes/157233": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 2.8
+        "tempo_total": 2.0
       },
       "senado:movimentacoes/158816": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 2.33
+        "tempo_total": 2.37
       },
       "senado:movimentacoes/164831": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.43
+        "tempo_total": 1.31
       },
       "senado:movimentacoes/172683": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.96
+        "tempo_total": 1.03
       },
       "senado:movimentacoes/172783": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.03
+        "tempo_total": 1.1
       },
       "senado:movimentacoes/172838": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.29
+        "tempo_total": 0.96
       },
       "senado:movimentacoes/172856": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.98
+        "tempo_total": 1.12
       },
       "senado:movimentacoes/172900": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.98
+        "tempo_total": 0.96
       },
       "senado:movimentacoes/172910": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.04
+        "tempo_total": 1.27
       },
       "senado:movimentacoes/172996": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.3
+        "tempo_total": 1.37
       },
       "senado:movimentacoes/173016": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.09
+        "tempo_total": 1.3
       },
       "senado:movimentacoes/173045": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.99
+        "tempo_total": 1.06
       },
       "senado:movimentacoes/173133": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.29
+        "tempo_total": 1.2
       },
       "senado:movimentacoes/173258": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.04
+        "tempo_total": 1.74
       },
       "senado:movimentacoes/173322": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.01
+        "tempo_total": 1.77
       },
       "senado:movimentacoes/173474": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.01
+        "tempo_total": 1.21
       },
       "senado:movimentacoes/173567": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.06
+        "tempo_total": 1.15
       },
       "senado:movimentacoes/173616": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.14
+        "tempo_total": 1.31
       },
       "senado:movimentacoes/174154": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.0
+        "tempo_total": 0.97
       },
       "senado:movimentacoes/174212": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.16
+        "tempo_total": 1.64
       },
       "senado:movimentacoes/174481": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.12
+        "tempo_total": 1.18
       },
       "senado:movimentacoes/174521": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.0
+        "tempo_total": 1.35
       },
       "senado:movimentacoes/174866": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.99
+        "tempo_total": 1.27
       },
       "senado:movimentacoes/174922": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.26
+        "tempo_total": 1.06
       },
       "senado:movimentacoes/174923": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.18
+        "tempo_total": 1.32
       },
       "senado:movimentacoes/175362": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.22
+        "tempo_total": 1.09
       },
       "senado:movimentacoes/176161": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.97
+        "tempo_total": 1.3
       },
       "senado:movimentacoes/176384": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.49
+        "tempo_total": 1.53
       },
       "senado:movimentacoes/176454": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.1
+        "tempo_total": 1.02
       },
       "senado:pesquisa/lista": {
         "chamadas": 3,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 3.33
+        "tempo_total": 3.2
       },
       "senado:relatorias/139586": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.91
+        "tempo_total": 0.98
       },
       "senado:relatorias/147434": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.93
+        "tempo_total": 0.97
       },
       "senado:relatorias/157233": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.9
+        "tempo_total": 0.98
       },
       "senado:relatorias/158816": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.9
+        "tempo_total": 1.29
       },
       "senado:relatorias/164831": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.91
+        "tempo_total": 1.2
       },
       "senado:relatorias/172783": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.45
+        "tempo_total": 0.98
       },
       "senado:relatorias/172838": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.99
+        "tempo_total": 0.95
       },
       "senado:relatorias/172856": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.2
+        "tempo_total": 0.98
       },
       "senado:relatorias/172900": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.42
+        "tempo_total": 1.26
       },
       "senado:relatorias/172910": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.21
+        "tempo_total": 0.98
       },
       "senado:relatorias/173016": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.93
+        "tempo_total": 1.6
       },
       "senado:relatorias/173045": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.23
+        "tempo_total": 0.97
       },
       "senado:relatorias/173133": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.11
+        "tempo_total": 0.98
       },
       "senado:relatorias/173258": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.15
+        "tempo_total": 0.98
       },
       "senado:relatorias/173322": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.9
+        "tempo_total": 0.98
       },
       "senado:relatorias/173474": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.08
+        "tempo_total": 0.99
       },
       "senado:relatorias/173567": {
         "chamadas": 1,
@@ -336845,81 +338041,81 @@
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.13
+        "tempo_total": 1.14
       },
       "senado:relatorias/174154": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.05
+        "tempo_total": 1.26
       },
       "senado:relatorias/174212": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.98
+        "tempo_total": 0.99
       },
       "senado:relatorias/174481": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.17
+        "tempo_total": 0.97
       },
       "senado:relatorias/174521": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.92
+        "tempo_total": 0.96
       },
       "senado:relatorias/174866": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 2.0
+        "tempo_total": 1.18
       },
       "senado:relatorias/174922": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.92
+        "tempo_total": 0.98
       },
       "senado:relatorias/174923": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.97
+        "tempo_total": 1.06
       },
       "senado:relatorias/175362": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.9
+        "tempo_total": 0.99
       },
       "senado:relatorias/176161": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 1.16
+        "tempo_total": 1.01
       },
       "senado:relatorias/176384": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.9
+        "tempo_total": 1.29
       },
       "senado:relatorias/176454": {
         "chamadas": 1,
         "falhas": 0,
         "consultas_incompletas": 0,
-        "tempo_total": 0.93
+        "tempo_total": 0.97
       }
     },
     "fases_segundos": {
-      "agenda_eventos": 1.5,
-      "atualizacao_proposicoes": 132.4,
-      "descoberta_camara": 10.3,
-      "descoberta_senado": 4.2,
-      "fontes_multiorgao": 60.3
+      "agenda_eventos": 2.2,
+      "atualizacao_proposicoes": 144.3,
+      "descoberta_camara": 10.9,
+      "descoberta_senado": 4.1,
+      "fontes_multiorgao": 143.8
     },
     "snapshot": {
       "proposicoes_total": 187,
@@ -336944,16 +338140,16 @@
       "anpd": {
         "nome": "ANPD — Autoridade Nacional de Proteção de Dados",
         "status": "ok",
-        "ultima_tentativa": "2026-12-11T22:01:54-03:00",
-        "ultima_execucao_ok": "2026-12-11T22:02:54-03:00",
+        "ultima_tentativa": "2026-12-12T03:57:19-03:00",
+        "ultima_execucao_ok": "2026-12-12T03:59:42-03:00",
         "itens_consultados": 346,
         "itens_relevantes": 103,
         "itens_descartados": 138,
         "itens_duplicados": 105,
         "revisao_pendente": 33,
-        "novidades": 1,
+        "novidades": 0,
         "erros": 0,
-        "duracao_segundos": 9.8,
+        "duracao_segundos": 11.4,
         "endpoints": [
           "https://www.gov.br/anpd/++api++/@search",
           "https://www.gov.br/anpd/++api++/@search",
@@ -337042,12 +338238,12 @@
       "camara": {
         "nome": "Câmara dos Deputados — API de Dados Abertos v2",
         "status": "ok",
-        "ultima_tentativa": "2026-12-11T22:01:53-03:00",
-        "ultima_execucao_ok": "2026-12-11T22:01:53-03:00",
+        "ultima_tentativa": "2026-12-12T03:57:18-03:00",
+        "ultima_execucao_ok": "2026-12-12T03:57:18-03:00",
         "itens_consultados": 162,
         "novidades": 0,
         "erros": 0,
-        "chamadas_http": 544,
+        "chamadas_http": 545,
         "falhas_http": 0,
         "consultas_incompletas": 0,
         "endpoints": [
@@ -337067,8 +338263,8 @@
       "cnj": {
         "nome": "CNJ — Conselho Nacional de Justiça",
         "status": "ok",
-        "ultima_tentativa": "2026-12-11T22:02:03-03:00",
-        "ultima_execucao_ok": "2026-12-11T22:02:54-03:00",
+        "ultima_tentativa": "2026-12-12T03:57:31-03:00",
+        "ultima_execucao_ok": "2026-12-12T03:59:42-03:00",
         "itens_consultados": 130,
         "itens_relevantes": 12,
         "itens_descartados": 118,
@@ -337076,7 +338272,7 @@
         "revisao_pendente": 5,
         "novidades": 0,
         "erros": 0,
-        "duracao_segundos": 4.2,
+        "duracao_segundos": 4.8,
         "endpoints": [
           "https://atos.cnj.jus.br/api/atos",
           "https://atos.cnj.jus.br/api/atos",
@@ -337138,7 +338334,7 @@
       "dou": {
         "nome": "DOU — Diário Oficial da União (Imprensa Nacional)",
         "status": "falha",
-        "ultima_tentativa": "2026-12-11T22:02:11-03:00",
+        "ultima_tentativa": "2026-12-12T03:57:46-03:00",
         "ultima_execucao_ok": "2026-11-25T19:32:24-03:00",
         "itens_consultados": 0,
         "itens_relevantes": 0,
@@ -337147,7 +338343,7 @@
         "revisao_pendente": 0,
         "novidades": 0,
         "erros": 2,
-        "duracao_segundos": 1.3,
+        "duracao_segundos": 1.6,
         "endpoints": [
           "https://www.in.gov.br/consulta/-/buscar/dou"
         ],
@@ -337160,28 +338356,27 @@
           "busca por tema (7 dias)"
         ],
         "canais_opcionais_falhos": [],
-        "erro_detalhe": "busca por tema (7 dias): busca do DOU sem bloco de resultados (layout mudou?): https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=04-12-2026&publishTo=11-12-2026; nenhum canal respondeu — busca por tema (7 dias): busca do DOU sem bloco de resultados (layout mudou?): https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=04-12-2026&publishTo=11-12-2026",
+        "erro_detalhe": "busca por tema (7 dias): busca do DOU sem bloco de resultados (layout mudou?): https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=05-12-2026&publishTo=12-12-2026; nenhum canal respondeu — busca por tema (7 dias): busca do DOU sem bloco de resultados (layout mudou?): https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=05-12-2026&publishTo=12-12-2026",
         "atos_registrados": 1053,
         "atos_descartados_por_retencao": 0
       },
       "mcti": {
         "nome": "MCTI — Ministério da Ciência, Tecnologia e Inovação",
         "status": "parcial",
-        "ultima_tentativa": "2026-12-11T22:02:30-03:00",
+        "ultima_tentativa": "2026-12-12T03:58:06-03:00",
         "ultima_execucao_ok": "2026-11-24T23:27:05-03:00",
-        "itens_consultados": 98,
-        "itens_relevantes": 37,
-        "itens_descartados": 52,
-        "itens_duplicados": 9,
-        "revisao_pendente": 19,
+        "itens_consultados": 58,
+        "itens_relevantes": 17,
+        "itens_descartados": 31,
+        "itens_duplicados": 10,
+        "revisao_pendente": 11,
         "novidades": 0,
-        "erros": 1,
-        "duracao_segundos": 23.2,
+        "erros": 3,
+        "duracao_segundos": 96.0,
         "endpoints": [
           "https://www.in.gov.br/consulta/-/buscar/dou",
           "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias",
-          "https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/Ementario/",
-          "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti"
+          "https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/Ementario/"
         ],
         "canais_detalhe": [
           {
@@ -337190,42 +338385,31 @@
             "itens_brutos": 58,
             "amostra_hierarquia": [],
             "itens_relevantes": 17
-          },
-          {
-            "canal": "portarias e atos publicados (Ementário oficial)",
-            "url": "https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/Ementario/",
-            "itens_brutos": 20,
-            "amostra_hierarquia": [],
-            "itens_relevantes": 9
-          },
-          {
-            "canal": "planos, programas e políticas",
-            "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti",
-            "itens_brutos": 20,
-            "amostra_hierarquia": [],
-            "itens_relevantes": 11
           }
         ],
         "canais_ok": [
-          "notícias institucionais",
-          "portarias e atos publicados (Ementário oficial)",
-          "planos, programas e políticas"
+          "notícias institucionais"
         ],
         "canais_falhos": [
-          "atos do MCTI por tema (DOU)"
+          "atos do MCTI por tema (DOU)",
+          "portarias e atos publicados (Ementário oficial)",
+          "planos, programas e políticas"
         ],
         "canais_falhos_obrigatorios": [
           "atos do MCTI por tema (DOU)"
         ],
-        "canais_opcionais_falhos": [],
-        "erro_detalhe": "atos do MCTI por tema (DOU): busca do DOU sem bloco de resultados (layout mudou?): https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=11-11-2026&publishTo=11-12-2026&orgPrin=Minist%C3%A9rio%20da%20Ci%C3%AAncia%2C%20Tecnologia%20e%20Inova%C3%A7%C3%A3o",
+        "canais_opcionais_falhos": [
+          "portarias e atos publicados (Ementário oficial)",
+          "planos, programas e políticas"
+        ],
+        "erro_detalhe": "atos do MCTI por tema (DOU): busca do DOU sem bloco de resultados (layout mudou?): https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=12-11-2026&publishTo=12-12-2026&orgPrin=Minist%C3%A9rio%20da%20Ci%C3%AAncia%2C%20Tecnologia%20e%20Inova%C3%A7%C3%A3o; portarias e atos publicados (Ementário oficial): índice do Ementário indisponível: TimeoutError: The read operation timed out; tempo esgotado antes do canal 'planos, programas e políticas'",
         "atos_registrados": 120,
         "atos_descartados_por_retencao": 0
       },
       "planalto": {
         "nome": "Planalto — Presidência da República",
         "status": "parcial",
-        "ultima_tentativa": "2026-12-11T22:02:13-03:00",
+        "ultima_tentativa": "2026-12-12T03:57:49-03:00",
         "ultima_execucao_ok": "2026-11-24T23:26:48-03:00",
         "itens_consultados": 66,
         "itens_relevantes": 8,
@@ -337234,7 +338418,7 @@
         "revisao_pendente": 6,
         "novidades": 0,
         "erros": 2,
-        "duracao_segundos": 17.9,
+        "duracao_segundos": 17.1,
         "endpoints": [
           "https://legis.senado.leg.br/dadosabertos/legislacao/lista.json",
           "https://www.in.gov.br/consulta/-/buscar/dou",
@@ -337279,15 +338463,15 @@
           "atos da Presidência (decretos, MPs)"
         ],
         "canais_opcionais_falhos": [],
-        "erro_detalhe": "atos do Poder Legislativo (leis, vetos): busca do DOU sem bloco de resultados (layout mudou?): https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=12-09-2026&publishTo=11-12-2026&orgPrin=Atos%20do%20Poder%20Legislativo; atos da Presidência (decretos, MPs): busca do DOU sem bloco de resultados (layout mudou?): https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=12-09-2026&publishTo=11-12-2026&orgPrin=Presid%C3%AAncia%20da%20Rep%C3%BAblica",
+        "erro_detalhe": "atos do Poder Legislativo (leis, vetos): busca do DOU sem bloco de resultados (layout mudou?): https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=13-09-2026&publishTo=12-12-2026&orgPrin=Atos%20do%20Poder%20Legislativo; atos da Presidência (decretos, MPs): busca do DOU sem bloco de resultados (layout mudou?): https://www.in.gov.br/consulta/-/buscar/dou?q=%22intelig%C3%AAncia%20artificial%22&s=todos&exactDate=personalizado&sortType=0&delta=50&currentPage=1&publishFrom=13-09-2026&publishTo=12-12-2026&orgPrin=Presid%C3%AAncia%20da%20Rep%C3%BAblica",
         "atos_registrados": 21,
         "atos_descartados_por_retencao": 0
       },
       "senado": {
         "nome": "Senado Federal — API de Dados Abertos v7",
         "status": "ok",
-        "ultima_tentativa": "2026-12-11T22:01:53-03:00",
-        "ultima_execucao_ok": "2026-12-11T22:01:53-03:00",
+        "ultima_tentativa": "2026-12-12T03:57:18-03:00",
+        "ultima_execucao_ok": "2026-12-12T03:57:18-03:00",
         "itens_consultados": 27,
         "novidades": 0,
         "erros": 0,
@@ -337399,7 +338583,7 @@
       "tse": {
         "nome": "TSE — Tribunal Superior Eleitoral",
         "status": "falha",
-        "ultima_tentativa": "2026-12-11T22:02:08-03:00",
+        "ultima_tentativa": "2026-12-12T03:57:36-03:00",
         "ultima_execucao_ok": "2026-11-25T19:32:14-03:00",
         "itens_consultados": 0,
         "itens_relevantes": 0,
@@ -337408,7 +338592,7 @@
         "revisao_pendente": 0,
         "novidades": 0,
         "erros": 9,
-        "duracao_segundos": 3.3,
+        "duracao_segundos": 6.2,
         "endpoints": [
           "https://www.tse.jus.br/",
           "https://www.tse.jus.br/++api++/@search",
@@ -337457,44 +338641,44 @@
       "planalto"
     ],
     "http_fontes": {
-      "chamadas": 49,
-      "falhas": 6,
+      "chamadas": 48,
+      "falhas": 9,
       "cache": 0,
-      "tempo_total": 59.6,
+      "tempo_total": 132.54,
       "por_orgao": {
         "anpd": {
           "chamadas": 17,
           "falhas": 0,
-          "tempo_total": 9.77
+          "tempo_total": 11.42
         },
         "cnj": {
           "chamadas": 5,
           "falhas": 0,
-          "tempo_total": 4.2
+          "tempo_total": 4.8
         },
         "tse": {
           "chamadas": 8,
           "falhas": 6,
-          "tempo_total": 3.32
+          "tempo_total": 6.16
         },
         "dou": {
           "chamadas": 1,
           "falhas": 0,
-          "tempo_total": 1.33
+          "tempo_total": 1.63
         },
         "planalto": {
           "chamadas": 11,
           "falhas": 0,
-          "tempo_total": 17.82
+          "tempo_total": 17.03
         },
         "mcti": {
-          "chamadas": 7,
-          "falhas": 0,
-          "tempo_total": 23.16
+          "chamadas": 6,
+          "falhas": 3,
+          "tempo_total": 91.5
         }
       }
     },
-    "mudancas_multiorgao": 5
+    "mudancas_multiorgao": 4
   },
   "frescor": {
     "horas": 0.0,
@@ -337506,12 +338690,12 @@
     "descricao": "a cada hora, no minuto 17 (UTC e BRT)"
   },
   "kpis": {
-    "execucoes_registradas": 353,
-    "execucoes_com_metricas": 351,
-    "execucoes_ok": 353,
+    "execucoes_registradas": 354,
+    "execucoes_com_metricas": 352,
+    "execucoes_ok": 354,
     "cobertura_media": 95.1,
     "mudancas_total": 800,
-    "mudancas_30d": 579,
+    "mudancas_30d": 535,
     "latencia_media_dias": 1.0,
     "incorporacoes_historicas": 1,
     "fontes_monitoradas": 8,
@@ -337875,7 +339059,8 @@
       "12/10",
       "12/11",
       "12/11",
-      "12/11"
+      "12/11",
+      "12/12"
     ],
     "cobertura_pct": [
       100.0,
@@ -338225,6 +339410,7 @@
       100.0,
       100.0,
       99.5,
+      100.0,
       100.0,
       100.0,
       100.0,
@@ -338582,6 +339768,7 @@
       2,
       8,
       7,
+      0,
       0
     ],
     "novas": [
@@ -338934,6 +340121,7 @@
       0,
       0,
       1,
+      0,
       0,
       0,
       0,
@@ -339290,7 +340478,8 @@
       640,
       640,
       638,
-      640
+      640,
+      641
     ],
     "cache_http": [
       38,
@@ -339643,7 +340832,8 @@
       63,
       65,
       67,
-      65
+      65,
+      64
     ],
     "duracao_s": [
       280,
@@ -339996,7 +341186,8 @@
       251,
       272,
       223,
-      209
+      209,
+      306
     ],
     "monitoradas": [
       133,
@@ -340349,6 +341540,7 @@
       187,
       187,
       187,
+      187,
       187
     ]
   },
@@ -340485,82 +341677,82 @@
   },
   "http_por_endpoint": {
     "camara:deputados/{id}": {
-      "chamadas": 42,
+      "chamadas": 43,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 21.06
+      "tempo_total": 23.11
     },
     "camara:eventos": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.15
+      "tempo_total": 1.93
     },
     "camara:proposicoes": {
       "chamadas": 17,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 19.26
+      "tempo_total": 23.79
     },
     "camara:proposicoes/{id}": {
       "chamadas": 170,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 103.03
+      "tempo_total": 117.73
     },
     "camara:proposicoes/{id}/tramitacoes": {
       "chamadas": 157,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 93.03
+      "tempo_total": 104.5
     },
     "camara:proposicoes/{id}/votacoes": {
       "chamadas": 157,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 102.43
+      "tempo_total": 121.15
     },
     "senado:138790": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.91
+      "tempo_total": 0.97
     },
     "senado:139586": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.94
+      "tempo_total": 0.97
     },
     "senado:147434": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.92
+      "tempo_total": 0.98
     },
     "senado:157233": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.1
+      "tempo_total": 1.41
     },
     "senado:158816": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.99
+      "tempo_total": 1.05
     },
     "senado:164831": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.91
+      "tempo_total": 0.99
     },
     "senado:172683": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.9
+      "tempo_total": 0.98
     },
     "senado:172783": {
       "chamadas": 1,
@@ -340572,439 +341764,439 @@
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.16
+      "tempo_total": 0.96
     },
     "senado:172856": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.91
+      "tempo_total": 1.1
     },
     "senado:172900": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.92
+      "tempo_total": 0.96
     },
     "senado:172910": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.94
+      "tempo_total": 0.98
     },
     "senado:172996": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.15
+      "tempo_total": 1.42
     },
     "senado:173016": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.9
+      "tempo_total": 1.25
     },
     "senado:173045": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.15
+      "tempo_total": 0.98
     },
     "senado:173133": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.15
+      "tempo_total": 0.97
     },
     "senado:173258": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.44
+      "tempo_total": 0.97
     },
     "senado:173322": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.02
+      "tempo_total": 1.07
     },
     "senado:173474": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.04
+      "tempo_total": 2.13
     },
     "senado:173567": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.99
+      "tempo_total": 1.41
     },
     "senado:173616": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.27
+      "tempo_total": 1.67
     },
     "senado:174154": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.96
+      "tempo_total": 1.26
     },
     "senado:174212": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.01
+      "tempo_total": 1.14
     },
     "senado:174481": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.06
+      "tempo_total": 1.29
     },
     "senado:174521": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.93
+      "tempo_total": 1.25
     },
     "senado:174866": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.93
+      "tempo_total": 1.2
     },
     "senado:174922": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.43
+      "tempo_total": 1.38
     },
     "senado:174923": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.01
+      "tempo_total": 0.97
     },
     "senado:175362": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.54
+      "tempo_total": 0.97
     },
     "senado:176161": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.93
+      "tempo_total": 0.99
     },
     "senado:176384": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.09
+      "tempo_total": 1.05
     },
     "senado:176454": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.93
+      "tempo_total": 0.98
     },
     "senado:movimentacoes/138790": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 2.21
+      "tempo_total": 2.05
     },
     "senado:movimentacoes/139586": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 2.26
+      "tempo_total": 2.04
     },
     "senado:movimentacoes/147434": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 2.26
+      "tempo_total": 2.36
     },
     "senado:movimentacoes/157233": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 2.8
+      "tempo_total": 2.0
     },
     "senado:movimentacoes/158816": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 2.33
+      "tempo_total": 2.37
     },
     "senado:movimentacoes/164831": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.43
+      "tempo_total": 1.31
     },
     "senado:movimentacoes/172683": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.96
+      "tempo_total": 1.03
     },
     "senado:movimentacoes/172783": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.03
+      "tempo_total": 1.1
     },
     "senado:movimentacoes/172838": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.29
+      "tempo_total": 0.96
     },
     "senado:movimentacoes/172856": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.98
+      "tempo_total": 1.12
     },
     "senado:movimentacoes/172900": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.98
+      "tempo_total": 0.96
     },
     "senado:movimentacoes/172910": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.04
+      "tempo_total": 1.27
     },
     "senado:movimentacoes/172996": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.3
+      "tempo_total": 1.37
     },
     "senado:movimentacoes/173016": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.09
+      "tempo_total": 1.3
     },
     "senado:movimentacoes/173045": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.99
+      "tempo_total": 1.06
     },
     "senado:movimentacoes/173133": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.29
+      "tempo_total": 1.2
     },
     "senado:movimentacoes/173258": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.04
+      "tempo_total": 1.74
     },
     "senado:movimentacoes/173322": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.01
+      "tempo_total": 1.77
     },
     "senado:movimentacoes/173474": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.01
+      "tempo_total": 1.21
     },
     "senado:movimentacoes/173567": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.06
+      "tempo_total": 1.15
     },
     "senado:movimentacoes/173616": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.14
+      "tempo_total": 1.31
     },
     "senado:movimentacoes/174154": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.0
+      "tempo_total": 0.97
     },
     "senado:movimentacoes/174212": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.16
+      "tempo_total": 1.64
     },
     "senado:movimentacoes/174481": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.12
+      "tempo_total": 1.18
     },
     "senado:movimentacoes/174521": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.0
+      "tempo_total": 1.35
     },
     "senado:movimentacoes/174866": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.99
+      "tempo_total": 1.27
     },
     "senado:movimentacoes/174922": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.26
+      "tempo_total": 1.06
     },
     "senado:movimentacoes/174923": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.18
+      "tempo_total": 1.32
     },
     "senado:movimentacoes/175362": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.22
+      "tempo_total": 1.09
     },
     "senado:movimentacoes/176161": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.97
+      "tempo_total": 1.3
     },
     "senado:movimentacoes/176384": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.49
+      "tempo_total": 1.53
     },
     "senado:movimentacoes/176454": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.1
+      "tempo_total": 1.02
     },
     "senado:pesquisa/lista": {
       "chamadas": 3,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 3.33
+      "tempo_total": 3.2
     },
     "senado:relatorias/139586": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.91
+      "tempo_total": 0.98
     },
     "senado:relatorias/147434": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.93
+      "tempo_total": 0.97
     },
     "senado:relatorias/157233": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.9
+      "tempo_total": 0.98
     },
     "senado:relatorias/158816": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.9
+      "tempo_total": 1.29
     },
     "senado:relatorias/164831": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.91
+      "tempo_total": 1.2
     },
     "senado:relatorias/172783": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.45
+      "tempo_total": 0.98
     },
     "senado:relatorias/172838": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.99
+      "tempo_total": 0.95
     },
     "senado:relatorias/172856": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.2
+      "tempo_total": 0.98
     },
     "senado:relatorias/172900": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.42
+      "tempo_total": 1.26
     },
     "senado:relatorias/172910": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.21
+      "tempo_total": 0.98
     },
     "senado:relatorias/173016": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.93
+      "tempo_total": 1.6
     },
     "senado:relatorias/173045": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.23
+      "tempo_total": 0.97
     },
     "senado:relatorias/173133": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.11
+      "tempo_total": 0.98
     },
     "senado:relatorias/173258": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.15
+      "tempo_total": 0.98
     },
     "senado:relatorias/173322": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.9
+      "tempo_total": 0.98
     },
     "senado:relatorias/173474": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.08
+      "tempo_total": 0.99
     },
     "senado:relatorias/173567": {
       "chamadas": 1,
@@ -341016,73 +342208,73 @@
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.13
+      "tempo_total": 1.14
     },
     "senado:relatorias/174154": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.05
+      "tempo_total": 1.26
     },
     "senado:relatorias/174212": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.98
+      "tempo_total": 0.99
     },
     "senado:relatorias/174481": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.17
+      "tempo_total": 0.97
     },
     "senado:relatorias/174521": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.92
+      "tempo_total": 0.96
     },
     "senado:relatorias/174866": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 2.0
+      "tempo_total": 1.18
     },
     "senado:relatorias/174922": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.92
+      "tempo_total": 0.98
     },
     "senado:relatorias/174923": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.97
+      "tempo_total": 1.06
     },
     "senado:relatorias/175362": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.9
+      "tempo_total": 0.99
     },
     "senado:relatorias/176161": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 1.16
+      "tempo_total": 1.01
     },
     "senado:relatorias/176384": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.9
+      "tempo_total": 1.29
     },
     "senado:relatorias/176454": {
       "chamadas": 1,
       "falhas": 0,
       "consultas_incompletas": 0,
-      "tempo_total": 0.93
+      "tempo_total": 0.97
     }
   },
   "alertas": [
