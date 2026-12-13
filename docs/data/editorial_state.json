@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-12"
+    "atualizado_em": "2026-12-13"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -18123,15 +18123,59 @@
       "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
       "processed_at": "2026-12-12T04:02:25-03:00",
       "run_id": null
+    },
+    "chg_9c85ce7f3b8eccd7": {
+      "change_id": "chg_9c85ce7f3b8eccd7",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-750-2026-institui-no-ambito-do-programa-antes-que-aconteca-o-programa",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-13T04:00:56-03:00",
+      "run_id": null
+    },
+    "chg_0fcd4153939b5608": {
+      "change_id": "chg_0fcd4153939b5608",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-institui-o-selo-nacional-de-etica-algoritmica-para-produtos-",
+      "editorial_topic_id": "pl-7174-2025-institui-o-selo-nacional-de-etica-algoritmica-para-produtos",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-13T04:00:56-03:00",
+      "run_id": null
+    },
+    "chg_b629af9fd2e71c31": {
+      "change_id": "chg_b629af9fd2e71c31",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-institui-o-selo-nacional-de-etica-algoritmica-para-produtos-",
+      "editorial_topic_id": "pl-7174-2025-institui-o-selo-nacional-de-etica-algoritmica-para-produtos",
+      "selection_reason": "incorporado na criação do artigo",
+      "processed_at": "2026-12-13T04:00:56-03:00",
+      "run_id": null
+    },
+    "chg_f6ca4b1ba53bf1b6": {
+      "change_id": "chg_f6ca4b1ba53bf1b6",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-institui-o-selo-nacional-de-etica-algoritmica-para-produtos-",
+      "editorial_topic_id": "pl-7174-2025-institui-o-selo-nacional-de-etica-algoritmica-para-produtos",
+      "selection_reason": "incorporado na criação do artigo",
+      "processed_at": "2026-12-13T04:00:56-03:00",
+      "run_id": null
+    },
+    "chg_71c016f51fa5f3dc": {
+      "change_id": "chg_71c016f51fa5f3dc",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-institui-o-selo-nacional-de-etica-algoritmica-para-produtos-",
+      "editorial_topic_id": "pl-7174-2025-institui-o-selo-nacional-de-etica-algoritmica-para-produtos",
+      "selection_reason": "incorporado na criação do artigo",
+      "processed_at": "2026-12-13T04:00:56-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
-    "chg_9c85ce7f3b8eccd7": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-12",
-      "editorial_topic_id": "pl-750-2026-institui-no-ambito-do-programa-antes-que-aconteca-o-programa",
-      "prioridade": 24
-    },
     "chg_dfacfeb11229481e": {
       "reason": "sem_cota_no_dia",
       "since": "2026-11-16",
@@ -18180,18 +18224,6 @@
       "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-no-768-de-11-de-novembro-de-2026-6dd441d5",
       "prioridade": 13
     },
-    "chg_f6ca4b1ba53bf1b6": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-18",
-      "editorial_topic_id": "pl-7174-2025-institui-o-selo-nacional-de-etica-algoritmica-para-produtos",
-      "prioridade": 13
-    },
-    "chg_71c016f51fa5f3dc": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-18",
-      "editorial_topic_id": "pl-7174-2025-institui-o-selo-nacional-de-etica-algoritmica-para-produtos",
-      "prioridade": 13
-    },
     "chg_a206a0df1229748c": {
       "reason": "sem_cota_no_dia",
       "since": "2026-11-18",
@@ -18227,18 +18259,6 @@
       "since": "2026-11-24",
       "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-no-773-de-17-de-novembro-de-2026-661c44b9",
       "prioridade": 13
-    },
-    "chg_0fcd4153939b5608": {
-      "reason": "cota_diaria_atingida",
-      "since": "2026-11-25",
-      "editorial_topic_id": "pl-7174-2025-institui-o-selo-nacional-de-etica-algoritmica-para-produtos",
-      "prioridade": 13
-    },
-    "chg_b629af9fd2e71c31": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-25",
-      "editorial_topic_id": "pl-7174-2025-institui-o-selo-nacional-de-etica-algoritmica-para-produtos",
-      "prioridade": 12
     },
     "chg_cc96bea580d735d0": {
       "reason": "sem_cota_no_dia",
@@ -18362,19 +18382,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-16T17:32:10-03:00",
-      "dia": "2026-11-16",
-      "mudancas_novas": 19,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 6,
-      "adiadas": 6,
-      "stale": 0,
-      "aguardando_curadoria": 173,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-17T00:58:49-03:00",
       "dia": "2026-11-17",
@@ -19003,6 +19010,19 @@
       "executado_em": "2026-12-12T04:02:25-03:00",
       "dia": "2026-12-12",
       "mudancas_novas": 33,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 1,
+      "aguardando_curadoria": 156,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-13T04:00:56-03:00",
+      "dia": "2026-12-13",
+      "mudancas_novas": 31,
       "novos_artigos": 1,
       "artigos_atualizados": 0,
       "ignoradas": 0,
