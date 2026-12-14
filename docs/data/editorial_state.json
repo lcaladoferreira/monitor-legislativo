@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-13"
+    "atualizado_em": "2026-12-14"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -18173,6 +18173,16 @@
       "selection_reason": "incorporado na criação do artigo",
       "processed_at": "2026-12-13T04:00:56-03:00",
       "run_id": null
+    },
+    "chg_2a7ccb8512fbbb6e": {
+      "change_id": "chg_2a7ccb8512fbbb6e",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-portaria-gabpr-anpd-no-768-de-11-de-novembro-de-2026",
+      "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-no-768-de-11-de-novembro-de-2026-6dd441d5",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-14T04:55:19-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -18217,12 +18227,6 @@
       "since": "2026-11-17",
       "editorial_topic_id": "pl-19-2026-estabelece-condicoes-deveres-e-restricoes-ao-uso-de-oculos-i",
       "prioridade": 12
-    },
-    "chg_2a7ccb8512fbbb6e": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-17",
-      "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-no-768-de-11-de-novembro-de-2026-6dd441d5",
-      "prioridade": 13
     },
     "chg_a206a0df1229748c": {
       "reason": "sem_cota_no_dia",
@@ -18382,19 +18386,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-17T00:58:49-03:00",
-      "dia": "2026-11-17",
-      "mudancas_novas": 14,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 6,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 170,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-17T10:32:30-03:00",
       "dia": "2026-11-17",
@@ -19028,6 +19019,19 @@
       "ignoradas": 0,
       "adiadas": 0,
       "stale": 1,
+      "aguardando_curadoria": 156,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-14T04:55:19-03:00",
+      "dia": "2026-12-14",
+      "mudancas_novas": 27,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 0,
       "aguardando_curadoria": 156,
       "run_id": null,
       "bootstrap": false
