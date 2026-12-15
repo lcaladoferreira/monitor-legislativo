@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-14"
+    "atualizado_em": "2026-12-15"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -18183,6 +18183,86 @@
       "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
       "processed_at": "2026-12-14T04:55:19-03:00",
       "run_id": null
+    },
+    "chg_d013b37362b3db43": {
+      "change_id": "chg_d013b37362b3db43",
+      "processed": true,
+      "editorial_action": "article_update",
+      "article_id": "art-marco-legal-da-inteligencia-artificial-pl-2338-2023",
+      "editorial_topic_id": "pl-2338-2023-marco-legal-da-inteligencia-artificial",
+      "selection_reason": "tipo=pauta peso=10 score_prop=95 → continuação de assunto já coberto",
+      "processed_at": "2026-12-15T02:07:46-03:00",
+      "run_id": null
+    },
+    "chg_e96127ff4c2da54c": {
+      "change_id": "chg_e96127ff4c2da54c",
+      "processed": true,
+      "editorial_action": "article_update",
+      "article_id": "art-marco-legal-da-inteligencia-artificial-pl-2338-2023",
+      "editorial_topic_id": "pl-2338-2023-marco-legal-da-inteligencia-artificial",
+      "selection_reason": "tipo=pauta peso=10 score_prop=95 → continuação de assunto já coberto",
+      "processed_at": "2026-12-15T02:07:46-03:00",
+      "run_id": null
+    },
+    "chg_33cc2b9cb92e5d42": {
+      "change_id": "chg_33cc2b9cb92e5d42",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-dispoe-sobre-a-vedacao-da-substituicao-de-docentes-por-siste",
+      "editorial_topic_id": "pl-3003-2025-dispoe-sobre-a-vedacao-da-substituicao-de-docentes-por-siste",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-15T02:07:46-03:00",
+      "run_id": null
+    },
+    "chg_923d6560b84f1ab1": {
+      "change_id": "chg_923d6560b84f1ab1",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-dispoe-sobre-a-vedacao-da-substituicao-de-docentes-por-siste",
+      "editorial_topic_id": "pl-3003-2025-dispoe-sobre-a-vedacao-da-substituicao-de-docentes-por-siste",
+      "selection_reason": "incorporado na criação do artigo",
+      "processed_at": "2026-12-15T02:07:46-03:00",
+      "run_id": null
+    },
+    "chg_2fc3784f1f19d78f": {
+      "change_id": "chg_2fc3784f1f19d78f",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-arquivos-internet-das-coisas-053935a3",
+      "selection_reason": "ato tipo=programa órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-15T02:07:46-03:00",
+      "run_id": null
+    },
+    "chg_1dd6c769f48916a9": {
+      "change_id": "chg_1dd6c769f48916a9",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-mcti-anuncia-r-25-milhoes-para-ampliar-pesquisas-e-formacao-23934299",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-15T02:07:46-03:00",
+      "run_id": null
+    },
+    "chg_15deb231a97fd629": {
+      "change_id": "chg_15deb231a97fd629",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-governo-federal-lanca-instituto-nacional-de-inteligencia-art-3b62060d",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-15T02:07:46-03:00",
+      "run_id": null
+    },
+    "chg_d8111353ec288721": {
+      "change_id": "chg_d8111353ec288721",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-cnj-brasil-vai-compartilhar-experiencias-de-modernizacao-da-just-37b28020",
+      "selection_reason": "ato tipo=post órgão=cnj peso=9 → sem valor editorial independente",
+      "processed_at": "2026-12-15T02:07:46-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -18360,18 +18440,6 @@
       "editorial_topic_id": "pl-4348-2025-altera-a-lei-no-13-819-de-26-de-abril-de-2019-para-incluir-a",
       "prioridade": 13
     },
-    "chg_33cc2b9cb92e5d42": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-09",
-      "editorial_topic_id": "pl-3003-2025-dispoe-sobre-a-vedacao-da-substituicao-de-docentes-por-siste",
-      "prioridade": 13
-    },
-    "chg_923d6560b84f1ab1": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-09",
-      "editorial_topic_id": "pl-3003-2025-dispoe-sobre-a-vedacao-da-substituicao-de-docentes-por-siste",
-      "prioridade": 13
-    },
     "chg_89b9edbb53e9deec": {
       "reason": "cota_diaria_atingida",
       "since": "2026-12-11",
@@ -18386,19 +18454,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-17T10:32:30-03:00",
-      "dia": "2026-11-17",
-      "mudancas_novas": 12,
-      "novos_artigos": 0,
-      "artigos_atualizados": 1,
-      "ignoradas": 1,
-      "adiadas": 3,
-      "stale": 0,
-      "aguardando_curadoria": 170,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-17T19:25:47-03:00",
       "dia": "2026-11-17",
@@ -19033,6 +19088,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 156,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-15T02:07:46-03:00",
+      "dia": "2026-12-15",
+      "mudancas_novas": 32,
+      "novos_artigos": 1,
+      "artigos_atualizados": 2,
+      "ignoradas": 4,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 159,
       "run_id": null,
       "bootstrap": false
     }
