@@ -18263,6 +18263,66 @@
       "selection_reason": "ato tipo=post órgão=cnj peso=9 → sem valor editorial independente",
       "processed_at": "2026-12-15T02:07:46-03:00",
       "run_id": null
+    },
+    "chg_bc250895c8d7a0cd": {
+      "change_id": "chg_bc250895c8d7a0cd",
+      "processed": true,
+      "editorial_action": "article_update",
+      "article_id": "art-marco-legal-da-inteligencia-artificial-pl-2338-2023",
+      "editorial_topic_id": "pl-2338-2023-marco-legal-da-inteligencia-artificial",
+      "selection_reason": "tipo=desapensação peso=10 score_prop=95 → continuação de assunto já coberto",
+      "processed_at": "2026-12-15T22:14:14-03:00",
+      "run_id": null
+    },
+    "chg_3169b70daf3fbf73": {
+      "change_id": "chg_3169b70daf3fbf73",
+      "processed": true,
+      "editorial_action": "article_update",
+      "article_id": "art-marco-legal-da-inteligencia-artificial-pl-2338-2023",
+      "editorial_topic_id": "pl-2338-2023-marco-legal-da-inteligencia-artificial",
+      "selection_reason": "tipo=desapensação peso=5 score_prop=95 → continuação de assunto já coberto",
+      "processed_at": "2026-12-15T22:14:14-03:00",
+      "run_id": null
+    },
+    "chg_9850ae0b60dc134d": {
+      "change_id": "chg_9850ae0b60dc134d",
+      "processed": true,
+      "editorial_action": "article_update",
+      "article_id": "art-marco-legal-da-inteligencia-artificial-pl-2338-2023",
+      "editorial_topic_id": "pl-2338-2023-marco-legal-da-inteligencia-artificial",
+      "selection_reason": "tipo=tramitação peso=6 score_prop=95 → continuação de assunto já coberto",
+      "processed_at": "2026-12-15T22:14:14-03:00",
+      "run_id": null
+    },
+    "chg_eaa354b9ffb7c78e": {
+      "change_id": "chg_eaa354b9ffb7c78e",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ric-2595-2026-requer-informacoes-do-ministerio-da-justica-e-seguranca-publ",
+      "selection_reason": "tipo=tramitação peso=3 score_prop=27 → abaixo do limiar de atualização",
+      "processed_at": "2026-12-15T22:14:14-03:00",
+      "run_id": null
+    },
+    "chg_0ad90b0c39e76118": {
+      "change_id": "chg_0ad90b0c39e76118",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-4589-2024-institui-o-sistema-de-assistencia-automatica-por-inteligenci",
+      "selection_reason": "tipo=tramitação peso=3 score_prop=22 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-15T22:14:14-03:00",
+      "run_id": null
+    },
+    "chg_ca25d2626346ebe4": {
+      "change_id": "chg_ca25d2626346ebe4",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-3003-2025-dispoe-sobre-a-vedacao-da-substituicao-de-docentes-por-siste",
+      "selection_reason": "tipo=tramitação peso=3 score_prop=33 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-15T22:14:14-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -18451,22 +18511,45 @@
       "since": "2026-12-11",
       "editorial_topic_id": "pl-240-2026-altera-a-lei-no-11-326-de-24-de-julho-de-2006-para-instituir",
       "prioridade": 13
+    },
+    "chg_67a9481e3b406426": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-15",
+      "editorial_topic_id": "pl-5342-2023-tipifica-o-crime-de-porno-fake-e-acrescenta-o-artigo-218-d-a",
+      "prioridade": 13
+    },
+    "chg_e11f04b3cb8f489b": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-15",
+      "editorial_topic_id": "pl-5342-2023-tipifica-o-crime-de-porno-fake-e-acrescenta-o-artigo-218-d-a",
+      "prioridade": 13
+    },
+    "chg_3db1929b9022bc73": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-15",
+      "editorial_topic_id": "pl-1614-2025-altera-a-lei-no-14-533-de-11-de-janeiro-de-2023-para-dispor",
+      "prioridade": 13
+    },
+    "chg_8d22d759954d4c99": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-15",
+      "editorial_topic_id": "pl-1614-2025-altera-a-lei-no-14-533-de-11-de-janeiro-de-2023-para-dispor",
+      "prioridade": 13
+    },
+    "chg_5b08d15a36a08689": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-15",
+      "editorial_topic_id": "pl-6312-2026-dispoe-sobre-a-vedacao-a-substituicao-integral-de-servicos-p",
+      "prioridade": 14
+    },
+    "chg_2a3d869511325b50": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-15",
+      "editorial_topic_id": "pl-6310-2026-altera-a-lei-no-9-394-de-20-de-dezembro-de-1996-lei-de-diret",
+      "prioridade": 23
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-17T19:25:47-03:00",
-      "dia": "2026-11-17",
-      "mudancas_novas": 26,
-      "novos_artigos": 0,
-      "artigos_atualizados": 2,
-      "ignoradas": 11,
-      "adiadas": 3,
-      "stale": 0,
-      "aguardando_curadoria": 171,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-18T01:23:40-03:00",
       "dia": "2026-11-18",
@@ -19101,6 +19184,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 159,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-15T22:14:13-03:00",
+      "dia": "2026-12-15",
+      "mudancas_novas": 36,
+      "novos_artigos": 0,
+      "artigos_atualizados": 3,
+      "ignoradas": 3,
+      "adiadas": 6,
+      "stale": 0,
+      "aguardando_curadoria": 162,
       "run_id": null,
       "bootstrap": false
     }
