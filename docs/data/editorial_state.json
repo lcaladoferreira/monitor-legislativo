@@ -18333,6 +18333,16 @@
       "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
       "processed_at": "2026-12-16T04:01:47-03:00",
       "run_id": null
+    },
+    "chg_a7b52f53041edd09": {
+      "change_id": "chg_a7b52f53041edd09",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-750-2026-institui-no-ambito-do-programa-antes-que-aconteca-o-programa",
+      "selection_reason": "tipo=tramitação peso=3 score_prop=38 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-16T09:26:17-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -18554,19 +18564,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-18T11:02:55-03:00",
-      "dia": "2026-11-18",
-      "mudancas_novas": 13,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 0,
-      "adiadas": 1,
-      "stale": 0,
-      "aguardando_curadoria": 168,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-18T18:59:45-03:00",
       "dia": "2026-11-18",
@@ -19198,6 +19195,19 @@
       "novos_artigos": 1,
       "artigos_atualizados": 0,
       "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 158,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-16T09:26:16-03:00",
+      "dia": "2026-12-16",
+      "mudancas_novas": 30,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 1,
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 158,
