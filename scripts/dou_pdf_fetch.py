@@ -19,11 +19,15 @@ HOSTS = {"pesquisa.in.gov.br", "download.in.gov.br"}
 MAX_HTML = 1024 * 1024
 
 
+class EditionError(ValueError):
+    """Safe message: only fixed reasons, never a response body or URL."""
+
+
 class SameOfficialOrigin(HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         old, new = urlsplit(req.full_url), urlsplit(newurl)
         if (new.scheme != "https" or new.netloc != old.netloc or new.netloc not in HOSTS):
-            raise ValueError("redirecionamento fora da origem esperada")
+            raise EditionError("redirecionamento fora da origem esperada")
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 
 
@@ -46,13 +50,13 @@ def issue(index, day):
                 or not values[1].isdigit() or not values[3].isdigit()
                 or not any(v.get("totalArquivos") == [values[3]] for v in views
                            if v.get("jornal") == ["515"] and v.get("data") == [stamp])):
-            raise ValueError("metadados conflitantes no índice oficial")
+            raise EditionError("metadados conflitantes no índice oficial")
         edition, pages = int(values[1]), int(values[3])
         if not 1 <= edition <= 366 or not 1 <= pages <= 600:
-            raise ValueError("metadados fora dos limites")
+            raise EditionError("metadados fora dos limites")
         found.append((edition, pages, pdfs[0]))
     if len(found) != 1:
-        raise ValueError("edição regular da data não identificada de forma única")
+        raise EditionError("edição regular da data não identificada de forma única")
     return found[0]
 
 
@@ -60,7 +64,7 @@ def read_html(opener, request):
     with opener.open(request, timeout=12) as f:
         payload = f.read(MAX_HTML + 1)
     if len(payload) > MAX_HTML:
-        raise ValueError("página excedeu limite de tamanho")
+        raise EditionError("página excedeu limite de tamanho")
     return payload.decode("utf-8", errors="replace")
 
 
@@ -69,7 +73,7 @@ def fetch(day):
     form = read_html(opener, ROOT + "start.action")
     choices = re.findall(r'name="edicao\.jornal" value="([\d,]+)" id="chk_relacao_1"', form)
     if len(choices) != 1 or "515" not in choices[0].split(","):
-        raise ValueError("formulário oficial não reconhecido")
+        raise EditionError("formulário oficial não reconhecido")
     ddmm = day.strftime("%d/%m")
     payload = urlencode({"edicao.jornal": choices[0], "edicao.jornal_hidden": "",
                          "edicao.dtInicio": ddmm, "edicao.dtFim": ddmm,
@@ -84,10 +88,10 @@ def fetch(day):
             total = 0
             while chunk := remote.read(1024 * 1024):
                 if total == 0 and not chunk.startswith(b"%PDF-"):
-                    raise ValueError("arquivo oficial não é PDF")
+                    raise EditionError("arquivo oficial não é PDF")
                 total += len(chunk)
                 if total > LIMIT or time.monotonic() > until:
-                    raise ValueError("download excedeu o orçamento de tamanho ou tempo")
+                    raise EditionError("download excedeu o orçamento de tamanho ou tempo")
                 out.write(chunk)
         converted = subprocess.run(["pdftotext", "-raw", str(path), "-"], check=True,
                                    capture_output=True, timeout=30)
@@ -100,6 +104,8 @@ def main():
     args = parser.parse_args()
     try:
         result = fetch(args.data)
+    except EditionError as error:
+        raise SystemExit(f"Coleta de PDF não verificada: {error}") from None
     except (OSError, URLError, ValueError, subprocess.SubprocessError) as error:
         # Não vazar a URL temporária que a Imprensa Nacional emite para o download.
         raise SystemExit(f"Coleta de PDF não verificada ({type(error).__name__})") from None
