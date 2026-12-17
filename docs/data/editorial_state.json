@@ -19673,6 +19673,26 @@
       "selection_reason": "tipo=tramitação peso=3 score_prop=37 → abaixo do limiar de atualização",
       "processed_at": "2026-12-17T06:51:23-03:00",
       "run_id": null
+    },
+    "chg_44de3311545d0af7": {
+      "change_id": "chg_44de3311545d0af7",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-balanco-mcti-2023-2026-publicacao-destaca-a-recomposicao-de-174d3155",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-17T10:09:58-03:00",
+      "run_id": null
+    },
+    "chg_46072bf900c17149": {
+      "change_id": "chg_46072bf900c17149",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-mcti-inaugura-infraestrutura-de-fortalecimento-de-cibersegur-855d2c66",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-17T10:09:58-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -19930,19 +19950,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-20T00:17:36-03:00",
-      "dia": "2026-11-20",
-      "mudancas_novas": 24,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 5,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 164,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-21T06:56:47-03:00",
       "dia": "2026-11-21",
@@ -20577,6 +20584,19 @@
       "adiadas": 0,
       "stale": 5,
       "aguardando_curadoria": 144,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-17T10:09:57-03:00",
+      "dia": "2026-12-17",
+      "mudancas_novas": 30,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 2,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 146,
       "run_id": null,
       "bootstrap": false
     }
