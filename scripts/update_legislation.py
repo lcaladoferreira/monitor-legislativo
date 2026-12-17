@@ -388,7 +388,9 @@ def as_list(x):
 def camara_find_id(tipo, numero, ano):
     q = urllib.parse.urlencode({"siglaTipo": tipo, "numero": numero, "ano": ano,
                                 "ordem": "ASC", "ordenarPor": "id"})
-    d = http_get_json(f"{CAMARA}/proposicoes?{q}")
+    # Um timeout nessa busca deixou a Câmara parcial. Repetir só a consulta
+    # exata, com o mesmo limite de orçamento e de concorrência das fichas.
+    d = http_get_json(f"{CAMARA}/proposicoes?{q}", retries=max(2, HTTP_RETRIES))
     polite_pause()
     if not d:
         return None
