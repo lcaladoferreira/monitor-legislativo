@@ -19713,6 +19713,36 @@
       "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
       "processed_at": "2026-12-17T13:36:47-03:00",
       "run_id": null
+    },
+    "chg_95ee8918e0e760eb": {
+      "change_id": "chg_95ee8918e0e760eb",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-lncc-e-abin-criarao-ia-brasileira-com-acervo-da-biblioteca-n-af31733f",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-17T18:16:24-03:00",
+      "run_id": null
+    },
+    "chg_435d474ef95d6add": {
+      "change_id": "chg_435d474ef95d6add",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-cnj-alvara-judicial-protege-criancas-da-exploracao-comercial-nas-3b6a5f6f",
+      "selection_reason": "ato tipo=post órgão=cnj peso=9 → sem valor editorial independente",
+      "processed_at": "2026-12-17T18:16:24-03:00",
+      "run_id": null
+    },
+    "chg_ce387f6852d75d20": {
+      "change_id": "chg_ce387f6852d75d20",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-mcti-inaugura-infraestrutura-de-fortalecimento-de-cibersegur-855d2c66",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-17T18:16:24-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -19967,22 +19997,45 @@
       "since": "2026-12-16",
       "editorial_topic_id": "pl-3783-2025-dispoe-sobre-a-obrigatoriedade-de-advertencias-recomendacoes",
       "prioridade": 30
+    },
+    "chg_df85c1c33ac9d839": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-17",
+      "editorial_topic_id": "pl-6452-2026-altera-a-lei-no-14-129-de-29-de-marco-de-2021-para-estabelec",
+      "prioridade": 14
+    },
+    "chg_018ee73874d2a4d9": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-17",
+      "editorial_topic_id": "pl-6451-2026-altera-a-lei-no-9-605-de-12-de-fevereiro-de-1998-para-estabe",
+      "prioridade": 16
+    },
+    "chg_d5cecab37649de44": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-17",
+      "editorial_topic_id": "pl-6450-2026-altera-a-lei-no-10-973-de-2-de-dezembro-de-2004-para-estimul",
+      "prioridade": 18
+    },
+    "chg_eb74abed2e50c082": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-17",
+      "editorial_topic_id": "pl-6435-2026-altera-a-lei-no-13-123-de-20-de-maio-de-2015-para-disciplina",
+      "prioridade": 14
+    },
+    "chg_4705025f91bc5134": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-17",
+      "editorial_topic_id": "pl-6418-2026-dispoe-sobre-a-transparencia-dos-sistemas-automatizados-de-g",
+      "prioridade": 20
+    },
+    "chg_3869c2eb4ac1d2d2": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-17",
+      "editorial_topic_id": "req-444-2026-requer-licenca-para-desempenhar-missao-oficial-a-fim-de-part",
+      "prioridade": 14
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-22T00:19:24-03:00",
-      "dia": "2026-11-22",
-      "mudancas_novas": 17,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 0,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 164,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-23T06:15:34-03:00",
       "dia": "2026-11-23",
@@ -20617,6 +20670,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 148,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-17T18:16:24-03:00",
+      "dia": "2026-12-17",
+      "mudancas_novas": 37,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 3,
+      "adiadas": 6,
+      "stale": 0,
+      "aguardando_curadoria": 147,
       "run_id": null,
       "bootstrap": false
     }
