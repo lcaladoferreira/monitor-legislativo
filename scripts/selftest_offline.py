@@ -23,11 +23,16 @@ import shutil
 import sys
 import tempfile
 import time
+from contextlib import nullcontext
+from functools import partial
+from unittest.mock import patch
+from urllib.parse import parse_qs, urlsplit
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(BASE, "scripts"))
 
 import update_legislation as ul  # noqa: E402
+import update_sources as us  # noqa: E402
 
 FALHAS = []
 
@@ -41,9 +46,10 @@ def checar(cond, msg):
 
 
 # ----------------------------------------------------------------- simulador
-def fake_urllib(url, timeout):
+def fake_urllib(url, timeout, *, atraso=0.25):
     """Resposta determinística por endpoint (sem rede)."""
-    time.sleep(0.25)  # latência artificial: força o consumo do orçamento
+    if atraso:
+        time.sleep(atraso)  # latência artificial para o cenário de orçamento curto
     if "/proposicoes/" in url and url.endswith("/tramitacoes"):
         return {"dados": [{"dataHora": "2026-09-10T10:00:00",
                            "descricaoTramitacao": "Publicação de Proposição",
@@ -57,6 +63,11 @@ def fake_urllib(url, timeout):
     if "/deputados/" in url:
         return {"dados": {"ultimoStatus": {"nome": "Dep. Teste", "siglaPartido": "XX", "siglaUf": "DF"}}}
     if "/proposicoes?" in url:
+        q = parse_qs(urlsplit(url).query)
+        if all(len(q.get(c, [])) == 1 for c in ("siglaTipo", "numero", "ano")):
+            tipo, numero, ano = q["siglaTipo"][0], int(q["numero"][0]), int(q["ano"][0])
+            return {"dados": [{"id": 10**10 + ano * 10**5 + numero,
+                               "siglaTipo": tipo, "numero": numero, "ano": ano}]}
         return {"dados": []}
     if "/eventos?" in url:
         return {"dados": []}
@@ -85,24 +96,41 @@ def copiar_dataset(destino):
     return destino
 
 
-def preparar_simulacao(tmp):
+def preparar_simulacao(tmp, atraso_http=0.25):
     ul.DATA = tmp
     ul._CURL_BIN = None
-    ul._http_urllib = fake_urllib          # transporte simulado (sem rede)
+    ul._http_urllib = partial(fake_urllib, atraso=atraso_http)
     ul._HTTP_CACHE.clear()
     with ul._HTTP_LOCK:
         ul._HTTP_STATS.update({"chamadas": 0, "cache": 0, "falhas": 0,
                                "tempo_total": 0.0, "por_endpoint": {}})
 
 
-def rodar_coletor(tmp, budget_s, max_novas):
+def simular_fontes(falhas):
+    """Simula o retorno dos workers isolados, não a decisão de saúde."""
+    resultados = {}
+    for orgao in us.FONTES_NOVAS:
+        resultado = us._resultado_falha(orgao, "falha simulada do worker")
+        if orgao not in falhas:
+            saude = resultado["saude"]
+            saude.update(status="ok", erros=0, erro_detalhe=None,
+                         canais_ok=["(simulado)"], canais_falhos=[],
+                         canais_falhos_obrigatorios=[])
+        resultados[orgao] = resultado
+    return resultados
+
+
+def rodar_coletor(tmp, budget_s, max_novas, falhas_fontes=(), atraso_http=0.25):
     """Executa o coletor no diretório temporário com HTTP simulado."""
-    preparar_simulacao(tmp)
+    preparar_simulacao(tmp, atraso_http=atraso_http)
     ul.BUDGET = ul.Budget(budget_s, margem=1)
     ul.MAX_NOVAS = max_novas
     ul.MAX_PROPS = 0
     antes = len(json.load(open(os.path.join(tmp, "updates.json"), encoding="utf-8"))["execucoes"])
-    rec = ul.Collector().run(dry_run=False)
+    pausa = nullcontext() if atraso_http else patch.object(ul, "polite_pause")
+    with pausa, patch.object(us, "executar_todas",
+                             side_effect=lambda **_: simular_fontes(falhas_fontes)):
+        rec = ul.Collector().run(dry_run=False)
     return (rec, os.path.join(tmp, "updates.json"),
             os.path.join(tmp, "propositions.json"), antes)
 
@@ -163,10 +191,14 @@ def main():
 
     print("\n== 2) Execução com orçamento folgado (deve encerrar como 'concluida')")
     tmp2 = copiar_dataset(tempfile.mkdtemp(prefix="monitor-selftest-"))
-    rec2, up2_path, _, _ = rodar_coletor(tmp2, budget_s=900, max_novas=3)
+    rec2, up2_path, _, _ = rodar_coletor(tmp2, budget_s=900, max_novas=3, atraso_http=0)
     up2 = json.load(open(up2_path, encoding="utf-8"))
     checar(rec2["status"] == "concluida", f"status da execução é 'concluida' ({rec2['status']})")
     checar(rec2["proposicoes_pendentes"] == 0, "nenhuma proposição pendente")
+    checar(rec2["status_global"] == "OK" and
+           len(rec2["fontes_monitoradas"]) == 8 and
+           all(f["status"] == "ok" for f in rec2["fontes_monitoradas"].values()),
+           "as oito fontes simuladas aparecem como OK")
     checar(rec2["http"]["chamadas"] > 100,
            f"volume de consultas registrado ({rec2['http']['chamadas']} chamadas)")
     checar(len(up2["mudancas"]) == len(up2["mudancas"]) and
@@ -174,6 +206,18 @@ def main():
            "nenhuma mudança duplicada")
     checar(all(m.get("fonte_url") for m in up2["mudancas"]),
            "toda mudança registrada tem fonte oficial")
+
+    print("\n== 2b) Orçamento folgado com DOU/TSE indisponíveis")
+    with tempfile.TemporaryDirectory(prefix="monitor-selftest-") as base:
+        tmp_falhas = copiar_dataset(base)
+        rec_falhas, _, _, _ = rodar_coletor(
+            tmp_falhas, budget_s=900, max_novas=0, falhas_fontes={"dou", "tse"},
+            atraso_http=0)
+        checar(rec_falhas["proposicoes_pendentes"] == 0 and
+               rec_falhas["status"] == "parcial" and
+               rec_falhas["status_global"] == "PARCIAL" and
+               rec_falhas["fontes_falha"] == ["dou", "tse"],
+               "falha do DOU/TSE mantém execução parcial sem estouro de orçamento")
 
     print("\n== 3) Simulação de interrupção brusca (checkpoint preserva o trabalho)")
     tmp3 = copiar_dataset(tempfile.mkdtemp(prefix="monitor-selftest-"))
