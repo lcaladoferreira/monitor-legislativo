@@ -19693,6 +19693,26 @@
       "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
       "processed_at": "2026-12-17T10:09:58-03:00",
       "run_id": null
+    },
+    "chg_9952db5ab0cd2310": {
+      "change_id": "chg_9952db5ab0cd2310",
+      "processed": true,
+      "editorial_action": "article_update",
+      "article_id": "art-marco-legal-da-inteligencia-artificial-pl-2338-2023",
+      "editorial_topic_id": "pl-2338-2023-marco-legal-da-inteligencia-artificial",
+      "selection_reason": "tipo=apensação peso=9 score_prop=95 → continuação de assunto já coberto",
+      "processed_at": "2026-12-17T13:36:47-03:00",
+      "run_id": null
+    },
+    "chg_309568c883253958": {
+      "change_id": "chg_309568c883253958",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-balanco-mcti-2023-2026-publicacao-destaca-a-recomposicao-de-174d3155",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-17T13:36:47-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -19950,19 +19970,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-21T06:56:47-03:00",
-      "dia": "2026-11-21",
-      "mudancas_novas": 18,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 0,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 164,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-22T00:19:24-03:00",
       "dia": "2026-11-22",
@@ -20597,6 +20604,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 146,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-17T13:36:47-03:00",
+      "dia": "2026-12-17",
+      "mudancas_novas": 30,
+      "novos_artigos": 0,
+      "artigos_atualizados": 1,
+      "ignoradas": 1,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 148,
       "run_id": null,
       "bootstrap": false
     }
