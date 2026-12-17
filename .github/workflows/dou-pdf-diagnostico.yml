@@ -1,0 +1,20 @@
+name: Testar contingência oficial do DOU
+on:
+  push:
+    branches: [diagnostico/dou-pdf-runner-20261217]
+    paths: ['.github/workflows/dou-pdf-diagnostico.yml']
+permissions:
+  contents: read
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - name: Validar edição em modo de revisão
+        run: |
+          command -v pdftotext >/dev/null || { sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils; }
+          timeout 110 python3 scripts/dou_pdf_fetch.py --data 2026-12-17 > /tmp/dou-review.json
+          python3 -c 'import json; d=json.load(open("/tmp/dou-review.json")); print("Páginas verificadas:",d["paginas_verificadas"],"Candidatas:",len(d["candidatas_a_revisao"])); assert d["edicao"] == 237 and d["paginas_verificadas"] == 209'
