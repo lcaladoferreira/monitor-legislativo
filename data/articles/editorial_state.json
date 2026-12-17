@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-16"
+    "atualizado_em": "2026-12-17"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -19603,39 +19603,79 @@
       "selection_reason": "ato tipo=programa órgão=mcti peso=7 → sem valor editorial independente",
       "processed_at": "2026-12-16T23:12:07-03:00",
       "run_id": null
+    },
+    "chg_dfacfeb11229481e": {
+      "change_id": "chg_dfacfeb11229481e",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-5792-2025-institui-a-lei-nacional-de-observatorios-de-transparencia-em",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-17T06:51:23-03:00",
+      "run_id": null
+    },
+    "chg_95f439f2d4c00099": {
+      "change_id": "chg_95f439f2d4c00099",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-3003-2025-dispoe-sobre-a-vedacao-da-substituicao-de-docentes-por-siste",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-17T06:51:23-03:00",
+      "run_id": null
+    },
+    "chg_f0b76da30786517c": {
+      "change_id": "chg_f0b76da30786517c",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-1310-2025-altera-a-lei-no-13-756-de-12-de-dezembro-de-2018-que-dispoe",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-17T06:51:23-03:00",
+      "run_id": null
+    },
+    "chg_5ed48d032d1df889": {
+      "change_id": "chg_5ed48d032d1df889",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-4589-2024-institui-o-sistema-de-assistencia-automatica-por-inteligenci",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-17T06:51:23-03:00",
+      "run_id": null
+    },
+    "chg_b775e46845a612f0": {
+      "change_id": "chg_b775e46845a612f0",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-7174-2025-institui-o-selo-nacional-de-etica-algoritmica-para-produtos",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-17T06:51:23-03:00",
+      "run_id": null
+    },
+    "chg_5b08d15a36a08689": {
+      "change_id": "chg_5b08d15a36a08689",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-dispoe-sobre-a-vedacao-a-substituicao-integral-de-servicos-p",
+      "editorial_topic_id": "pl-6312-2026-dispoe-sobre-a-vedacao-a-substituicao-integral-de-servicos-p",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-17T06:51:23-03:00",
+      "run_id": null
+    },
+    "chg_8a25db79bb844a60": {
+      "change_id": "chg_8a25db79bb844a60",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-1254-2026-altera-a-lei-no-8-080-de-19-de-setembro-de-1990-lei-organica",
+      "selection_reason": "tipo=tramitação peso=3 score_prop=37 → abaixo do limiar de atualização",
+      "processed_at": "2026-12-17T06:51:23-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
-    "chg_dfacfeb11229481e": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-16",
-      "editorial_topic_id": "pl-5792-2025-institui-a-lei-nacional-de-observatorios-de-transparencia-em",
-      "prioridade": 24
-    },
-    "chg_95f439f2d4c00099": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-16",
-      "editorial_topic_id": "pl-3003-2025-dispoe-sobre-a-vedacao-da-substituicao-de-docentes-por-siste",
-      "prioridade": 21
-    },
-    "chg_f0b76da30786517c": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-16",
-      "editorial_topic_id": "pl-1310-2025-altera-a-lei-no-13-756-de-12-de-dezembro-de-2018-que-dispoe",
-      "prioridade": 19
-    },
-    "chg_5ed48d032d1df889": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-16",
-      "editorial_topic_id": "pl-4589-2024-institui-o-sistema-de-assistencia-automatica-por-inteligenci",
-      "prioridade": 16
-    },
-    "chg_b775e46845a612f0": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-16",
-      "editorial_topic_id": "pl-7174-2025-institui-o-selo-nacional-de-etica-algoritmica-para-produtos",
-      "prioridade": 21
-    },
     "chg_6a3310210532c10f": {
       "reason": "sem_cota_no_dia",
       "since": "2026-11-17",
@@ -19816,12 +19856,6 @@
       "editorial_topic_id": "pl-1614-2025-altera-a-lei-no-14-533-de-11-de-janeiro-de-2023-para-dispor",
       "prioridade": 13
     },
-    "chg_5b08d15a36a08689": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-15",
-      "editorial_topic_id": "pl-6312-2026-dispoe-sobre-a-vedacao-a-substituicao-integral-de-servicos-p",
-      "prioridade": 14
-    },
     "chg_26572ac3a35337b7": {
       "reason": "sem_cota_no_dia",
       "since": "2026-12-16",
@@ -19896,19 +19930,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-19T18:35:39-03:00",
-      "dia": "2026-11-19",
-      "mudancas_novas": 25,
-      "novos_artigos": 0,
-      "artigos_atualizados": 2,
-      "ignoradas": 4,
-      "adiadas": 1,
-      "stale": 0,
-      "aguardando_curadoria": 168,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-20T00:17:36-03:00",
       "dia": "2026-11-20",
@@ -20543,6 +20564,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 150,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-17T06:51:23-03:00",
+      "dia": "2026-12-17",
+      "mudancas_novas": 30,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 1,
+      "adiadas": 0,
+      "stale": 5,
+      "aguardando_curadoria": 144,
       "run_id": null,
       "bootstrap": false
     }
