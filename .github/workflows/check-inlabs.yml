@@ -1,5 +1,8 @@
 name: Validar alternativa oficial do DOU (INLabs)
 on:
+  push:
+    branches: [diagnostico/inlabs-validacao-20261217]
+    paths: ['.github/workflows/check-inlabs.yml']
   workflow_dispatch:
     inputs:
       data:
@@ -18,7 +21,7 @@ jobs:
         env:
           INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
           INLABS_PASSWORD: ${{ secrets.INLABS_PASSWORD }}
-          DATA_EDICAO: ${{ inputs.data }}
+          DATA_EDICAO: '2026-12-16'
         run: |
           args=()
           if [[ -n "$DATA_EDICAO" ]]; then args=(--data "$DATA_EDICAO"); fi
