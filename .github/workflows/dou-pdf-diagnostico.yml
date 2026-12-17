@@ -2,7 +2,7 @@ name: Testar contingência oficial do DOU
 on:
   push:
     branches: [diagnostico/dou-pdf-runner-20261217]
-    paths: ['.github/workflows/dou-pdf-diagnostico.yml']
+    paths: ['.github/workflows/dou-pdf-diagnostico.yml', 'scripts/dou_pdf_fetch.py']
 permissions:
   contents: read
 jobs:
