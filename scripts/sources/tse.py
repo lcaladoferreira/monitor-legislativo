@@ -115,7 +115,7 @@ class TSE(Fonte):
     obrigatoria = True
     canais = [
         Canal("atos recentes no Diário da Justiça Eletrônico do TSE",
-              tse_dje.INDEX, formato="html", parser="tse_dje", tipo_padrao="ato_normativo",
+              tse_dje.INDEX_PAGINA, formato="html", parser="tse_dje", tipo_padrao="ato_normativo",
               obrigatorio=False, opcoes={"coleta_complementar": True}),
         # ------------------------------------------------- API do portal (JSON)
         Canal(
@@ -176,13 +176,8 @@ class TSE(Fonte):
 
     def _coletar_html(self, ctx, canal):
         if canal.parser == "tse_dje":
-            ctx.checar(5)
-            index = ctx.cliente.get(canal.url, timeout=12)
             hoje = datetime.now(BRT).date().isoformat()
-            edicoes = [(url, stamp) for url, stamp in tse_dje.editions(index.texto)
-                       if stamp <= hoje] if index.ok else []
-            if not edicoes:
-                raise FonteIndisponivel(f"índice do DJE indisponível: {index.erro or 'sem edições'}")
+            edicoes = tse_dje.coletar_indice(ctx, hoje)
             itens = []
             for url, stamp in edicoes:
                 ctx.checar(28)
