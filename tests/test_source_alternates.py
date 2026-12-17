@@ -1,6 +1,8 @@
 import pathlib
 import sys
 import unittest
+from types import SimpleNamespace
+from unittest.mock import Mock
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1] / "scripts"))
 from sources import mcti, planalto, tse_dje
 
@@ -25,6 +27,20 @@ class AlternateSourceTest(unittest.TestCase):
         self.assertEqual(item["link"], url + "#page=2")
         self.assertEqual(item["data"], "2026-12-04")
         self.assertFalse(tse_dje.editions(row.replace("dje-rest.tse.jus.br", "example.com")))
+
+    def test_indice_dje_tenta_segunda_pagina_oficial_e_exclui_edicao_futura(self):
+        base = "https://dje-rest.tse.jus.br/dje/rest/downloadDiario?tribunal=TSE"
+        def row(num, day):
+            return (f'<tr><td>{num}</td><td>{day} de Dezembro de 2026</td>'
+                    f'<td><a href="{base}&amp;numDiario={num}&amp;anoDiario=2026">DJE</a></td></tr>')
+        resposta_sem_edicoes = SimpleNamespace(ok=True, texto=row(229, 17))
+        resposta_alternativa = SimpleNamespace(ok=True, texto=row(229, 17) + row(228, 16))
+        get = Mock(side_effect=[resposta_sem_edicoes, resposta_alternativa])
+        ctx = SimpleNamespace(cliente=SimpleNamespace(get=get), checar=Mock())
+        self.assertEqual(tse_dje.coletar_indice(ctx, "2026-12-16"),
+                         [(f"{base}&numDiario=228&anoDiario=2026", "2026-12-16")])
+        self.assertEqual([call.args[0] for call in get.call_args_list],
+                         [tse_dje.INDEX_PAGINA, tse_dje.INDEX])
 
     def test_acervo_senado_exige_publicacao_original_no_dou(self):
         registro = {"id": "12", "identificacao": {"tipo": "LEI-n", "normaNome": "Lei de IA"},
