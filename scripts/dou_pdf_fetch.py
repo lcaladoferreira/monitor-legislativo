@@ -2,6 +2,7 @@
 """Fetch one regular DOU issue for offline review. No production writes."""
 import argparse
 from datetime import date
+from hashlib import file_digest, sha256
 import html
 import json
 from pathlib import Path
@@ -12,7 +13,7 @@ from urllib.parse import parse_qs, urlencode, urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 import subprocess
 
-from dou_pdf_review import LIMIT, review
+from dou_pdf_review import LIMIT, VIEW, review
 
 ROOT = "https://pesquisa.in.gov.br/imprensa/core/"
 HOSTS = {"pesquisa.in.gov.br", "download.in.gov.br"}
@@ -68,18 +69,56 @@ def read_html(opener, request):
     return payload.decode("utf-8", errors="replace")
 
 
-def fetch(day):
-    opener = build_opener(SameOfficialOrigin())
+def get_listing(opener, day, all_sections=False):
     form = read_html(opener, ROOT + "start.action")
-    choices = re.findall(r'name="edicao\.jornal" value="([\d,]+)" id="chk_relacao_1"', form)
-    if len(choices) != 1 or "515" not in choices[0].split(","):
+    choices = re.findall(r'name="edicao\.jornal" value="([\d,]+)" id="chk_relacao_([134])"', form)
+    requested = {"1", "3", "4"} if all_sections else {"1"}
+    selected = [(value, slot) for value, slot in choices if slot in requested]
+    if sorted(slot for _, slot in selected) != sorted(requested):
         raise EditionError("formulário oficial não reconhecido")
     ddmm = day.strftime("%d/%m")
-    payload = urlencode({"edicao.jornal": choices[0], "edicao.jornal_hidden": "",
-                         "edicao.dtInicio": ddmm, "edicao.dtFim": ddmm,
-                         "edicao.ano": day.year}).encode()
-    listing = read_html(opener, Request(ROOT + "jornalList.action", data=payload))
-    number, pages, pdf_url = issue(listing, day)
+    payload = urlencode([("edicao.jornal", value) for value, _ in selected] +
+                        [("edicao.jornal_hidden", ""), ("edicao.dtInicio", ddmm),
+                         ("edicao.dtFim", ddmm), ("edicao.ano", day.year)]).encode()
+    return read_html(opener, Request(ROOT + "jornalList.action", data=payload))
+
+
+def coverage_manifest(index, day):
+    """Inventory, never a declaration of downloaded or processed coverage."""
+    stamp = day.strftime("%d/%m/%Y")
+    result = {}
+    for row in re.findall(r"<tr\b[^>]*>(.*?)</tr>", index, flags=re.S | re.I):
+        cells = re.findall(r"<td[^>]*>(.*?)</td>", row, flags=re.S | re.I)
+        values = [html.unescape(re.sub(r"<[^>]+>", "", cell)).strip() for cell in cells]
+        if not values or not re.match(r"^(?:DOU|Diário Oficial da União) - Seção ", values[0]):
+            continue
+        if len(values) != 5 or values[2] != stamp or not values[1].isdigit() or not values[3].isdigit():
+            raise EditionError("edição do DOU com data ou metadados inválidos")
+        label = re.fullmatch(r"(?:DOU|Diário Oficial da União) - Seção ([123])(?: - Edição Extra ([A-Z]))?", values[0])
+        if not label or not 1 <= int(values[1]) <= 366 or not 1 <= int(values[3]) <= 600:
+            raise EditionError("edição do DOU não reconhecida no índice")
+        actions = [html.unescape(x) for x in re.findall(r"redirecionaSelect\('([^']+)'\)", row)]
+        views = [parse_qs(urlsplit(x).query) for x in actions
+                 if urlsplit(x).path == "../jsp/visualiza/index.jsp" and not urlsplit(x).netloc]
+        codes = {v.get("jornal", [""])[0] for v in views if v.get("data") == [stamp]
+                 and v.get("totalArquivos") == [values[3]] and v.get("pagina") == ["1"]}
+        if len(codes) != 1:
+            raise EditionError("links oficiais inconsistentes no índice")
+        code = codes.pop()
+        if not re.fullmatch(r"\d{1,4}", code) or code in result:
+            raise EditionError("código de edição inválido ou duplicado")
+        query = urlencode({"jornal": code, "data": stamp, "pagina": 1})
+        result[code] = {"secao": int(label[1]), "extra": label[2], "numero": int(values[1]),
+                        "paginas_anunciadas": int(values[3]), "url_oficial": f"{VIEW}?{query}",
+                        "estado": "listada; não coletada"}
+    if not result:
+        raise EditionError("nenhuma edição com metadados verificáveis; não presumir cobertura")
+    return {"data": day.isoformat(), "edicoes": list(result.values())}
+
+
+def fetch(day):
+    opener = build_opener(SameOfficialOrigin())
+    number, pages, pdf_url = issue(get_listing(opener, day), day)
     with TemporaryDirectory(prefix="dou-pdf-") as folder:
         path = Path(folder) / "edicao.pdf"
         import time
@@ -95,15 +134,26 @@ def fetch(day):
                 out.write(chunk)
         converted = subprocess.run(["pdftotext", "-raw", str(path), "-"], check=True,
                                    capture_output=True, timeout=30)
-        return review(converted.stdout.decode("utf-8"), day, number, pages)
+        result = review(converted.stdout.decode("utf-8"), day, number, pages)
+        with path.open("rb") as f:
+            result["sha256_pdf"] = file_digest(f, "sha256").hexdigest()
+        version = subprocess.run(["pdftotext", "-v"], check=True, capture_output=True, timeout=5)
+        result["extrator"] = version.stderr.decode("utf-8", errors="replace").splitlines()[0]
+        result["sha256_texto"] = sha256(converted.stdout).hexdigest()
+        return result
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--data", type=date.fromisoformat, required=True)
+    parser.add_argument("--listar", action="store_true", help="somente inventário, sem baixar PDFs")
     args = parser.parse_args()
     try:
-        result = fetch(args.data)
+        if args.listar:
+            opener = build_opener(SameOfficialOrigin())
+            result = coverage_manifest(get_listing(opener, args.data, all_sections=True), args.data)
+        else:
+            result = fetch(args.data)
     except EditionError as error:
         raise SystemExit(f"Coleta de PDF não verificada: {error}") from None
     except (OSError, URLError, ValueError, subprocess.SubprocessError) as error:
