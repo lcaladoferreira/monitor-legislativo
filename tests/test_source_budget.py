@@ -44,6 +44,18 @@ class SourceBudgetTests(unittest.TestCase):
         self.assertEqual(stats["chamadas"], 1)
         self.assertEqual(stats["consultas_incompletas"], 0)
 
+    def test_busca_exata_camara_repete_timeout_transitorio(self):
+        certo = {"siglaTipo": "PL", "numero": 3066, "ano": 2025, "id": 123}
+        errado = dict(certo, ano=2024, id=456)
+        with patch.object(m, "_CURL_BIN", "/usr/bin/curl"), \
+             patch.object(m, "_http_curl", side_effect=[TimeoutError("temporário"),
+                          {"dados": [errado, certo]}]) as req, \
+             patch.object(m, "HTTP_RETRIES", 1), patch.object(m.BUDGET, "pausa"):
+            self.assertEqual(m.camara_find_id("PL", 3066, 2025), 123)
+        self.assertEqual(req.call_count, 2)
+        url = req.call_args.args[0]
+        self.assertEqual(m.http_stats()["por_endpoint"][m.endpoint_label(url)]["consultas_incompletas"], 0)
+
     def test_circuito_isolado_por_host(self):
         a = "https://dadosabertos.camara.leg.br/api/v2/proposicoes/123"
         b = "https://legis.senado.leg.br/dadosabertos/materia/123.json"
