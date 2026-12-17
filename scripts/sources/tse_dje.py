@@ -8,6 +8,7 @@ import urllib.request
 from .base import FonteIndisponivel, data_iso, hash_texto, limpar_texto, normalizar
 
 INDEX = "https://www.tse.jus.br/"
+INDEX_PAGINA = "https://www.tse.jus.br/paginainicial"
 HOST = "dje-rest.tse.jus.br"
 PATH = "/dje/rest/downloadDiario"
 MONTHS = "janeiro fevereiro marco abril maio junho julho agosto setembro outubro novembro dezembro".split()
@@ -41,6 +42,22 @@ def editions(markup):
         if stamp:
             found[(date[3], num)] = (url.geturl(), stamp)
     return list(found.values())[:3]
+
+
+def coletar_indice(ctx, hoje):
+    """Tenta os dois índices publicados pelo próprio TSE, sem relaxar a validação."""
+    erros = []
+    for url in (INDEX_PAGINA, INDEX):
+        ctx.checar(5)
+        resposta = ctx.cliente.get(url, timeout=8)
+        if not resposta.ok:
+            erros.append(resposta.erro or f"HTTP {resposta.status}")
+            continue
+        elegiveis = [(link, stamp) for link, stamp in editions(resposta.texto) if stamp <= hoje]
+        if elegiveis:
+            return elegiveis
+        erros.append("sem edições publicadas para a data")
+    raise FonteIndisponivel("índice do DJE indisponível: " + "; ".join(erros))
 
 
 class _SamePublisher(urllib.request.HTTPRedirectHandler):
