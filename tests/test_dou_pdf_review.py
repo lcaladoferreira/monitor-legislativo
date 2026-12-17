@@ -34,3 +34,26 @@ class PDFReviewTest(unittest.TestCase):
                         DAY, 237, 1)
         self.assertEqual(result["candidatas_a_revisao"], [])
         self.assertIn("Somente esta edição", result["cobertura"])
+
+
+class PDFOfficialIndexTest(unittest.TestCase):
+    def setUp(self):
+        self.html = """
+        <tr><td><a onclick="redirecionaSelect('../jsp/visualiza/index.jsp?jornal=515&amp;pagina=1&amp;data=17/12/2026&amp;totalArquivos=209');">DOU</a></td>
+        <td>237</td><td>17/12/2026</td><td>209</td>
+        <td><a onclick="redirecionaSelect('https://download.in.gov.br/sgpub/do/secao1/2026/2026_12_17/2026_12_17_ASSINADO_do1.pdf?arg1=temporario');">PDF</a></td></tr>
+        """
+
+    def test_exact_official_issue(self):
+        from dou_pdf_fetch import issue
+        num, pages, link = issue(self.html, DAY)
+        self.assertEqual((num, pages), (237, 209))
+        self.assertTrue(link.startswith("https://download.in.gov.br/"))
+
+    def test_rejects_wrong_host_and_multiple_issues(self):
+        from dou_pdf_fetch import issue
+        for html in [self.html.replace("download.in.gov.br", "example.com"),
+                     self.html.replace("totalArquivos=209", "totalArquivos=210"),
+                     self.html * 2]:
+            with self.assertRaises(ValueError):
+                issue(html, DAY)
