@@ -57,3 +57,18 @@ class PDFOfficialIndexTest(unittest.TestCase):
                      self.html * 2]:
             with self.assertRaises(ValueError):
                 issue(html, DAY)
+
+    def test_manifest_preserves_extra_and_does_not_expose_tokens(self):
+        from dou_pdf_fetch import coverage_manifest
+        extra = (self.html.replace(">DOU</a>", ">DOU - Seção 1 - Edição Extra A</a>")
+                 .replace("jornal=515", "jornal=600").replace("totalArquivos=209", "totalArquivos=1")
+                 .replace("<td>209</td>", "<td>1</td>") + "</tr>")
+        regular = self.html.replace(">DOU</a>", ">Diário Oficial da União - Seção 1</a>") + "</tr>"
+        manifest = coverage_manifest(regular + extra, DAY)
+        self.assertEqual([i["extra"] for i in manifest["edicoes"]], [None, "A"])
+        self.assertEqual([i["paginas_anunciadas"] for i in manifest["edicoes"]], [209, 1])
+        self.assertNotIn("temporario", str(manifest))
+        self.assertTrue(all(i["estado"] == "listada; não coletada" for i in manifest["edicoes"]))
+        for index in [extra + extra, extra.replace("data=17/12", "data=16/12"), "vazio"]:
+            with self.assertRaises(ValueError):
+                coverage_manifest(index, DAY)
