@@ -19883,6 +19883,26 @@
       "selection_reason": "ato tipo=Portaria órgão=mcti peso=10 → abaixo do limiar de novo artigo",
       "processed_at": "2026-12-18T10:09:33-03:00",
       "run_id": null
+    },
+    "chg_f8df8a3ee55848d4": {
+      "change_id": "chg_f8df8a3ee55848d4",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-em-reuniao-de-encerramento-do-ciclo-de-gestao-cct-projeta-os-6113e88b",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-18T15:57:11-03:00",
+      "run_id": null
+    },
+    "chg_81288ff03e0d1a57": {
+      "change_id": "chg_81288ff03e0d1a57",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-brasil-assume-presidencia-de-conferencia-ministerial-sobre-t-ae40322d",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-18T15:57:11-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -20164,19 +20184,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-24T14:49:53-03:00",
-      "dia": "2026-11-24",
-      "mudancas_novas": 24,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 2,
-      "adiadas": 1,
-      "stale": 0,
-      "aguardando_curadoria": 161,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-24T23:29:32-03:00",
       "dia": "2026-11-24",
@@ -20811,6 +20818,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 145,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-18T15:57:11-03:00",
+      "dia": "2026-12-18",
+      "mudancas_novas": 34,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 2,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 150,
       "run_id": null,
       "bootstrap": false
     }
