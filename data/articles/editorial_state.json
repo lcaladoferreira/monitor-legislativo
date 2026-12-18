@@ -19903,6 +19903,36 @@
       "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
       "processed_at": "2026-12-18T15:57:11-03:00",
       "run_id": null
+    },
+    "chg_0bc0ee60ee19373f": {
+      "change_id": "chg_0bc0ee60ee19373f",
+      "processed": true,
+      "editorial_action": "article_update",
+      "article_id": "art-marco-legal-da-inteligencia-artificial-pl-2338-2023",
+      "editorial_topic_id": "pl-2338-2023-marco-legal-da-inteligencia-artificial",
+      "selection_reason": "tipo=tramitação peso=6 score_prop=95 → continuação de assunto já coberto",
+      "processed_at": "2026-12-18T19:50:13-03:00",
+      "run_id": null
+    },
+    "chg_9bef94895019ebe9": {
+      "change_id": "chg_9bef94895019ebe9",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-mcti-e-prefeitura-do-rio-de-janeiro-firmam-acordo-para-viabi-dbc5685e",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-18T19:50:13-03:00",
+      "run_id": null
+    },
+    "chg_131645cd55da0234": {
+      "change_id": "chg_131645cd55da0234",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-3392-2026-estabelece-normas-minimas-de-seguranca-governanca-rastreabil",
+      "selection_reason": "tipo=publicação peso=5 score_prop=35 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-18T19:50:13-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -20181,22 +20211,15 @@
       "since": "2026-12-17",
       "editorial_topic_id": "req-444-2026-requer-licenca-para-desempenhar-missao-oficial-a-fim-de-part",
       "prioridade": 14
+    },
+    "chg_abfa647d2f5b9436": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-18",
+      "editorial_topic_id": "req-4712-2026-dispoe-sobre-o-desenvolvimento-o-fomento-e-o-uso-etico-e-res",
+      "prioridade": 14
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-24T23:29:32-03:00",
-      "dia": "2026-11-24",
-      "mudancas_novas": 41,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 19,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 153,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-25T10:00:45-03:00",
       "dia": "2026-11-25",
@@ -20829,6 +20852,19 @@
       "artigos_atualizados": 0,
       "ignoradas": 2,
       "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 150,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-18T19:50:12-03:00",
+      "dia": "2026-12-18",
+      "mudancas_novas": 36,
+      "novos_artigos": 0,
+      "artigos_atualizados": 1,
+      "ignoradas": 2,
+      "adiadas": 1,
       "stale": 0,
       "aguardando_curadoria": 150,
       "run_id": null,
