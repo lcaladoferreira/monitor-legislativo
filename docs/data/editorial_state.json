@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-17"
+    "atualizado_em": "2026-12-18"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -19843,21 +19843,39 @@
       "selection_reason": "tipo=tramitação peso=6 score_prop=95 → registro de protocolo sem valor editorial",
       "processed_at": "2026-12-17T21:37:17-03:00",
       "run_id": null
+    },
+    "chg_6a3310210532c10f": {
+      "change_id": "chg_6a3310210532c10f",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-19-2026-estabelece-condicoes-deveres-e-restricoes-ao-uso-de-oculos-i",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-18T03:37:12-03:00",
+      "run_id": null
+    },
+    "chg_838dcf785d137ee7": {
+      "change_id": "chg_838dcf785d137ee7",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-19-2026-estabelece-condicoes-deveres-e-restricoes-ao-uso-de-oculos-i",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-18T03:37:12-03:00",
+      "run_id": null
+    },
+    "chg_3bf99bd797e58afa": {
+      "change_id": "chg_3bf99bd797e58afa",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-institui-o-marco-legal-das-tecnologias-quanticas-e-da-inteli",
+      "editorial_topic_id": "pl-6463-2026-institui-o-marco-legal-das-tecnologias-quanticas-e-da-inteli",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-18T03:37:12-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
-    "chg_6a3310210532c10f": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-17",
-      "editorial_topic_id": "pl-19-2026-estabelece-condicoes-deveres-e-restricoes-ao-uso-de-oculos-i",
-      "prioridade": 13
-    },
-    "chg_838dcf785d137ee7": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-17",
-      "editorial_topic_id": "pl-19-2026-estabelece-condicoes-deveres-e-restricoes-ao-uso-de-oculos-i",
-      "prioridade": 12
-    },
     "chg_a206a0df1229748c": {
       "reason": "sem_cota_no_dia",
       "since": "2026-11-18",
@@ -20133,28 +20151,9 @@
       "since": "2026-12-17",
       "editorial_topic_id": "req-444-2026-requer-licenca-para-desempenhar-missao-oficial-a-fim-de-part",
       "prioridade": 14
-    },
-    "chg_3bf99bd797e58afa": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-17",
-      "editorial_topic_id": "pl-6463-2026-institui-o-marco-legal-das-tecnologias-quanticas-e-da-inteli",
-      "prioridade": 27
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-23T18:29:25-03:00",
-      "dia": "2026-11-23",
-      "mudancas_novas": 25,
-      "novos_artigos": 0,
-      "artigos_atualizados": 2,
-      "ignoradas": 5,
-      "adiadas": 5,
-      "stale": 0,
-      "aguardando_curadoria": 165,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-24T03:08:06-03:00",
       "dia": "2026-11-24",
@@ -20789,6 +20788,19 @@
       "adiadas": 1,
       "stale": 0,
       "aguardando_curadoria": 148,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-18T03:37:12-03:00",
+      "dia": "2026-12-18",
+      "mudancas_novas": 35,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 2,
+      "aguardando_curadoria": 144,
       "run_id": null,
       "bootstrap": false
     }
