@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-18"
+    "atualizado_em": "2026-12-19"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -19933,15 +19933,39 @@
       "selection_reason": "tipo=publicação peso=5 score_prop=35 → registro de protocolo sem valor editorial",
       "processed_at": "2026-12-18T19:50:13-03:00",
       "run_id": null
+    },
+    "chg_a206a0df1229748c": {
+      "change_id": "chg_a206a0df1229748c",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-5005-2025-altera-a-lei-no-9-610-de-19-de-fevereiro-de-1998-para-dispor",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-19T04:57:30-03:00",
+      "run_id": null
+    },
+    "chg_4705025f91bc5134": {
+      "change_id": "chg_4705025f91bc5134",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-dispoe-sobre-a-transparencia-dos-sistemas-automatizados-de-g",
+      "editorial_topic_id": "pl-6418-2026-dispoe-sobre-a-transparencia-dos-sistemas-automatizados-de-g",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-19T04:57:30-03:00",
+      "run_id": null
+    },
+    "chg_b3b6baaeae8f8a3d": {
+      "change_id": "chg_b3b6baaeae8f8a3d",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-portaria-setad-mcti-n-10-690-de-17-de-dezembro-de-2026-cd1833df",
+      "selection_reason": "ato tipo=Portaria órgão=mcti peso=10 → abaixo do limiar de novo artigo",
+      "processed_at": "2026-12-19T04:57:30-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
-    "chg_a206a0df1229748c": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-18",
-      "editorial_topic_id": "pl-5005-2025-altera-a-lei-no-9-610-de-19-de-fevereiro-de-1998-para-dispor",
-      "prioridade": 20
-    },
     "chg_11925f5fcfa080e2": {
       "reason": "sem_cota_no_dia",
       "since": "2026-11-23",
@@ -20200,12 +20224,6 @@
       "editorial_topic_id": "pl-6435-2026-altera-a-lei-no-13-123-de-20-de-maio-de-2015-para-disciplina",
       "prioridade": 14
     },
-    "chg_4705025f91bc5134": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-17",
-      "editorial_topic_id": "pl-6418-2026-dispoe-sobre-a-transparencia-dos-sistemas-automatizados-de-g",
-      "prioridade": 20
-    },
     "chg_3869c2eb4ac1d2d2": {
       "reason": "sem_cota_no_dia",
       "since": "2026-12-17",
@@ -20220,19 +20238,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-25T10:00:45-03:00",
-      "dia": "2026-11-25",
-      "mudancas_novas": 25,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 2,
-      "adiadas": 1,
-      "stale": 0,
-      "aguardando_curadoria": 153,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-25T19:37:35-03:00",
       "dia": "2026-11-25",
@@ -20867,6 +20872,19 @@
       "adiadas": 1,
       "stale": 0,
       "aguardando_curadoria": 150,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-19T04:57:30-03:00",
+      "dia": "2026-12-19",
+      "mudancas_novas": 34,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 1,
+      "adiadas": 0,
+      "stale": 1,
+      "aguardando_curadoria": 147,
       "run_id": null,
       "bootstrap": false
     }
