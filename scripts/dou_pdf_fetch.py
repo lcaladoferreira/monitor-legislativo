@@ -18,6 +18,8 @@ from dou_pdf_review import LIMIT, VIEW, review
 ROOT = "https://pesquisa.in.gov.br/imprensa/core/"
 HOSTS = {"pesquisa.in.gov.br", "download.in.gov.br"}
 MAX_HTML = 1024 * 1024
+# O inventário só lê metadados; não herda o teto de download de PDFs.
+MAX_LISTED_PAGES = 9999
 
 
 class EditionError(ValueError):
@@ -95,7 +97,7 @@ def coverage_manifest(index, day):
         if len(values) != 5 or values[2] != stamp or not values[1].isdigit() or not values[3].isdigit():
             raise EditionError("edição do DOU com data ou metadados inválidos")
         label = re.fullmatch(r"(?:DOU|Diário Oficial da União) - Seção ([123])(?: - Edição Extra ([A-Z]))?", values[0])
-        if not label or not 1 <= int(values[1]) <= 366 or not 1 <= int(values[3]) <= 600:
+        if not label or not 1 <= int(values[1]) <= 366 or not 1 <= int(values[3]) <= MAX_LISTED_PAGES:
             raise EditionError("edição do DOU não reconhecida no índice")
         actions = [html.unescape(x) for x in re.findall(r"redirecionaSelect\('([^']+)'\)", row)]
         views = [parse_qs(urlsplit(x).query) for x in actions

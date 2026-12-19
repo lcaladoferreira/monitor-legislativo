@@ -72,3 +72,15 @@ class PDFOfficialIndexTest(unittest.TestCase):
         for index in [extra + extra, extra.replace("data=17/12", "data=16/12"), "vazio"]:
             with self.assertRaises(ValueError):
                 coverage_manifest(index, DAY)
+
+    def test_manifest_keeps_large_section_without_relaxing_pdf_limit(self):
+        from dou_pdf_fetch import coverage_manifest, issue
+        # A edição oficial de 18/12/2026 anunciou 798 páginas na Seção 3.
+        large = (self.html.replace(">DOU</a>", ">Diário Oficial da União - Seção 3</a>")
+                 .replace("totalArquivos=209", "totalArquivos=798")
+                 .replace("<td>209</td>", "<td>798</td>"))
+        item = coverage_manifest(large, DAY)["edicoes"][0]
+        self.assertEqual((item["secao"], item["paginas_anunciadas"]), (3, 798))
+        self.assertEqual(item["estado"], "listada; não coletada")
+        with self.assertRaises(ValueError):
+            issue(large, DAY)
