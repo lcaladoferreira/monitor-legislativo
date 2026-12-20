@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-19"
+    "atualizado_em": "2026-12-20"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -19963,6 +19963,16 @@
       "selection_reason": "ato tipo=Portaria órgão=mcti peso=10 → abaixo do limiar de novo artigo",
       "processed_at": "2026-12-19T04:57:30-03:00",
       "run_id": null
+    },
+    "chg_d5cecab37649de44": {
+      "change_id": "chg_d5cecab37649de44",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-altera-a-lei-no-10-973-de-2-de-dezembro-de-2004-para-estimul",
+      "editorial_topic_id": "pl-6450-2026-altera-a-lei-no-10-973-de-2-de-dezembro-de-2004-para-estimul",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-20T03:24:57-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -20212,12 +20222,6 @@
       "editorial_topic_id": "pl-6451-2026-altera-a-lei-no-9-605-de-12-de-fevereiro-de-1998-para-estabe",
       "prioridade": 16
     },
-    "chg_d5cecab37649de44": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-17",
-      "editorial_topic_id": "pl-6450-2026-altera-a-lei-no-10-973-de-2-de-dezembro-de-2004-para-estimul",
-      "prioridade": 18
-    },
     "chg_eb74abed2e50c082": {
       "reason": "sem_cota_no_dia",
       "since": "2026-12-17",
@@ -20238,19 +20242,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-25T19:37:35-03:00",
-      "dia": "2026-11-25",
-      "mudancas_novas": 68,
-      "novos_artigos": 0,
-      "artigos_atualizados": 3,
-      "ignoradas": 39,
-      "adiadas": 4,
-      "stale": 0,
-      "aguardando_curadoria": 146,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-26T02:09:27-03:00",
       "dia": "2026-11-26",
@@ -20885,6 +20876,19 @@
       "adiadas": 0,
       "stale": 1,
       "aguardando_curadoria": 147,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-20T03:24:57-03:00",
+      "dia": "2026-12-20",
+      "mudancas_novas": 32,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 153,
       "run_id": null,
       "bootstrap": false
     }
