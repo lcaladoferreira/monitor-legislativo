@@ -19983,6 +19983,26 @@
       "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
       "processed_at": "2026-12-21T04:22:18-03:00",
       "run_id": null
+    },
+    "chg_7770802d36951407": {
+      "change_id": "chg_7770802d36951407",
+      "processed": true,
+      "editorial_action": "article_update",
+      "article_id": "art-marco-legal-da-inteligencia-artificial-pl-2338-2023",
+      "editorial_topic_id": "pl-2338-2023-marco-legal-da-inteligencia-artificial",
+      "selection_reason": "tipo=pauta peso=10 score_prop=95 → continuação de assunto já coberto",
+      "processed_at": "2026-12-21T14:59:12-03:00",
+      "run_id": null
+    },
+    "chg_11ad9290921ed2b7": {
+      "change_id": "chg_11ad9290921ed2b7",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-3392-2026-estabelece-normas-minimas-de-seguranca-governanca-rastreabil",
+      "selection_reason": "tipo=tramitação peso=3 score_prop=35 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-21T14:59:12-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -20246,19 +20266,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-26T12:21:24-03:00",
-      "dia": "2026-11-26",
-      "mudancas_novas": 29,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 1,
-      "adiadas": 2,
-      "stale": 0,
-      "aguardando_curadoria": 145,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-26T20:59:25-03:00",
       "dia": "2026-11-26",
@@ -20893,6 +20900,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 165,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-21T14:59:12-03:00",
+      "dia": "2026-12-21",
+      "mudancas_novas": 32,
+      "novos_artigos": 0,
+      "artigos_atualizados": 1,
+      "ignoradas": 1,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 168,
       "run_id": null,
       "bootstrap": false
     }
