@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-20"
+    "atualizado_em": "2026-12-21"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -19973,6 +19973,16 @@
       "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
       "processed_at": "2026-12-20T03:24:57-03:00",
       "run_id": null
+    },
+    "chg_018ee73874d2a4d9": {
+      "change_id": "chg_018ee73874d2a4d9",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-altera-a-lei-no-9-605-de-12-de-fevereiro-de-1998-para-estabe",
+      "editorial_topic_id": "pl-6451-2026-altera-a-lei-no-9-605-de-12-de-fevereiro-de-1998-para-estabe",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-21T04:22:18-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -20216,12 +20226,6 @@
       "editorial_topic_id": "pl-6452-2026-altera-a-lei-no-14-129-de-29-de-marco-de-2021-para-estabelec",
       "prioridade": 14
     },
-    "chg_018ee73874d2a4d9": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-17",
-      "editorial_topic_id": "pl-6451-2026-altera-a-lei-no-9-605-de-12-de-fevereiro-de-1998-para-estabe",
-      "prioridade": 16
-    },
     "chg_eb74abed2e50c082": {
       "reason": "sem_cota_no_dia",
       "since": "2026-12-17",
@@ -20242,19 +20246,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-26T02:09:27-03:00",
-      "dia": "2026-11-26",
-      "mudancas_novas": 27,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 0,
-      "adiadas": 0,
-      "stale": 1,
-      "aguardando_curadoria": 146,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-26T12:21:24-03:00",
       "dia": "2026-11-26",
@@ -20889,6 +20880,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 153,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-21T04:22:18-03:00",
+      "dia": "2026-12-21",
+      "mudancas_novas": 31,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 165,
       "run_id": null,
       "bootstrap": false
     }
