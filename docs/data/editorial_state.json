@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-21"
+    "atualizado_em": "2026-12-22"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -20003,6 +20003,16 @@
       "selection_reason": "tipo=tramitação peso=3 score_prop=35 → registro de protocolo sem valor editorial",
       "processed_at": "2026-12-21T14:59:12-03:00",
       "run_id": null
+    },
+    "chg_2db28ddc8757d4de": {
+      "change_id": "chg_2db28ddc8757d4de",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-altera-a-lei-no-12-608-de-10-de-abril-de-2012-politica-nacio",
+      "editorial_topic_id": "pl-6652-2026-altera-a-lei-no-12-608-de-10-de-abril-de-2012-politica-nacio",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-22T04:35:16-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -20264,12 +20274,6 @@
       "editorial_topic_id": "req-4712-2026-dispoe-sobre-o-desenvolvimento-o-fomento-e-o-uso-etico-e-res",
       "prioridade": 14
     },
-    "chg_2db28ddc8757d4de": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-21",
-      "editorial_topic_id": "pl-6652-2026-altera-a-lei-no-12-608-de-10-de-abril-de-2012-politica-nacio",
-      "prioridade": 21
-    },
     "chg_8d795df9948f6efa": {
       "reason": "sem_cota_no_dia",
       "since": "2026-12-21",
@@ -20296,19 +20300,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-27T05:36:50-03:00",
-      "dia": "2026-11-27",
-      "mudancas_novas": 30,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 0,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 146,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-27T16:06:59-03:00",
       "dia": "2026-11-27",
@@ -20943,6 +20934,19 @@
       "adiadas": 5,
       "stale": 0,
       "aguardando_curadoria": 170,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-22T04:35:16-03:00",
+      "dia": "2026-12-22",
+      "mudancas_novas": 35,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 172,
       "run_id": null,
       "bootstrap": false
     }
