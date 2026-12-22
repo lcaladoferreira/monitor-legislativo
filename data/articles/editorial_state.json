@@ -20053,6 +20053,26 @@
       "selection_reason": "tipo=parecer peso=12 score_prop=39 → registro de protocolo sem valor editorial",
       "processed_at": "2026-12-22T12:57:47-03:00",
       "run_id": null
+    },
+    "chg_52ef0ffed9bff861": {
+      "change_id": "chg_52ef0ffed9bff861",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-anpd-anpd-publica-os-artigos-vencedores-do-4o-premio-danilo-doned-1c1bd184",
+      "selection_reason": "ato tipo=News Item órgão=anpd peso=10 → sem valor editorial independente",
+      "processed_at": "2026-12-22T18:32:12-03:00",
+      "run_id": null
+    },
+    "chg_cf770b7ee34bfc72": {
+      "change_id": "chg_cf770b7ee34bfc72",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-mcti-inaugura-infraestrutura-de-fortalecimento-de-cibersegur-855d2c66",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-22T18:32:12-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -20379,22 +20399,15 @@
       "since": "2026-12-22",
       "editorial_topic_id": "pl-6704-2026-altera-a-lei-no-13-460-de-26-de-junho-de-2017-para-proteger",
       "prioridade": 14
+    },
+    "chg_7382f4d8a4f5dfcf": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-22",
+      "editorial_topic_id": "pl-6847-2026-altera-a-lei-no-15-211-de-17-de-setembro-de-2025-estatuto-di",
+      "prioridade": 22
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-28T07:31:10-03:00",
-      "dia": "2026-11-28",
-      "mudancas_novas": 28,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 0,
-      "adiadas": 0,
-      "stale": 1,
-      "aguardando_curadoria": 143,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-29T05:51:37-03:00",
       "dia": "2026-11-29",
@@ -21027,6 +21040,19 @@
       "artigos_atualizados": 0,
       "ignoradas": 4,
       "adiadas": 7,
+      "stale": 0,
+      "aguardando_curadoria": 173,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-22T18:32:12-03:00",
+      "dia": "2026-12-22",
+      "mudancas_novas": 44,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 2,
+      "adiadas": 1,
       "stale": 0,
       "aguardando_curadoria": 173,
       "run_id": null,
