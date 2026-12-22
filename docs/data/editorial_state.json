@@ -20013,6 +20013,46 @@
       "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
       "processed_at": "2026-12-22T04:35:16-03:00",
       "run_id": null
+    },
+    "chg_bbbfb979eb28c172": {
+      "change_id": "chg_bbbfb979eb28c172",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-pbia-inteligencia-artificial-verde-amarela-para-um-brasil-so-08732b5b",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-22T12:57:47-03:00",
+      "run_id": null
+    },
+    "chg_0a936f066633abff": {
+      "change_id": "chg_0a936f066633abff",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-anpd-ia-e-ambiente-digital-seguro-estao-entre-as-prioridades-da-a-21ef1322",
+      "selection_reason": "ato tipo=News Item órgão=anpd peso=10 → sem valor editorial independente",
+      "processed_at": "2026-12-22T12:57:47-03:00",
+      "run_id": null
+    },
+    "chg_0d0a0f5a0189729c": {
+      "change_id": "chg_0d0a0f5a0189729c",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-5342-2023-tipifica-o-crime-de-porno-fake-e-acrescenta-o-artigo-218-d-a",
+      "selection_reason": "tipo=parecer peso=12 score_prop=26 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-22T12:57:47-03:00",
+      "run_id": null
+    },
+    "chg_3c8afa2c93bc2c49": {
+      "change_id": "chg_3c8afa2c93bc2c49",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-1614-2025-altera-a-lei-no-14-533-de-11-de-janeiro-de-2023-para-dispor",
+      "selection_reason": "tipo=parecer peso=12 score_prop=39 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-22T12:57:47-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -20297,22 +20337,51 @@
       "since": "2026-12-21",
       "editorial_topic_id": "pl-6535-2026-altera-a-lei-no-14-133-de-1o-de-abril-de-2021-para-disciplin",
       "prioridade": 14
+    },
+    "chg_73057777ec067351": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-22",
+      "editorial_topic_id": "pl-5342-2023-tipifica-o-crime-de-porno-fake-e-acrescenta-o-artigo-218-d-a",
+      "prioridade": 13
+    },
+    "chg_6a35647a47673ad7": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-22",
+      "editorial_topic_id": "pl-1614-2025-altera-a-lei-no-14-533-de-11-de-janeiro-de-2023-para-dispor",
+      "prioridade": 13
+    },
+    "chg_88711723822f08b1": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-22",
+      "editorial_topic_id": "pl-6813-2026-altera-o-decreto-lei-no-2-848-de-7-de-dezembro-de-1940-codig",
+      "prioridade": 18
+    },
+    "chg_d6bbe1ec07f073d0": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-22",
+      "editorial_topic_id": "pl-6809-2026-institui-a-lei-ia-sustentavel-estabelece-normas-gerais-de-re",
+      "prioridade": 25
+    },
+    "chg_f021bbe017e6662d": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-22",
+      "editorial_topic_id": "pl-6737-2026-institui-o-programa-nacional-de-apoio-a-inteligencia-artific",
+      "prioridade": 18
+    },
+    "chg_3711f19ac8ff0441": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-22",
+      "editorial_topic_id": "pl-6715-2026-altera-a-lei-no-9-394-de-20-de-dezembro-de-1996-lei-de-diret",
+      "prioridade": 16
+    },
+    "chg_6d729dc189af58d3": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-22",
+      "editorial_topic_id": "pl-6704-2026-altera-a-lei-no-13-460-de-26-de-junho-de-2017-para-proteger",
+      "prioridade": 14
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-27T16:06:59-03:00",
-      "dia": "2026-11-27",
-      "mudancas_novas": 29,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 1,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 143,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-28T07:31:10-03:00",
       "dia": "2026-11-28",
@@ -20947,6 +21016,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 172,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-22T12:57:47-03:00",
+      "dia": "2026-12-22",
+      "mudancas_novas": 45,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 4,
+      "adiadas": 7,
+      "stale": 0,
+      "aguardando_curadoria": 173,
       "run_id": null,
       "bootstrap": false
     }
