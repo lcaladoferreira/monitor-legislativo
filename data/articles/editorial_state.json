@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-22"
+    "atualizado_em": "2026-12-23"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -20123,6 +20123,16 @@
       "selection_reason": "tipo=relatoria peso=9 score_prop=38 → continuação de assunto já coberto",
       "processed_at": "2026-12-22T23:21:56-03:00",
       "run_id": null
+    },
+    "chg_d6bbe1ec07f073d0": {
+      "change_id": "chg_d6bbe1ec07f073d0",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-institui-a-lei-ia-sustentavel-estabelece-normas-gerais-de-re",
+      "editorial_topic_id": "pl-6809-2026-institui-a-lei-ia-sustentavel-estabelece-normas-gerais-de-re",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-23T07:00:20-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -20426,12 +20436,6 @@
       "editorial_topic_id": "pl-6813-2026-altera-o-decreto-lei-no-2-848-de-7-de-dezembro-de-1940-codig",
       "prioridade": 18
     },
-    "chg_d6bbe1ec07f073d0": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-22",
-      "editorial_topic_id": "pl-6809-2026-institui-a-lei-ia-sustentavel-estabelece-normas-gerais-de-re",
-      "prioridade": 25
-    },
     "chg_f021bbe017e6662d": {
       "reason": "sem_cota_no_dia",
       "since": "2026-12-22",
@@ -20458,19 +20462,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-30T05:27:29-03:00",
-      "dia": "2026-11-30",
-      "mudancas_novas": 26,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 0,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 143,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-30T19:40:26-03:00",
       "dia": "2026-11-30",
@@ -21105,6 +21096,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 175,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-23T07:00:20-03:00",
+      "dia": "2026-12-23",
+      "mudancas_novas": 42,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 177,
       "run_id": null,
       "bootstrap": false
     }
