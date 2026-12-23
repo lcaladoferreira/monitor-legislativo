@@ -20073,6 +20073,56 @@
       "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
       "processed_at": "2026-12-22T18:32:12-03:00",
       "run_id": null
+    },
+    "chg_0c11d5dcb23c681c": {
+      "change_id": "chg_0c11d5dcb23c681c",
+      "processed": true,
+      "editorial_action": "article_update",
+      "article_id": "art-solicita-informacoes-ao-ministerio-de-minas-e-energia-acerca",
+      "editorial_topic_id": "ric-3132-2026-solicita-informacoes-ao-ministerio-de-minas-e-energia-acerca",
+      "selection_reason": "tipo=parecer peso=12 score_prop=32 → continuação de assunto já coberto",
+      "processed_at": "2026-12-22T23:21:56-03:00",
+      "run_id": null
+    },
+    "chg_f4814ff0851fd909": {
+      "change_id": "chg_f4814ff0851fd909",
+      "processed": true,
+      "editorial_action": "article_update",
+      "article_id": "art-solicita-informacoes-ao-ministerio-de-minas-e-energia-acerca",
+      "editorial_topic_id": "ric-3132-2026-solicita-informacoes-ao-ministerio-de-minas-e-energia-acerca",
+      "selection_reason": "tipo=parecer peso=12 score_prop=32 → continuação de assunto já coberto",
+      "processed_at": "2026-12-22T23:21:56-03:00",
+      "run_id": null
+    },
+    "chg_9a601a01026b770d": {
+      "change_id": "chg_9a601a01026b770d",
+      "processed": true,
+      "editorial_action": "article_update",
+      "article_id": "art-solicita-informacoes-ao-ministerio-da-fazenda-acerca-de-even",
+      "editorial_topic_id": "ric-3131-2026-solicita-informacoes-ao-ministerio-da-fazenda-acerca-de-even",
+      "selection_reason": "tipo=parecer peso=12 score_prop=34 → continuação de assunto já coberto",
+      "processed_at": "2026-12-22T23:21:56-03:00",
+      "run_id": null
+    },
+    "chg_91e0f1ee16f5d5ac": {
+      "change_id": "chg_91e0f1ee16f5d5ac",
+      "processed": true,
+      "editorial_action": "article_update",
+      "article_id": "art-solicita-informacoes-ao-ministerio-da-fazenda-acerca-de-even",
+      "editorial_topic_id": "ric-3131-2026-solicita-informacoes-ao-ministerio-da-fazenda-acerca-de-even",
+      "selection_reason": "tipo=parecer peso=12 score_prop=34 → continuação de assunto já coberto",
+      "processed_at": "2026-12-22T23:21:56-03:00",
+      "run_id": null
+    },
+    "chg_2f02b36424b0f1c2": {
+      "change_id": "chg_2f02b36424b0f1c2",
+      "processed": true,
+      "editorial_action": "article_update",
+      "article_id": "art-institui-no-ambito-do-programa-antes-que-aconteca-o-programa",
+      "editorial_topic_id": "pl-750-2026-institui-no-ambito-do-programa-antes-que-aconteca-o-programa",
+      "selection_reason": "tipo=relatoria peso=9 score_prop=38 → continuação de assunto já coberto",
+      "processed_at": "2026-12-22T23:21:56-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -20408,19 +20458,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-11-29T05:51:37-03:00",
-      "dia": "2026-11-29",
-      "mudancas_novas": 27,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 0,
-      "adiadas": 0,
-      "stale": 3,
-      "aguardando_curadoria": 143,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-11-30T05:27:29-03:00",
       "dia": "2026-11-30",
@@ -21055,6 +21092,19 @@
       "adiadas": 1,
       "stale": 0,
       "aguardando_curadoria": 173,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-22T23:21:56-03:00",
+      "dia": "2026-12-22",
+      "mudancas_novas": 47,
+      "novos_artigos": 0,
+      "artigos_atualizados": 5,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 175,
       "run_id": null,
       "bootstrap": false
     }
