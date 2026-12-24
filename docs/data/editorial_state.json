@@ -21623,6 +21623,46 @@
       "selection_reason": "ato tipo=Portaria órgão=dou peso=5 → sem valor editorial independente",
       "processed_at": "2026-12-24T14:49:26-03:00",
       "run_id": null
+    },
+    "chg_3eca5703bfcd5046": {
+      "change_id": "chg_3eca5703bfcd5046",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-supercomputadores-ampliam-capacidade-do-brasil-de-transforma-6d428ccf",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-24T19:57:01-03:00",
+      "run_id": null
+    },
+    "chg_955ad92cbe2958f6": {
+      "change_id": "chg_955ad92cbe2958f6",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-dou-portaria-iphan-no-424-de-23-de-dezembro-de-2026-9f026188",
+      "selection_reason": "ato tipo=Portaria órgão=dou peso=5 → sem valor editorial independente",
+      "processed_at": "2026-12-24T19:57:01-03:00",
+      "run_id": null
+    },
+    "chg_845af40794f0733d": {
+      "change_id": "chg_845af40794f0733d",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-dou-portaria-icmbio-no-5-792-de-21-de-dezembro-de-2026-7e776318",
+      "selection_reason": "ato tipo=Portaria órgão=dou peso=5 → sem valor editorial independente",
+      "processed_at": "2026-12-24T19:57:01-03:00",
+      "run_id": null
+    },
+    "chg_476ccc3b89f4a7ef": {
+      "change_id": "chg_476ccc3b89f4a7ef",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-conecta-capacita-une-infraestrutura-e-formacao-para-ampliar-a586bf25",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-24T19:57:01-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -22000,19 +22040,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-12-04T14:59:19-03:00",
-      "dia": "2026-12-04",
-      "mudancas_novas": 41,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 1,
-      "adiadas": 3,
-      "stale": 0,
-      "aguardando_curadoria": 139,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-12-04T21:59:13-03:00",
       "dia": "2026-12-04",
@@ -22647,6 +22674,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 184,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-24T19:57:01-03:00",
+      "dia": "2026-12-24",
+      "mudancas_novas": 53,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 4,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 186,
       "run_id": null,
       "bootstrap": false
     }
