@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-24"
+    "atualizado_em": "2026-12-25"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -21663,21 +21663,39 @@
       "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
       "processed_at": "2026-12-24T19:57:01-03:00",
       "run_id": null
+    },
+    "chg_9f06f4392eeaab50": {
+      "change_id": "chg_9f06f4392eeaab50",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-no-782-de-18-de-novembro-de-2026-d879787d",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-25T00:08:32-03:00",
+      "run_id": null
+    },
+    "chg_9d7f9f66cb9ff70a": {
+      "change_id": "chg_9d7f9f66cb9ff70a",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-no-773-de-17-de-novembro-de-2026-661c44b9",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-25T00:08:32-03:00",
+      "run_id": null
+    },
+    "chg_c3d31a82602e5890": {
+      "change_id": "chg_c3d31a82602e5890",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-institui-a-politica-nacional-de-soberania-e-desenvolvimento-",
+      "editorial_topic_id": "pl-6920-2026-institui-a-politica-nacional-de-soberania-e-desenvolvimento",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-25T00:08:32-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
-    "chg_9f06f4392eeaab50": {
-      "reason": "cota_diaria_atingida",
-      "since": "2026-11-24",
-      "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-no-782-de-18-de-novembro-de-2026-d879787d",
-      "prioridade": 13
-    },
-    "chg_9d7f9f66cb9ff70a": {
-      "reason": "cota_diaria_atingida",
-      "since": "2026-11-24",
-      "editorial_topic_id": "ato-dou-portaria-gabpr-anpd-no-773-de-17-de-novembro-de-2026-661c44b9",
-      "prioridade": 13
-    },
     "chg_cc96bea580d735d0": {
       "reason": "sem_cota_no_dia",
       "since": "2026-11-25",
@@ -21972,12 +21990,6 @@
       "editorial_topic_id": "pl-5005-2025-altera-a-lei-no-9-610-de-19-de-fevereiro-de-1998-para-dispor",
       "prioridade": 13
     },
-    "chg_c3d31a82602e5890": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-23",
-      "editorial_topic_id": "pl-6920-2026-institui-a-politica-nacional-de-soberania-e-desenvolvimento",
-      "prioridade": 21
-    },
     "chg_a59fdcccec33edd7": {
       "reason": "sem_cota_no_dia",
       "since": "2026-12-23",
@@ -22040,19 +22052,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-12-04T21:59:13-03:00",
-      "dia": "2026-12-04",
-      "mudancas_novas": 43,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 3,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 139,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-12-05T06:04:34-03:00",
       "dia": "2026-12-05",
@@ -22687,6 +22686,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 186,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-25T00:08:32-03:00",
+      "dia": "2026-12-25",
+      "mudancas_novas": 49,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 2,
+      "aguardando_curadoria": 187,
       "run_id": null,
       "bootstrap": false
     }
