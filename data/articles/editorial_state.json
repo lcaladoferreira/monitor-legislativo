@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-25"
+    "atualizado_em": "2026-12-26"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -21693,21 +21693,39 @@
       "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
       "processed_at": "2026-12-25T00:08:32-03:00",
       "run_id": null
+    },
+    "chg_cc96bea580d735d0": {
+      "change_id": "chg_cc96bea580d735d0",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-212-2026-criminaliza-a-producao-e-a-disseminacao-de-conteudo-audiovis",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-26T00:01:08-03:00",
+      "run_id": null
+    },
+    "chg_f3ed7d5fee16a498": {
+      "change_id": "chg_f3ed7d5fee16a498",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-212-2026-criminaliza-a-producao-e-a-disseminacao-de-conteudo-audiovis",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-26T00:01:08-03:00",
+      "run_id": null
+    },
+    "chg_6ddb427559d701dd": {
+      "change_id": "chg_6ddb427559d701dd",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-altera-a-lei-no-12-965-de-23-de-abril-de-2014-marc-ad8799c2",
+      "editorial_topic_id": "pl-6918-2026-altera-a-lei-no-12-965-de-23-de-abril-de-2014-marco-civil-da",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-26T00:01:08-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
-    "chg_cc96bea580d735d0": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-25",
-      "editorial_topic_id": "pl-212-2026-criminaliza-a-producao-e-a-disseminacao-de-conteudo-audiovis",
-      "prioridade": 13
-    },
-    "chg_f3ed7d5fee16a498": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-25",
-      "editorial_topic_id": "pl-212-2026-criminaliza-a-producao-e-a-disseminacao-de-conteudo-audiovis",
-      "prioridade": 13
-    },
     "chg_1ad9834f63b9a85f": {
       "reason": "sem_cota_no_dia",
       "since": "2026-11-26",
@@ -22014,12 +22032,6 @@
       "editorial_topic_id": "pl-6861-2026-altera-a-lei-no-11-196-de-21-de-novembro-de-2005-para-instit",
       "prioridade": 18
     },
-    "chg_6ddb427559d701dd": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-23",
-      "editorial_topic_id": "pl-6918-2026-altera-a-lei-no-12-965-de-23-de-abril-de-2014-marco-civil-da",
-      "prioridade": 20
-    },
     "chg_c57038518e4a58f5": {
       "reason": "sem_cota_no_dia",
       "since": "2026-12-23",
@@ -22052,19 +22064,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-12-05T06:04:34-03:00",
-      "dia": "2026-12-05",
-      "mudancas_novas": 40,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 0,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 139,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-12-06T04:33:35-03:00",
       "dia": "2026-12-06",
@@ -22699,6 +22698,19 @@
       "adiadas": 0,
       "stale": 2,
       "aguardando_curadoria": 187,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-26T00:01:08-03:00",
+      "dia": "2026-12-26",
+      "mudancas_novas": 46,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 2,
+      "aguardando_curadoria": 190,
       "run_id": null,
       "bootstrap": false
     }
