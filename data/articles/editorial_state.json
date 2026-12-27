@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2026-12-26"
+    "atualizado_em": "2026-12-27"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -21723,15 +21723,29 @@
       "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
       "processed_at": "2026-12-26T00:01:08-03:00",
       "run_id": null
+    },
+    "chg_1ad9834f63b9a85f": {
+      "change_id": "chg_1ad9834f63b9a85f",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-cnj-portaria-cnj-no-563-afbdc1dd",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2026-12-27T04:16:58-03:00",
+      "run_id": null
+    },
+    "chg_f5c72bebdc13c42d": {
+      "change_id": "chg_f5c72bebdc13c42d",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-altera-a-lei-no-12-965-de-23-de-abril-de-2014-marc-61bb0170",
+      "editorial_topic_id": "pl-6874-2026-altera-a-lei-no-12-965-de-23-de-abril-de-2014-marco-civil-da",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2026-12-27T04:16:58-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
-    "chg_1ad9834f63b9a85f": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-11-26",
-      "editorial_topic_id": "ato-cnj-portaria-cnj-no-563-afbdc1dd",
-      "prioridade": 12
-    },
     "chg_61af7461980891ed": {
       "reason": "cota_diaria_atingida",
       "since": "2026-12-02",
@@ -22020,12 +22034,6 @@
       "editorial_topic_id": "pl-6884-2026-altera-a-lei-no-11-340-de-7-de-agosto-de-2006-lei-maria-da-p",
       "prioridade": 14
     },
-    "chg_f5c72bebdc13c42d": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-23",
-      "editorial_topic_id": "pl-6874-2026-altera-a-lei-no-12-965-de-23-de-abril-de-2014-marco-civil-da",
-      "prioridade": 19
-    },
     "chg_fb4f2200976d0371": {
       "reason": "sem_cota_no_dia",
       "since": "2026-12-23",
@@ -22064,19 +22072,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-12-06T04:33:35-03:00",
-      "dia": "2026-12-06",
-      "mudancas_novas": 39,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 0,
-      "adiadas": 0,
-      "stale": 1,
-      "aguardando_curadoria": 139,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-12-07T05:08:32-03:00",
       "dia": "2026-12-07",
@@ -22711,6 +22706,19 @@
       "adiadas": 0,
       "stale": 2,
       "aguardando_curadoria": 190,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-27T04:16:58-03:00",
+      "dia": "2026-12-27",
+      "mudancas_novas": 43,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 1,
+      "aguardando_curadoria": 195,
       "run_id": null,
       "bootstrap": false
     }
