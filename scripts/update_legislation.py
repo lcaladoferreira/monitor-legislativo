@@ -37,7 +37,8 @@ Fontes oficiais consultadas (quando tecnicamente disponíveis):
     /deputados/{id} (nome/partido/UF do relator)
     /eventos (agenda futura)
   Senado Federal — API de Dados Abertos v7
-    /materia/pesquisa/lista (busca por sigla/número/ano e palavra-chave)
+    /materia/pesquisa/lista (busca por sigla/número/ano)
+    /processo?ano=AAAA (descoberta anual e filtro temático local)
     /materia/{codigo} (detalhe: ementa, autoria, decisão/destino)
     /materia/movimentacoes/{codigo} (situação atual + informes legislativos)
     /materia/relatorias/{codigo} (relatoria atual e histórico)
@@ -216,6 +217,8 @@ def endpoint_label(url):
     casa = "camara" if "camara" in partes.netloc else (
         "senado" if "senado" in partes.netloc else "outro")
     seg = [p for p in partes.path.split("/") if p][2:] if casa != "outro" else []
+    if casa == "senado" and partes.path.rstrip("/").endswith("/dadosabertos/processo"):
+        return "senado:processo"
     limpos = []
     for p in seg:
         limpos.append("{id}" if p.isdigit() else p.removesuffix(".json"))
@@ -495,6 +498,41 @@ def senado_search(sigla=None, numero=None, ano=None, palavra_chave=None):
         return as_list(d["PesquisaBasicaMateria"]["Materias"]["Materia"])
     except (TypeError, KeyError):
         return []
+
+
+
+def senado_discovery_rows(ano):
+    """Lista oficial do ano completo, sem depender do índice textual do Senado.
+
+    A pesquisa legada por palavra-chave assume o ano atual quando não
+    informado. Mantemos esse recorte e a mesma função de relevância local,
+    usando ementa e identificação de cada processo, inclusive encerrados.
+    Falha de transporte ou contrato inválido nunca equivale a zero novidades.
+    """
+    d = http_get_json(f"{SENADO}/processo?ano={ano}", timeout=25, retries=2)
+    polite_pause()
+    if not isinstance(d, list):
+        raise ValueError("listagem anual do Senado indisponível ou inválida")
+    result = []
+    for item in d:
+        if not isinstance(item, dict):
+            raise ValueError("registro sem estrutura de processo")
+        ident = item.get("identificacao")
+        if not isinstance(ident, str) or not ident.strip():
+            raise ValueError("identificação ausente na listagem do Senado")
+        tipo = ident.split()[0].upper()
+        if tipo not in TIPOS_INCLUIR and tipo not in TIPOS_REQUERIMENTO:
+            continue
+        match = re.fullmatch(r"([A-Z]+)\s+(\d+)/(\d{4})(?:\s+.*)?", ident)
+        codigo, ementa = item.get("codigoMateria"), item.get("ementa")
+        if (not match or int(match[3]) != int(ano) or
+                not str(codigo).isdigit() or int(codigo) <= 0 or not isinstance(ementa, str)):
+            raise ValueError(f"contrato inesperado na matéria {ident}")
+        result.append({"Codigo": str(codigo), "Sigla": tipo, "Numero": match[2],
+                       "Ano": match[3], "Ementa": ementa,
+                       "DescricaoIdentificacao": ident, "Autor": item.get("autoria") or "",
+                       "_fonte_descoberta": f"{SENADO}/processo?ano={ano}"})
+    return result
 
 
 def senado_codes_from_prop(p):
@@ -1264,28 +1302,28 @@ class Collector:
                     break
             if not found:
                 self.errors.append("watchlist Senado PL 3592/2023: não confirmado na busca oficial")
-        for kw in ("inteligencia artificial", "deepfake", "reconhecimento facial"):
-            if BUDGET.expirado():
-                break
-            for m in senado_search(palavra_chave=kw):
-                rel = relevance(f"{m.get('Ementa', '')} {m.get('DescricaoIdentificacao', '')}")
-                if not rel:
-                    continue
-                tipo = (m.get("Sigla") or "").upper()
-                if tipo not in TIPOS_INCLUIR and tipo not in TIPOS_REQUERIMENTO:
-                    continue
-                try:
-                    numero = int(str(m.get("Numero")).lstrip("0") or "0")
-                    ano = int(str(m.get("Ano")))
-                except (TypeError, ValueError):
-                    continue
-                key = ("senado", tipo, numero, ano)
-                if key in known_keys or any(f.get("Codigo") == m.get("Codigo") for f in found):
-                    continue
-                m["_relevancia"] = rel
-                found.append(m)
+        # O índice textual devolveu HTTP 400 inclusive no endpoint sucessor.
+        # Percorrer a listagem anual oficial mantém a descoberta independente
+        # desse índice e permite aplicar a relevância também a novos termos.
+        try:
+            ano = int(self.today[:4])
+            rows = senado_discovery_rows(ano)
+            if not rows and any(k[0] == "senado" and k[3] == ano for k in known_keys):
+                raise ValueError("listagem anual vazia para ano com matérias conhecidas")
+        except (ValueError, BudgetExceeded) as e:
+            self.errors.append(f"senado_descoberta: {e}")
+            return found
+        for m in rows:
+            rel = relevance(f"{m.get('Ementa', '')} {m.get('DescricaoIdentificacao', '')}")
+            if not rel:
+                continue
+            key = ("senado", m["Sigla"], int(m["Numero"]), int(m["Ano"]))
+            if key in known_keys or any(f.get("Codigo") == m.get("Codigo") for f in found):
+                continue
+            m["_relevancia"] = rel
+            found.append(m)
         if found:
-            self._add_fonte("API de Dados Abertos do Senado Federal — descoberta (palavra-chave)")
+            self._add_fonte("API de Dados Abertos do Senado Federal — listagem anual e filtro temático")
         return found
 
     def build_new_senado_record(self, m):
@@ -1343,7 +1381,7 @@ class Collector:
                           "evento": f"Apresentação do {tipo} {numero}/{ano} no Senado Federal.",
                           "fonte": ficha}],
             "origem": "descoberta_automatica",
-            "fonte_descoberta": f"{SENADO}/materia/pesquisa/lista (palavra-chave)",
+            "fonte_descoberta": m.get("_fonte_descoberta") or f"{SENADO}/materia/pesquisa/lista (watchlist)",
             "revisao_pendente": True,
             "api_senado": {"codigo_materia": code, "verificado_em": self.run_iso,
                            "tramitando": ident.get("IndicadorTramitando")},
