@@ -67,6 +67,8 @@ def fake_urllib(url, timeout):
                                                "descricaoSituacao": "Aguardando Parecer",
                                                "siglaOrgao": "CCP", "regime": "Ordinária",
                                                "apreciacao": "Proposição Sujeita à Apreciação Conclusiva"}}}
+    if "/dadosabertos/processo?" in url:
+        return []
     if "/materia/" in url:  # Senado
         return {"DetalheMateria": {"Materia": {"DadosBasicosMateria": {"EmentaMateria": "IA"}}},
                 "MovimentacaoMateria": {"Materia": {"Autuacoes": {"Autuacao": [{
