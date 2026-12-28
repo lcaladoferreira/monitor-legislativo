@@ -21903,6 +21903,26 @@
       "selection_reason": "ruido_administrativo",
       "processed_at": "2026-12-28T03:32:16-03:00",
       "run_id": null
+    },
+    "chg_94a3f3b06f43224f": {
+      "change_id": "chg_94a3f3b06f43224f",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-anpd-em-meio-ao-aumento-de-incidentes-de-seguranca-anpd-publica-r-fcde0e59",
+      "selection_reason": "ato tipo=News Item órgão=anpd peso=10 → sem valor editorial independente",
+      "processed_at": "2026-12-28T14:51:07-03:00",
+      "run_id": null
+    },
+    "chg_a311d9c2360f9492": {
+      "change_id": "chg_a311d9c2360f9492",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-4589-2024-institui-o-sistema-de-assistencia-automatica-por-inteligenci",
+      "selection_reason": "tipo=parecer peso=12 score_prop=22 → registro de protocolo sem valor editorial",
+      "processed_at": "2026-12-28T14:51:07-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -22223,22 +22243,15 @@
       "since": "2026-12-23",
       "editorial_topic_id": "ato-dou-portaria-sctie-ms-no-86-de-18-de-dezembro-de-2026-34137573",
       "prioridade": 13
+    },
+    "chg_bd3358178b901658": {
+      "reason": "sem_cota_no_dia",
+      "since": "2026-12-28",
+      "editorial_topic_id": "pl-4589-2024-institui-o-sistema-de-assistencia-automatica-por-inteligenci",
+      "prioridade": 13
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-12-07T18:57:03-03:00",
-      "dia": "2026-12-07",
-      "mudancas_novas": 40,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 5,
-      "adiadas": 1,
-      "stale": 0,
-      "aguardando_curadoria": 139,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-12-07T21:34:21-03:00",
       "dia": "2026-12-07",
@@ -22873,6 +22886,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 204,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-28T14:51:06-03:00",
+      "dia": "2026-12-28",
+      "mudancas_novas": 44,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 2,
+      "adiadas": 1,
+      "stale": 0,
+      "aguardando_curadoria": 206,
       "run_id": null,
       "bootstrap": false
     }
