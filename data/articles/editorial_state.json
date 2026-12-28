@@ -21923,6 +21923,26 @@
       "selection_reason": "tipo=parecer peso=12 score_prop=22 → registro de protocolo sem valor editorial",
       "processed_at": "2026-12-28T14:51:07-03:00",
       "run_id": null
+    },
+    "chg_b64d30e1f97ce999": {
+      "change_id": "chg_b64d30e1f97ce999",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-portaria-interministerial-mdic-mcti-n-211-de-22-de-dezembro-3d249bb5",
+      "selection_reason": "ato tipo=Portaria órgão=mcti peso=10 → abaixo do limiar de novo artigo",
+      "processed_at": "2026-12-28T15:13:49-03:00",
+      "run_id": null
+    },
+    "chg_d31ce3653a2f8654": {
+      "change_id": "chg_d31ce3653a2f8654",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-portaria-interministerial-mdic-mcti-n-210-de-22-de-dezembro-243d17ea",
+      "selection_reason": "ato tipo=Portaria órgão=mcti peso=10 → abaixo do limiar de novo artigo",
+      "processed_at": "2026-12-28T15:13:49-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -22252,19 +22272,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-12-07T21:34:21-03:00",
-      "dia": "2026-12-07",
-      "mudancas_novas": 42,
-      "novos_artigos": 0,
-      "artigos_atualizados": 0,
-      "ignoradas": 7,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 150,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-12-08T04:44:47-03:00",
       "dia": "2026-12-08",
@@ -22899,6 +22906,19 @@
       "adiadas": 1,
       "stale": 0,
       "aguardando_curadoria": 206,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-28T15:13:49-03:00",
+      "dia": "2026-12-28",
+      "mudancas_novas": 44,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 2,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 208,
       "run_id": null,
       "bootstrap": false
     }
