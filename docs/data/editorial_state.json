@@ -22163,6 +22163,16 @@
       "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
       "processed_at": "2026-12-29T15:04:49-03:00",
       "run_id": null
+    },
+    "chg_b35357b8d86e212d": {
+      "change_id": "chg_b35357b8d86e212d",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-balanco-mcti-2023-2026-publicacao-destaca-a-recomposicao-de-174d3155",
+      "selection_reason": "ato tipo=noticia órgão=mcti peso=7 → sem valor editorial independente",
+      "processed_at": "2026-12-29T20:41:05-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -22522,19 +22532,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-12-08T17:28:40-03:00",
-      "dia": "2026-12-08",
-      "mudancas_novas": 35,
-      "novos_artigos": 0,
-      "artigos_atualizados": 1,
-      "ignoradas": 2,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 157,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-12-09T02:46:10-03:00",
       "dia": "2026-12-09",
@@ -23169,6 +23166,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 216,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-29T20:41:05-03:00",
+      "dia": "2026-12-29",
+      "mudancas_novas": 43,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 1,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 217,
       "run_id": null,
       "bootstrap": false
     }
