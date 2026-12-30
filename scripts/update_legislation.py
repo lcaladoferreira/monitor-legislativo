@@ -1280,6 +1280,16 @@ class Collector:
             },
         }
         rec["impacto"] = compute_impact_score(rec)
+        # Descobertas entram no denominador desta rodada; detalhe oficial
+        # efetivamente obtido deve entrar também no numerador (mesmo critério
+        # de update_camara_prop). Resultado apenas da pesquisa não é ficha.
+        if detalhe_ok:
+            self._add_fontes(FONTES_CAMARA[:2])
+            self._marca_verificada(rec["id"])
+        else:
+            rec["api_camara"]["verificado_em"] = None
+            with self._lock:
+                self.errors.append(f"{rec['id']}: detalhe indisponível na descoberta da Câmara")
         return rec
 
     # ------------------------------------------------- descoberta: Senado
@@ -1387,6 +1397,15 @@ class Collector:
                            "tramitando": ident.get("IndicadorTramitando")},
         }
         rec["impacto"] = compute_impact_score(rec)
+        # Mesmo critério de update_senado_refs: ficha ou movimentações
+        # consultadas. Não promover candidato vindo apenas da pesquisa.
+        if det or mov:
+            self._add_fontes(FONTES_SENADO[:2])
+            self._marca_verificada(rec["id"])
+        else:
+            rec["api_senado"]["verificado_em"] = None
+            with self._lock:
+                self.errors.append(f"{rec['id']}: detalhe e movimentações indisponíveis na descoberta do Senado")
         return rec
 
     # ------------------------------------------------------------- eventos
