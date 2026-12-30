@@ -22483,6 +22483,16 @@
       "selection_reason": "tipo=apensação peso=2 score_prop=19 → abaixo do limiar de atualização",
       "processed_at": "2026-12-30T12:11:39-03:00",
       "run_id": null
+    },
+    "chg_5deb5c7e1d441896": {
+      "change_id": "chg_5deb5c7e1d441896",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-mcti-portaria-setad-mcti-n-10-690-de-17-de-dezembro-de-2026-cd1833df",
+      "selection_reason": "ato tipo=Portaria órgão=mcti peso=10 → sem valor editorial independente",
+      "processed_at": "2026-12-30T18:25:48-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -22854,19 +22864,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-12-10T06:38:01-03:00",
-      "dia": "2026-12-10",
-      "mudancas_novas": 36,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 2,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 159,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-12-11T00:29:21-03:00",
       "dia": "2026-12-11",
@@ -23501,6 +23498,19 @@
       "adiadas": 3,
       "stale": 0,
       "aguardando_curadoria": 225,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-30T18:25:48-03:00",
+      "dia": "2026-12-30",
+      "mudancas_novas": 42,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 1,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 229,
       "run_id": null,
       "bootstrap": false
     }
