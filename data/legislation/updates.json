@@ -121,6 +121,22 @@
     },
     {
       "data": "2026-12-30",
+      "titulo": "PL 5882/2026: Notificação de Apensação (registro incorporado)",
+      "descricao": "Em 2026-12-30, MESA: Apense-se a este o PL 5988/2026 Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "apensação",
+      "proposicao": "camara_pl_5882_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654736",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-12-07 — Recebimento pelo(a) CCOM.",
+      "valor_novo": "2026-12-30 — Apense-se a este o PL 5988/2026",
+      "data_deteccao": "2026-12-30",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654736",
+      "timestamp_execucao": "2026-12-30T12:06:58-03:00",
+      "id_execucao": "run_2026_12_30_1206"
+    },
+    {
+      "data": "2026-12-30",
       "titulo": "Extrato de Memorando de Entendimento",
       "descricao": "Ombudsman e do Defensor Público Federal em um contexto de crescente digitalização e do surgimento da inteligência ... artificial (IA).Extrato de Memorando de Entendimento Espécie: Memorando de Entendimento, que entre si celebram a Defensoria Pública da União - DPU, CNPJ Nº .375.114/0001-... (Extrato de Memorando de Entendimento — Defensoria Pública da União/Secretaria-Geral Executiva/Coordenação Licitações e Contratos)",
       "tipo": "nova publicação",
@@ -3268,6 +3284,54 @@
       "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2609003",
       "timestamp_execucao": "2026-12-22T23:18:01-03:00",
       "id_execucao": "run_2026_12_22_2318"
+    },
+    {
+      "data": "2026-12-22",
+      "titulo": "PL 5988/2026: regime tramitacao atualizado",
+      "descricao": "Regime tramitacao passou de “.” para “Ordinário (Art. 151, III, RICD)”, conforme ficha oficial.",
+      "tipo": "atualização cadastral",
+      "proposicao": "camara_pl_5988_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660090",
+      "campo_alterado": "regime_tramitacao",
+      "valor_anterior": ".",
+      "valor_novo": "Ordinário (Art. 151, III, RICD)",
+      "data_deteccao": "2026-12-30",
+      "fonte": "Câmara dos Deputados — API de Dados Abertos",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660090",
+      "timestamp_execucao": "2026-12-30T12:06:58-03:00",
+      "id_execucao": "run_2026_12_30_1206"
+    },
+    {
+      "data": "2026-12-22",
+      "titulo": "PL 5988/2026: forma apreciacao atualizado",
+      "descricao": "Forma apreciacao passou de “Indefinida” para “Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II”, conforme ficha oficial.",
+      "tipo": "atualização cadastral",
+      "proposicao": "camara_pl_5988_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660090",
+      "campo_alterado": "forma_apreciacao",
+      "valor_anterior": "Indefinida",
+      "valor_novo": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
+      "data_deteccao": "2026-12-30",
+      "fonte": "Câmara dos Deputados — API de Dados Abertos",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660090",
+      "timestamp_execucao": "2026-12-30T12:06:58-03:00",
+      "id_execucao": "run_2026_12_30_1206"
+    },
+    {
+      "data": "2026-12-22",
+      "titulo": "PL 5988/2026: Despacho de Apensação (registro incorporado)",
+      "descricao": "Em 2026-12-22, MESA: Apense-se à(ao) PL 5882/2026.Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD). Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
+      "tipo": "apensação",
+      "proposicao": "camara_pl_5988_2026",
+      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660090",
+      "campo_alterado": "ultima_movimentacao",
+      "valor_anterior": "2026-11-26 — Apresentação do PL n. 5988/2026 (Projeto de Lei), pelo Deputado Arlindo Chinaglia (PT/SP -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para assegura",
+      "valor_novo": "2026-12-22 — Apense-se à(ao) PL 5882/2026.Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
+      "data_deteccao": "2026-12-30",
+      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
+      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660090",
+      "timestamp_execucao": "2026-12-30T12:06:58-03:00",
+      "id_execucao": "run_2026_12_30_1206"
     },
     {
       "data": "2026-12-22",
@@ -9436,6 +9500,25 @@
     },
     {
       "data": "2026-12-16",
+      "titulo": "ANPD publishes Guidelines on Age Assurance Mechanisms and extends deadline for platforms to adapt",
+      "descricao": "The document clarifies when and how users’ age must be assessed online and details the responsibilities of providers under the ECA Digital. The adaptation period runs until 17 March 2027",
+      "tipo": "alteração de texto",
+      "orgao": "anpd",
+      "item": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_guia_sobre_mecanismos_de_afericao_de_idade_e_estende_prazo_pa",
+      "fonte": "ANPD — Autoridade Nacional de Proteção de Dados — notícias recentes",
+      "fonte_url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes/anpd-publishs-guidelines-age-assurance-mechanisms-extends-deadline",
+      "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes/anpd-publishs-guidelines-age-assurance-mechanisms-extends-deadline",
+      "campo_alterado": "texto",
+      "valor_anterior": "sha1:b97ef1ae022f2927",
+      "valor_novo": "sha1:fc0252f910c5d26d",
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-30",
+      "timestamp_execucao": "2026-12-30T12:22:56-03:00",
+      "id_execucao": "run_2026_12_30_1222"
+    },
+    {
+      "data": "2026-12-16",
       "titulo": "ANPD publica orientações sobre relatórios de transparência do MCI e atualiza cronograma dos relatórios do ECA Digital",
       "descricao": "Agência lança página com os 19 relatórios do ECA Digital já divulgados pelas plataformas, análise técnica e um painel de dados. O despacho também ajusta o calendário dos próximos ciclos",
       "tipo": "nova notícia oficial",
@@ -11714,6 +11797,25 @@
       "data_deteccao": "2026-12-30",
       "timestamp_execucao": "2026-12-30T12:06:58-03:00",
       "id_execucao": "run_2026_12_30_1206"
+    },
+    {
+      "data": "2026-12-09",
+      "titulo": "ANPD publica Guia sobre Mecanismos de Aferição de Idade e estende prazo para plataformas se adaptarem",
+      "descricao": "Documento esclarece quando e como a idade dos usuários deve ser aferida na internet e detalha responsabilidades dos fornecedores do ECA Digital. Período de adaptação vai até 17/03",
+      "tipo": "alteração de texto",
+      "orgao": "anpd",
+      "item": "anpd_gov_br_anpd_pt_br_assuntos_noticias_anpd_publica_guia_sobre_mecanismos_de_afericao_de_idade_e_estende_prazo_pa",
+      "fonte": "ANPD — Autoridade Nacional de Proteção de Dados — notícias recentes",
+      "fonte_url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes",
+      "url_oficial": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes",
+      "campo_alterado": "texto",
+      "valor_anterior": "sha1:fc0252f910c5d26d",
+      "valor_novo": "sha1:b97ef1ae022f2927",
+      "relevancia": "revisar",
+      "revisao_pendente": true,
+      "data_deteccao": "2026-12-30",
+      "timestamp_execucao": "2026-12-30T12:22:56-03:00",
+      "id_execucao": "run_2026_12_30_1222"
     },
     {
       "data": "2026-12-08",
@@ -14154,235 +14256,1426 @@
       "data_deteccao": "2026-11-25",
       "timestamp_execucao": "2026-11-25T19:30:59-03:00",
       "id_execucao": "run_2026_11_25_1930"
-    },
-    {
-      "data": "2026-11-25",
-      "titulo": "RESOLUÇÃO REGIMENTAL ANS Nº 40, DE 24 DE NOVEMBRO DE 2026",
-      "descricao": "gestão e governança de TIC, para soluções integrativas e de tecnologias emergentes, entre elas, de inteligência ... artificial ; III - planejar, participar e supervisionar: a) as atividades de gestão de Tecnologia e Segurança ... soluções de segurança da informação, para soluções integrativas e de tecnologias emergentes, incluindo inteligência ... artificial , considerando a aderência e eficiência no uso dos recursos, bem como o controle e a qualidade ... artificial e tecnologias emergentes, promovendo a atualização contínua dos padrões técnicos e a disseminação (Resolução — Ministério da Saúd",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_resolucao_regimental_ans_n_40_de_24_de_novembro_de_2026_746097778",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/resolucao-regimental-ans-n-40-de-24-de-novembro-de-2026-746097778",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/resolucao-regimental-ans-n-40-de-24-de-novembro-de-2026-746097778",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "revisar",
-      "revisao_pendente": true,
-      "data_deteccao": "2026-11-25",
-      "timestamp_execucao": "2026-11-25T19:30:59-03:00",
-      "id_execucao": "run_2026_11_25_1930"
-    },
-    {
-      "data": "2026-11-25",
-      "titulo": "RESOLUÇÃO Nº 1, DE 17 DE NOVEMBRO DE 2026",
-      "descricao": "Todos os dados coletados neste processo estarão sob a proteção da Lei Geral de Proteção de Dados (LGPD), garantindo a confidencialidade e anonimato do denunciante, sob pena de responsabilidade para quem violar tais direitos. § 1º - A entidade sindical e seus membros serão responsáveis pe... (Aviso — Ineditoriais/SINDICATO DOS TRABALHADORES CELETISTAS EM COOPERATIVAS)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_resolucao_n_1_de_17_de_novembro_de_2026_746166576",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/resolucao-n-1-de-17-de-novembro-de-2026-746166576",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/resolucao-n-1-de-17-de-novembro-de-2026-746166576",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-11-25",
-      "timestamp_execucao": "2026-11-25T19:30:59-03:00",
-      "id_execucao": "run_2026_11_25_1930"
-    },
-    {
-      "data": "2026-11-25",
-      "titulo": "RESOLUÇÃO GECEX Nº 987, DE 24 DE NOVEMBRO DE 2026",
-      "descricao": "penetração longitudinal de água, com cobertura externa em polietileno de alta densidade (HDPE) e camada semicondutora ... cobertura externa em poliolefina com baixa propagação de chama e reduzida emissão de gases tóxicos e camada semicondutora RESOLUÇÃO GECEX Nº 987, DE 24 DE NOVEMBRO DE ... (Resolução — Presidência da República/Câmara de Comércio Exterior/Comitê-Executivo de Gestão)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_resolucao_gecex_n_987_de_24_de_novembro_de_2026_746094023",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/resolucao-gecex-n-987-de-24-de-novembro-de-2026-746094023",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/resolucao-gecex-n-987-de-24-de-novembro-de-2026-746094023",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-11-25",
-      "timestamp_execucao": "2026-11-25T19:30:59-03:00",
-      "id_execucao": "run_2026_11_25_1930"
-    },
-    {
-      "data": "2026-11-25",
-      "titulo": "RESOLUÇÃO COFEN Nº 817, DE 19 DE NOVEMBRO DE 2026",
-      "descricao": "que sobrevier; CONSIDERANDO a Lei nº 13.709, de 14 de agosto de 2018, que dispõe sobre a Lei Geral de Proteção ... de Dados Pessoais - LGPD, ou outra norma que sobrevier; CONSIDERANDO a Lei nº 14.532, de 11 de janeirova a Política Nacional de Enfrentamento ao Racismo na Enfermagem, no âm... (Resolução — Entidades de Fiscalização do Exercício das Profissões Liberais/Conselho Federal de Enfermagem)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_resolucao_cofen_n_817_de_19_de_novembro_de_2026_746079258",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/resolucao-cofen-n-817-de-19-de-novembro-de-2026-746079258",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/resolucao-cofen-n-817-de-19-de-novembro-de-2026-746079258",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-11-25",
-      "timestamp_execucao": "2026-11-25T19:30:59-03:00",
-      "id_execucao": "run_2026_11_25_1930"
-    },
-    {
-      "data": "2026-11-25",
-      "titulo": "Plataforma digital de atendimento à população em situação de rua chega à PDPJ-Br",
-      "descricao": "Magistradas, magistrados, servidoras, servidores e integrantes da rede de assistência social de todo o Brasil podem acessar uma solução digital para garantir cidadania e prestar serviços à população em situação de rua. A Plataforma PopRuaJud está disponível na Plataforma Digital do Poder Judiciário Brasileiro (PDPJ-Br) por meio do Programa Conecta, iniciativa do Programa Justiça 4.0. […]",
-      "tipo": "nova notícia oficial",
-      "orgao": "cnj",
-      "item": "cnj_cnj_jus_br_plataforma_digital_de_atendimento_a_populacao_em_situacao_de_rua_chega_a_pdpj_br",
-      "fonte": "CNJ — Conselho Nacional de Justiça — notícias oficiais",
-      "fonte_url": "https://www.cnj.jus.br/plataforma-digital-de-atendimento-a-populacao-em-situacao-de-rua-chega-a-pdpj-br/",
-      "url_oficial": "https://www.cnj.jus.br/plataforma-digital-de-atendimento-a-populacao-em-situacao-de-rua-chega-a-pdpj-br/",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "revisar",
-      "revisao_pendente": true,
-      "data_deteccao": "2026-11-25",
-      "timestamp_execucao": "2026-11-25T19:30:59-03:00",
-      "id_execucao": "run_2026_11_25_1930"
-    },
-    {
-      "data": "2026-11-25",
-      "titulo": "PORTARIA SUFRAMA Nº 2.824, DE 23 DE NOVEMBRO DE 2026",
-      "descricao": "desimpedido aos canais de atendimento de Ouvidoria, nos termos da Lei nº 13.460, de 26 de junho 2017; II - proteção ... de dados pessoais coletados pela Ouvidoria, nos termos da Lei nº 12.527, de 18 de novembro de 2011, ... de agosto de 2018, a Lei nº 12.527, de 18 de novembro de 2011, e as normas internas de privacidade e proteção ... de dados da SUFRAMA, limitando-se aos dados estritamente necessários ao tratamento da manifestação, (Portaria — Ministério do Desenvolvimento, Indústria, Comércio e Serviços/Superintendência da Zona Franca de Manaus)",
-      "tipo": "nova publicação",
-      "orgao": "dou",
-      "item": "dou_in_gov_br_web_dou_portaria_suframa_n_2_824_de_23_de_novembro_de_2026_746092500",
-      "fonte": "DOU — Diário Oficial da União (Imprensa Nacional) — busca por tema (7 dias)",
-      "fonte_url": "https://www.in.gov.br/web/dou/-/portaria-suframa-n-2.824-de-23-de-novembro-de-2026-746092500",
-      "url_oficial": "https://www.in.gov.br/web/dou/-/portaria-suframa-n-2.824-de-23-de-novembro-de-2026-746092500",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "relevancia": "forte",
-      "revisao_pendente": false,
-      "data_deteccao": "2026-11-25",
-      "timestamp_execucao": "2026-11-25T19:30:59-03:00",
-      "id_execucao": "run_2026_11_25_1930"
-    },
-    {
-      "data": "2026-12-30",
-      "titulo": "PL 5882/2026: Notificação de Apensação (registro incorporado)",
-      "descricao": "Em 2026-12-30, MESA: Apense-se a este o PL 5988/2026 Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "apensação",
-      "proposicao": "camara_pl_5882_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654736",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-12-07 — Recebimento pelo(a) CCOM.",
-      "valor_novo": "2026-12-30 — Apense-se a este o PL 5988/2026",
-      "data_deteccao": "2026-12-30",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2654736",
-      "timestamp_execucao": "2026-12-30T12:06:58-03:00",
-      "id_execucao": "run_2026_12_30_1206"
-    },
-    {
-      "data": "2026-12-22",
-      "titulo": "PL 5988/2026: regime tramitacao atualizado",
-      "descricao": "Regime tramitacao passou de “.” para “Ordinário (Art. 151, III, RICD)”, conforme ficha oficial.",
-      "tipo": "atualização cadastral",
-      "proposicao": "camara_pl_5988_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660090",
-      "campo_alterado": "regime_tramitacao",
-      "valor_anterior": ".",
-      "valor_novo": "Ordinário (Art. 151, III, RICD)",
-      "data_deteccao": "2026-12-30",
-      "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660090",
-      "timestamp_execucao": "2026-12-30T12:06:58-03:00",
-      "id_execucao": "run_2026_12_30_1206"
-    },
-    {
-      "data": "2026-12-22",
-      "titulo": "PL 5988/2026: forma apreciacao atualizado",
-      "descricao": "Forma apreciacao passou de “Indefinida” para “Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II”, conforme ficha oficial.",
-      "tipo": "atualização cadastral",
-      "proposicao": "camara_pl_5988_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660090",
-      "campo_alterado": "forma_apreciacao",
-      "valor_anterior": "Indefinida",
-      "valor_novo": "Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II",
-      "data_deteccao": "2026-12-30",
-      "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660090",
-      "timestamp_execucao": "2026-12-30T12:06:58-03:00",
-      "id_execucao": "run_2026_12_30_1206"
-    },
-    {
-      "data": "2026-12-22",
-      "titulo": "PL 5988/2026: Despacho de Apensação (registro incorporado)",
-      "descricao": "Em 2026-12-22, MESA: Apense-se à(ao) PL 5882/2026.Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD). Movimentação já constava na ficha oficial antes desta execução e foi incorporada ao dataset agora.",
-      "tipo": "apensação",
-      "proposicao": "camara_pl_5988_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660090",
-      "campo_alterado": "ultima_movimentacao",
-      "valor_anterior": "2026-11-26 — Apresentação do PL n. 5988/2026 (Projeto de Lei), pelo Deputado Arlindo Chinaglia (PT/SP -Fdr PT-PCdoB-PV), que \"Altera a Lei nº 12.965, de 23 de abril de 2014 (Marco Civil da Internet), para assegura",
-      "valor_novo": "2026-12-22 — Apense-se à(ao) PL 5882/2026.Proposição Sujeita à Apreciação Conclusiva pelas Comissões - Art. 24 II.Regime de Tramitação: Ordinário (Art. 151, III, RICD).",
-      "data_deteccao": "2026-12-30",
-      "fonte": "Câmara dos Deputados — ficha de tramitação (API)",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2660090",
-      "timestamp_execucao": "2026-12-30T12:06:58-03:00",
-      "id_execucao": "run_2026_12_30_1206"
-    },
-    {
-      "data": "2026-02-23",
-      "titulo": "Nova proposição: PL 649/2026",
-      "descricao": "Institui a obrigatoriedade de utilização de câmeras corporais e veiculares dotadas de Inteligência Artificial para reconhecimento facial e leitura automática de placas de veículos, integradas exclusivamente a bancos oficiais de mandados de prisão e restrição judicial, estabelece regras de governança algorítmica, proteção de dados, auditoria independente e responsabilização funcional, e dá outras p (Registro automático a partir da API oficial; aguardando curadoria.)",
-      "tipo": "nova proposição",
-      "proposicao": "camara_pl_649_2026",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603749",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "data_deteccao": "2026-12-30",
-      "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2603749",
-      "timestamp_execucao": "2026-12-30T12:06:58-03:00",
-      "id_execucao": "run_2026_12_30_1206"
-    },
-    {
-      "data": "2025-09-02",
-      "titulo": "Nova proposição: PL 4369/2025",
-      "descricao": "Institui a obrigatoriedade do uso de câmeras corporais inteligentes, integradas a sistemas de Inteligência Artificial, pelas Polícias Militares e Civis em todo o território nacional, e dá outras providências. (Registro automático a partir da API oficial; aguardando curadoria.)",
-      "tipo": "nova proposição",
-      "proposicao": "camara_pl_4369_2025",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555890",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "data_deteccao": "2026-12-30",
-      "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2555890",
-      "timestamp_execucao": "2026-12-30T12:06:58-03:00",
-      "id_execucao": "run_2026_12_30_1206"
-    },
-    {
-      "data": "2024-09-17",
-      "titulo": "Nova proposição: PL 3604/2024",
-      "descricao": "Altera a Lei nº 12.114, de 9 de dezembro de 2009, que Cria o Fundo Nacional sobre Mudança do Clima, para permitir o investimento de recursos no desenvolvimento de tecnologia da informação (TI) e da inteligência artificial (IA) na prevenção e contenção de incêndio em ambientes naturais, e dá outras providências. (Registro automático a partir da API oficial; aguardando curadoria.)",
-      "tipo": "nova proposição",
-      "proposicao": "camara_pl_3604_2024",
-      "fonte_url": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458566",
-      "campo_alterado": null,
-      "valor_anterior": null,
-      "valor_novo": null,
-      "data_deteccao": "2026-12-30",
-      "fonte": "Câmara dos Deputados — API de Dados Abertos",
-      "url_oficial": "https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2458566",
-      "timestamp_execucao": "2026-12-30T12:06:58-03:00",
-      "id_execucao": "run_2026_12_30_1206"
     }
   ],
   "execucoes": [
+    {
+      "id": "run_2026_12_30_1222",
+      "data_hora": "2026-12-30T12:22:56-03:00",
+      "tipo": "atualizacao",
+      "status": "concluida",
+      "motor": {
+        "orcamento_segundos": 1500,
+        "max_novas": 25,
+        "workers": 5,
+        "http_concorrencia": 4
+      },
+      "proposicoes_monitoradas": 236,
+      "sugestoes_curadoria": [],
+      "resumo": "Verificação automática: 238 fichas consultadas, 1 proposições atualizadas, 0 novas, 0 mudanças detectadas, 0 eventos adicionados.",
+      "proposicoes_verificadas": 238,
+      "proposicoes_atualizadas": 1,
+      "novas_proposicoes": 0,
+      "novas_leis_regulamentos": 0,
+      "mudancas_detectadas": 0,
+      "eventos_adicionados": 0,
+      "fontes_consultadas": [
+        "API de Dados Abertos da Câmara dos Deputados — deputados (relator)",
+        "API de Dados Abertos da Câmara dos Deputados — eventos (agenda)",
+        "API de Dados Abertos da Câmara dos Deputados — proposições (detalhe)",
+        "API de Dados Abertos da Câmara dos Deputados — tramitações",
+        "API de Dados Abertos da Câmara dos Deputados — votações",
+        "API de Dados Abertos do Senado Federal — matérias (detalhe)",
+        "API de Dados Abertos do Senado Federal — movimentações",
+        "API de Dados Abertos do Senado Federal — relatorias"
+      ],
+      "erros": [],
+      "observacao": "Nada foi inventado: todos os registros novos ou alterados citam a URL oficial. Registros automáticos aguardam curadoria editorial.",
+      "duracao_segundos": 249,
+      "orcamento_segundos": 1500,
+      "orcamento_restante_segundos": 1250,
+      "fases_segundos": {
+        "agenda_eventos": 0.9,
+        "atualizacao_proposicoes": 166.2,
+        "descoberta_camara": 6.5,
+        "descoberta_senado": 3.4,
+        "fontes_multiorgao": 71.3
+      },
+      "http": {
+        "chamadas": 783,
+        "cache": 78,
+        "falhas": 0,
+        "tempo_total": 566.94,
+        "por_endpoint": {
+          "camara:deputados/{id}": {
+            "chamadas": 45,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 25.67
+          },
+          "camara:eventos": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.64
+          },
+          "camara:proposicoes": {
+            "chamadas": 13,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 17.69
+          },
+          "camara:proposicoes/{id}": {
+            "chamadas": 211,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 133.45
+          },
+          "camara:proposicoes/{id}/tramitacoes": {
+            "chamadas": 199,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 126.89
+          },
+          "camara:proposicoes/{id}/votacoes": {
+            "chamadas": 199,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 140.28
+          },
+          "senado:138790": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.97
+          },
+          "senado:139586": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.91
+          },
+          "senado:147434": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.97
+          },
+          "senado:157233": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.48
+          },
+          "senado:158816": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.25
+          },
+          "senado:164831": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.09
+          },
+          "senado:172683": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.03
+          },
+          "senado:172783": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          },
+          "senado:172786": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.06
+          },
+          "senado:172838": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.01
+          },
+          "senado:172856": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.92
+          },
+          "senado:172900": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.03
+          },
+          "senado:172910": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.92
+          },
+          "senado:172996": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.11
+          },
+          "senado:173016": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.08
+          },
+          "senado:173045": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.02
+          },
+          "senado:173133": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.94
+          },
+          "senado:173258": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          },
+          "senado:173322": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.47
+          },
+          "senado:173357": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.88
+          },
+          "senado:173459": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.92
+          },
+          "senado:173474": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          },
+          "senado:173567": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.93
+          },
+          "senado:173616": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.89
+          },
+          "senado:174154": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.95
+          },
+          "senado:174212": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.93
+          },
+          "senado:174481": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.04
+          },
+          "senado:174521": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.03
+          },
+          "senado:174866": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.94
+          },
+          "senado:174922": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          },
+          "senado:174923": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.07
+          },
+          "senado:175362": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.93
+          },
+          "senado:175732": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.04
+          },
+          "senado:175985": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.93
+          },
+          "senado:176161": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.91
+          },
+          "senado:176384": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          },
+          "senado:176454": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.91
+          },
+          "senado:177150": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.14
+          },
+          "senado:177161": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.01
+          },
+          "senado:movimentacoes/138790": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 2.11
+          },
+          "senado:movimentacoes/139586": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.59
+          },
+          "senado:movimentacoes/147434": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.58
+          },
+          "senado:movimentacoes/157233": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 2.46
+          },
+          "senado:movimentacoes/158816": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.57
+          },
+          "senado:movimentacoes/164831": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:movimentacoes/172683": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.88
+          },
+          "senado:movimentacoes/172783": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.11
+          },
+          "senado:movimentacoes/172786": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.21
+          },
+          "senado:movimentacoes/172838": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.92
+          },
+          "senado:movimentacoes/172856": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.1
+          },
+          "senado:movimentacoes/172900": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.06
+          },
+          "senado:movimentacoes/172910": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.04
+          },
+          "senado:movimentacoes/172996": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.48
+          },
+          "senado:movimentacoes/173016": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          },
+          "senado:movimentacoes/173045": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:movimentacoes/173133": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.04
+          },
+          "senado:movimentacoes/173258": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.99
+          },
+          "senado:movimentacoes/173322": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          },
+          "senado:movimentacoes/173357": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:movimentacoes/173459": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          },
+          "senado:movimentacoes/173474": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.17
+          },
+          "senado:movimentacoes/173567": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.93
+          },
+          "senado:movimentacoes/173616": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.22
+          },
+          "senado:movimentacoes/174154": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.91
+          },
+          "senado:movimentacoes/174212": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.97
+          },
+          "senado:movimentacoes/174481": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.2
+          },
+          "senado:movimentacoes/174521": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.89
+          },
+          "senado:movimentacoes/174866": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.89
+          },
+          "senado:movimentacoes/174922": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.08
+          },
+          "senado:movimentacoes/174923": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:movimentacoes/175362": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.02
+          },
+          "senado:movimentacoes/175732": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.04
+          },
+          "senado:movimentacoes/175985": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.04
+          },
+          "senado:movimentacoes/176161": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          },
+          "senado:movimentacoes/176384": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.89
+          },
+          "senado:movimentacoes/176454": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.89
+          },
+          "senado:movimentacoes/177150": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.89
+          },
+          "senado:movimentacoes/177161": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          },
+          "senado:processo": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 3.01
+          },
+          "senado:relatorias/139586": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:relatorias/147434": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          },
+          "senado:relatorias/157233": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.44
+          },
+          "senado:relatorias/158816": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.0
+          },
+          "senado:relatorias/164831": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.92
+          },
+          "senado:relatorias/172783": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          },
+          "senado:relatorias/172786": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.13
+          },
+          "senado:relatorias/172838": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:relatorias/172856": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.04
+          },
+          "senado:relatorias/172900": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.11
+          },
+          "senado:relatorias/172910": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.06
+          },
+          "senado:relatorias/173016": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.88
+          },
+          "senado:relatorias/173045": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          },
+          "senado:relatorias/173133": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.91
+          },
+          "senado:relatorias/173258": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.29
+          },
+          "senado:relatorias/173322": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.04
+          },
+          "senado:relatorias/173357": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.16
+          },
+          "senado:relatorias/173459": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.92
+          },
+          "senado:relatorias/173474": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.04
+          },
+          "senado:relatorias/173567": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.89
+          },
+          "senado:relatorias/173616": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.92
+          },
+          "senado:relatorias/174154": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.91
+          },
+          "senado:relatorias/174212": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.92
+          },
+          "senado:relatorias/174481": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.47
+          },
+          "senado:relatorias/174521": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.92
+          },
+          "senado:relatorias/174866": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          },
+          "senado:relatorias/174922": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.89
+          },
+          "senado:relatorias/174923": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          },
+          "senado:relatorias/175362": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.89
+          },
+          "senado:relatorias/175732": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.08
+          },
+          "senado:relatorias/175985": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.89
+          },
+          "senado:relatorias/176161": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.08
+          },
+          "senado:relatorias/176384": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.98
+          },
+          "senado:relatorias/176454": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          },
+          "senado:relatorias/177150": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 1.05
+          },
+          "senado:relatorias/177161": {
+            "chamadas": 1,
+            "falhas": 0,
+            "consultas_incompletas": 0,
+            "tempo_total": 0.9
+          }
+        }
+      },
+      "fim": "2026-12-30T12:27:05-03:00",
+      "proposicoes_pendentes": 0,
+      "proposicoes_distintas_verificadas": 236,
+      "cobertura_pct": 100.0,
+      "snapshot_dataset": {
+        "proposicoes_total": 236,
+        "por_situacao": {
+          "aprovada_lei": 4,
+          "arquivada": 10,
+          "em_tramitacao": 222
+        },
+        "normas_total": 15,
+        "eventos_total": 22,
+        "mudancas_registradas": 800
+      },
+      "descoberta_candidatos": 0,
+      "descoberta_adiada": 0,
+      "fontes_monitoradas": {
+        "anpd": {
+          "nome": "ANPD — Autoridade Nacional de Proteção de Dados",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-30T12:22:56-03:00",
+          "ultima_execucao_ok": "2026-12-30T12:24:08-03:00",
+          "itens_consultados": 347,
+          "itens_relevantes": 106,
+          "itens_descartados": 138,
+          "itens_duplicados": 103,
+          "revisao_pendente": 38,
+          "novidades": 0,
+          "erros": 0,
+          "duracao_segundos": 8.0,
+          "endpoints": [
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search",
+            "https://www.gov.br/anpd/++api++/@search"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "notícias recentes",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 37
+            },
+            {
+              "canal": "notícias por tema",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 105,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 28
+            },
+            {
+              "canal": "regulação e normas",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 33,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "consultas públicas",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 47,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 21
+            },
+            {
+              "canal": "tomada de subsídios",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 20
+            },
+            {
+              "canal": "atos normativos (arquivos)",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "fiscalização (pasta oficial)",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 12,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "agenda regulatória (pasta oficial)",
+              "url": "https://www.gov.br/anpd/++api++/@search",
+              "itens_brutos": 0,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            }
+          ],
+          "canais_ok": [
+            "notícias recentes",
+            "notícias por tema",
+            "regulação e normas",
+            "consultas públicas",
+            "tomada de subsídios",
+            "atos normativos (arquivos)",
+            "fiscalização (pasta oficial)",
+            "agenda regulatória (pasta oficial)"
+          ],
+          "canais_falhos": [],
+          "canais_falhos_obrigatorios": [],
+          "canais_opcionais_falhos": [],
+          "erro_detalhe": null,
+          "atos_registrados": 189,
+          "atos_descartados_por_retencao": 0
+        },
+        "camara": {
+          "nome": "Câmara dos Deputados — API de Dados Abertos v2",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-30T12:22:56-03:00",
+          "ultima_execucao_ok": "2026-12-30T12:22:56-03:00",
+          "itens_consultados": 204,
+          "novidades": 0,
+          "erros": 0,
+          "chamadas_http": 668,
+          "falhas_http": 0,
+          "consultas_incompletas": 0,
+          "endpoints": [
+            "https://dadosabertos.camara.leg.br/api/v2"
+          ],
+          "canais_ok": [
+            "camara:deputados/{id}",
+            "camara:eventos",
+            "camara:proposicoes",
+            "camara:proposicoes/{id}",
+            "camara:proposicoes/{id}/tramitacoes",
+            "camara:proposicoes/{id}/votacoes"
+          ],
+          "canais_falhos": [],
+          "erro_detalhe": null
+        },
+        "cnj": {
+          "nome": "CNJ — Conselho Nacional de Justiça",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-30T12:23:05-03:00",
+          "ultima_execucao_ok": "2026-12-30T12:24:08-03:00",
+          "itens_consultados": 130,
+          "itens_relevantes": 9,
+          "itens_descartados": 118,
+          "itens_duplicados": 3,
+          "revisao_pendente": 3,
+          "novidades": 0,
+          "erros": 0,
+          "duracao_segundos": 4.1,
+          "endpoints": [
+            "https://atos.cnj.jus.br/api/atos",
+            "https://atos.cnj.jus.br/api/atos",
+            "https://atos.cnj.jus.br/api/atos",
+            "https://www.cnj.jus.br/wp-json/wp/v2/posts",
+            "https://www.cnj.jus.br/wp-json/wp/v2/posts"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "atos normativos recentes",
+              "url": "https://atos.cnj.jus.br/api/atos",
+              "itens_brutos": 10,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 1
+            },
+            {
+              "canal": "atos normativos recentes (página 2)",
+              "url": "https://atos.cnj.jus.br/api/atos",
+              "itens_brutos": 10,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 1
+            },
+            {
+              "canal": "atos normativos recentes (página 3)",
+              "url": "https://atos.cnj.jus.br/api/atos",
+              "itens_brutos": 10,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 1
+            },
+            {
+              "canal": "notícias oficiais",
+              "url": "https://www.cnj.jus.br/wp-json/wp/v2/posts",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 4
+            },
+            {
+              "canal": "notícias oficiais (página 2)",
+              "url": "https://www.cnj.jus.br/wp-json/wp/v2/posts",
+              "itens_brutos": 50,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 2
+            }
+          ],
+          "canais_ok": [
+            "atos normativos recentes",
+            "atos normativos recentes (página 2)",
+            "atos normativos recentes (página 3)",
+            "notícias oficiais",
+            "notícias oficiais (página 2)"
+          ],
+          "canais_falhos": [],
+          "canais_falhos_obrigatorios": [],
+          "canais_opcionais_falhos": [],
+          "erro_detalhe": null,
+          "atos_registrados": 87,
+          "atos_descartados_por_retencao": 0
+        },
+        "dou": {
+          "nome": "DOU — Diário Oficial da União (Imprensa Nacional)",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-30T12:23:18-03:00",
+          "ultima_execucao_ok": "2026-12-30T12:24:08-03:00",
+          "itens_consultados": 162,
+          "itens_relevantes": 102,
+          "itens_descartados": 22,
+          "itens_duplicados": 38,
+          "revisao_pendente": 24,
+          "novidades": 0,
+          "erros": 0,
+          "duracao_segundos": 6.9,
+          "endpoints": [
+            "https://www.in.gov.br/consulta/-/buscar/dou"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "busca por tema (7 dias)",
+              "url": "https://www.in.gov.br/consulta/-/buscar/dou",
+              "itens_brutos": 162,
+              "amostra_hierarquia": [
+                "Banco Central do Brasil/Área de Administração/Departamento d",
+                "Defensoria Pública da União/Conselho Superior da Defensoria ",
+                "Defensoria Pública da União/Gabinete da Defensora Pública-Ge"
+              ],
+              "itens_relevantes": 102
+            }
+          ],
+          "canais_ok": [
+            "busca por tema (7 dias)"
+          ],
+          "canais_falhos": [],
+          "canais_falhos_obrigatorios": [],
+          "canais_opcionais_falhos": [],
+          "erro_detalhe": null,
+          "atos_registrados": 1271,
+          "atos_descartados_por_retencao": 0
+        },
+        "mcti": {
+          "nome": "MCTI — Ministério da Ciência, Tecnologia e Inovação",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-30T12:23:43-03:00",
+          "ultima_execucao_ok": "2026-12-30T12:24:08-03:00",
+          "itens_consultados": 138,
+          "itens_relevantes": 81,
+          "itens_descartados": 44,
+          "itens_duplicados": 13,
+          "revisao_pendente": 37,
+          "novidades": 0,
+          "erros": 0,
+          "duracao_segundos": 24.9,
+          "endpoints": [
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias",
+            "https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/Ementario/",
+            "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "atos do MCTI por tema (DOU)",
+              "url": "https://www.in.gov.br/consulta/-/buscar/dou",
+              "itens_brutos": 30,
+              "amostra_hierarquia": [
+                "Ministério da Ciência, Tecnologia e Inovação/Agência Espacia",
+                "Ministério da Ciência, Tecnologia e Inovação/Centro Brasilei",
+                "Ministério da Ciência, Tecnologia e Inovação/Centro Nacional"
+              ],
+              "itens_relevantes": 28
+            },
+            {
+              "canal": "notícias institucionais",
+              "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti/noticias",
+              "itens_brutos": 59,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 27
+            },
+            {
+              "canal": "portarias e atos publicados (Ementário oficial)",
+              "url": "https://www.gov.br/mcti/pt-br/acesso-a-informacao/legislacao/Ementario/",
+              "itens_brutos": 29,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 14
+            },
+            {
+              "canal": "planos, programas e políticas",
+              "url": "https://www.gov.br/mcti/pt-br/acompanhe-o-mcti",
+              "itens_brutos": 20,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 12
+            }
+          ],
+          "canais_ok": [
+            "atos do MCTI por tema (DOU)",
+            "notícias institucionais",
+            "portarias e atos publicados (Ementário oficial)",
+            "planos, programas e políticas"
+          ],
+          "canais_falhos": [],
+          "canais_falhos_obrigatorios": [],
+          "canais_opcionais_falhos": [],
+          "erro_detalhe": null,
+          "atos_registrados": 185,
+          "atos_descartados_por_retencao": 0
+        },
+        "planalto": {
+          "nome": "Planalto — Presidência da República",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-30T12:23:25-03:00",
+          "ultima_execucao_ok": "2026-12-30T12:24:08-03:00",
+          "itens_consultados": 65,
+          "itens_relevantes": 6,
+          "itens_descartados": 58,
+          "itens_duplicados": 1,
+          "revisao_pendente": 3,
+          "novidades": 0,
+          "erros": 1,
+          "duracao_segundos": 17.9,
+          "endpoints": [
+            "https://legis.senado.leg.br/dadosabertos/legislacao/lista.json",
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS",
+            "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "atos do Poder Legislativo (leis, vetos)",
+              "url": "https://www.in.gov.br/consulta/-/buscar/dou",
+              "itens_brutos": 5,
+              "amostra_hierarquia": [
+                "Atos do Poder Legislativo"
+              ],
+              "itens_relevantes": 4
+            },
+            {
+              "canal": "atos da Presidência (decretos, MPs)",
+              "url": "https://www.in.gov.br/consulta/-/buscar/dou",
+              "itens_brutos": 1,
+              "amostra_hierarquia": [
+                "Presidência da República"
+              ],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "notícias do Planalto (RSS oficial)",
+              "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias/RSS",
+              "itens_brutos": 30,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 2
+            },
+            {
+              "canal": "notícias do Planalto (página oficial)",
+              "url": "https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/noticias",
+              "itens_brutos": 29,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            }
+          ],
+          "canais_ok": [
+            "atos do Poder Legislativo (leis, vetos)",
+            "atos da Presidência (decretos, MPs)",
+            "notícias do Planalto (RSS oficial)",
+            "notícias do Planalto (página oficial)"
+          ],
+          "canais_falhos": [
+            "atos publicados no DOU (acervo oficial do Senado)"
+          ],
+          "canais_falhos_obrigatorios": [],
+          "canais_opcionais_falhos": [
+            "atos publicados no DOU (acervo oficial do Senado)"
+          ],
+          "erro_detalhe": "atos publicados no DOU (acervo oficial do Senado): formato inesperado da Legislação Federal",
+          "atos_registrados": 29,
+          "atos_descartados_por_retencao": 0
+        },
+        "senado": {
+          "nome": "Senado Federal — API de Dados Abertos v7",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-30T12:22:56-03:00",
+          "ultima_execucao_ok": "2026-12-30T12:22:56-03:00",
+          "itens_consultados": 34,
+          "novidades": 0,
+          "erros": 0,
+          "chamadas_http": 115,
+          "falhas_http": 0,
+          "consultas_incompletas": 0,
+          "endpoints": [
+            "https://legis.senado.leg.br/dadosabertos"
+          ],
+          "canais_ok": [
+            "senado:138790",
+            "senado:139586",
+            "senado:147434",
+            "senado:157233",
+            "senado:158816",
+            "senado:164831",
+            "senado:172683",
+            "senado:172783",
+            "senado:172786",
+            "senado:172838",
+            "senado:172856",
+            "senado:172900",
+            "senado:172910",
+            "senado:172996",
+            "senado:173016",
+            "senado:173045",
+            "senado:173133",
+            "senado:173258",
+            "senado:173322",
+            "senado:173357",
+            "senado:173459",
+            "senado:173474",
+            "senado:173567",
+            "senado:173616",
+            "senado:174154",
+            "senado:174212",
+            "senado:174481",
+            "senado:174521",
+            "senado:174866",
+            "senado:174922",
+            "senado:174923",
+            "senado:175362",
+            "senado:175732",
+            "senado:175985",
+            "senado:176161",
+            "senado:176384",
+            "senado:176454",
+            "senado:177150",
+            "senado:177161",
+            "senado:movimentacoes/138790",
+            "senado:movimentacoes/139586",
+            "senado:movimentacoes/147434",
+            "senado:movimentacoes/157233",
+            "senado:movimentacoes/158816",
+            "senado:movimentacoes/164831",
+            "senado:movimentacoes/172683",
+            "senado:movimentacoes/172783",
+            "senado:movimentacoes/172786",
+            "senado:movimentacoes/172838",
+            "senado:movimentacoes/172856",
+            "senado:movimentacoes/172900",
+            "senado:movimentacoes/172910",
+            "senado:movimentacoes/172996",
+            "senado:movimentacoes/173016",
+            "senado:movimentacoes/173045",
+            "senado:movimentacoes/173133",
+            "senado:movimentacoes/173258",
+            "senado:movimentacoes/173322",
+            "senado:movimentacoes/173357",
+            "senado:movimentacoes/173459",
+            "senado:movimentacoes/173474",
+            "senado:movimentacoes/173567",
+            "senado:movimentacoes/173616",
+            "senado:movimentacoes/174154",
+            "senado:movimentacoes/174212",
+            "senado:movimentacoes/174481",
+            "senado:movimentacoes/174521",
+            "senado:movimentacoes/174866",
+            "senado:movimentacoes/174922",
+            "senado:movimentacoes/174923",
+            "senado:movimentacoes/175362",
+            "senado:movimentacoes/175732",
+            "senado:movimentacoes/175985",
+            "senado:movimentacoes/176161",
+            "senado:movimentacoes/176384",
+            "senado:movimentacoes/176454",
+            "senado:movimentacoes/177150",
+            "senado:movimentacoes/177161",
+            "senado:processo",
+            "senado:relatorias/139586",
+            "senado:relatorias/147434",
+            "senado:relatorias/157233",
+            "senado:relatorias/158816",
+            "senado:relatorias/164831",
+            "senado:relatorias/172783",
+            "senado:relatorias/172786",
+            "senado:relatorias/172838",
+            "senado:relatorias/172856",
+            "senado:relatorias/172900",
+            "senado:relatorias/172910",
+            "senado:relatorias/173016",
+            "senado:relatorias/173045",
+            "senado:relatorias/173133",
+            "senado:relatorias/173258",
+            "senado:relatorias/173322",
+            "senado:relatorias/173357",
+            "senado:relatorias/173459",
+            "senado:relatorias/173474",
+            "senado:relatorias/173567",
+            "senado:relatorias/173616",
+            "senado:relatorias/174154",
+            "senado:relatorias/174212",
+            "senado:relatorias/174481",
+            "senado:relatorias/174521",
+            "senado:relatorias/174866",
+            "senado:relatorias/174922",
+            "senado:relatorias/174923",
+            "senado:relatorias/175362",
+            "senado:relatorias/175732",
+            "senado:relatorias/175985",
+            "senado:relatorias/176161",
+            "senado:relatorias/176384",
+            "senado:relatorias/176454",
+            "senado:relatorias/177150",
+            "senado:relatorias/177161"
+          ],
+          "canais_falhos": [],
+          "erro_detalhe": null
+        },
+        "tse": {
+          "nome": "TSE — Tribunal Superior Eleitoral",
+          "status": "ok",
+          "ultima_tentativa": "2026-12-30T12:23:09-03:00",
+          "ultima_execucao_ok": "2026-12-30T12:24:08-03:00",
+          "itens_consultados": 4,
+          "itens_relevantes": 1,
+          "itens_descartados": 3,
+          "itens_duplicados": 0,
+          "revisao_pendente": 0,
+          "novidades": 0,
+          "erros": 6,
+          "duracao_segundos": 8.9,
+          "endpoints": [
+            "https://www.tse.jus.br/paginainicial",
+            "https://www.tse.jus.br/++api++/@search",
+            "https://www.tse.jus.br/++api++/@search",
+            "https://www.tse.jus.br/rss",
+            "https://www.tse.jus.br/legislacao/compilada/res/",
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.in.gov.br/consulta/-/buscar/dou",
+            "https://www.tse.jus.br/++api++/@search"
+          ],
+          "canais_detalhe": [
+            {
+              "canal": "resoluções do TSE (DOU, órgão/subórgão)",
+              "url": "https://www.in.gov.br/consulta/-/buscar/dou",
+              "itens_brutos": 0,
+              "amostra_hierarquia": [],
+              "itens_relevantes": 0
+            },
+            {
+              "canal": "atos do TSE por tema (DOU)",
+              "url": "https://www.in.gov.br/consulta/-/buscar/dou",
+              "itens_brutos": 4,
+              "amostra_hierarquia": [
+                "Poder Judiciário/Tribunal Superior Eleitoral",
+                "Poder Judiciário/Tribunal Superior Eleitoral/Secretaria do T"
+              ],
+              "itens_relevantes": 1
+            }
+          ],
+          "canais_ok": [
+            "resoluções do TSE (DOU, órgão/subórgão)",
+            "atos do TSE por tema (DOU)"
+          ],
+          "canais_falhos": [
+            "atos recentes no Diário da Justiça Eletrônico do TSE",
+            "atos normativos (portal oficial)",
+            "notícias oficiais (portal oficial)",
+            "notícias oficiais (RSS do TSE)",
+            "resoluções compiladas (portal oficial)",
+            "atos e notícias por tema (portal oficial)"
+          ],
+          "canais_falhos_obrigatorios": [],
+          "canais_opcionais_falhos": [
+            "atos recentes no Diário da Justiça Eletrônico do TSE",
+            "atos normativos (portal oficial)",
+            "notícias oficiais (portal oficial)",
+            "notícias oficiais (RSS do TSE)",
+            "resoluções compiladas (portal oficial)",
+            "atos e notícias por tema (portal oficial)"
+          ],
+          "erro_detalhe": "atos recentes no Diário da Justiça Eletrônico do TSE: índice do DJE indisponível: HTTP 403; HTTP 403; atos normativos (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&path=%2Flegislacao; notícias oficiais (portal oficial): JSON indisponível: https://www.tse.jus.br/++api++/@search?b_size=50&sort_on=effective&sort_order=descending&portal_type=Noticia; notícias oficiais (RSS do TSE): RSS indisponível: https://www.tse.jus.br/rss (HTTP 403)",
+          "atos_registrados": 3,
+          "atos_descartados_por_retencao": 0
+        }
+      },
+      "status_global": "OK",
+      "fontes_falha": [],
+      "fontes_parciais": [],
+      "http_fontes": {
+        "chamadas": 89,
+        "falhas": 7,
+        "cache": 0,
+        "tempo_total": 70.41,
+        "por_orgao": {
+          "anpd": {
+            "chamadas": 17,
+            "falhas": 0,
+            "tempo_total": 7.96
+          },
+          "cnj": {
+            "chamadas": 5,
+            "falhas": 0,
+            "tempo_total": 4.11
+          },
+          "tse": {
+            "chamadas": 18,
+            "falhas": 7,
+            "tempo_total": 8.86
+          },
+          "dou": {
+            "chamadas": 10,
+            "falhas": 0,
+            "tempo_total": 6.83
+          },
+          "planalto": {
+            "chamadas": 23,
+            "falhas": 0,
+            "tempo_total": 17.83
+          },
+          "mcti": {
+            "chamadas": 16,
+            "falhas": 0,
+            "tempo_total": 24.82
+          }
+        }
+      },
+      "novidades_multiorgao": {
+        "anpd": 0,
+        "cnj": 0,
+        "tse": 0,
+        "dou": 0,
+        "planalto": 0,
+        "mcti": 0
+      },
+      "mudancas_multiorgao": 6
+    },
     {
       "id": "run_2026_12_30_1206",
       "data_hora": "2026-12-30T12:06:58-03:00",
