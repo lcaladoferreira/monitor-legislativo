@@ -22763,6 +22763,66 @@
       "selection_reason": "ato tipo=Edital órgão=dou peso=2 → sem valor editorial independente",
       "processed_at": "2026-12-31T07:55:52-03:00",
       "run_id": null
+    },
+    "chg_346e73182920ed0e": {
+      "change_id": "chg_346e73182920ed0e",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-dou-portaria-gm-mdic-no-397-de-30-de-dezembro-de-2026-ec9ea478",
+      "selection_reason": "ato tipo=Portaria órgão=dou peso=5 → sem valor editorial independente",
+      "processed_at": "2026-12-31T15:47:54-03:00",
+      "run_id": null
+    },
+    "chg_808978efbc4d2511": {
+      "change_id": "chg_808978efbc4d2511",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-dou-edital-csagu-no-1-pfn-de-29-de-dezembro-de-2026-31aa4994",
+      "selection_reason": "ato tipo=Edital órgão=dou peso=10 → abaixo do limiar de novo artigo",
+      "processed_at": "2026-12-31T15:47:54-03:00",
+      "run_id": null
+    },
+    "chg_710483f0129cdabb": {
+      "change_id": "chg_710483f0129cdabb",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-dou-edital-csagu-no-1-advogado-da-uniao-de-29-de-dezembro-de-202-68e96e3a",
+      "selection_reason": "ato tipo=Edital órgão=dou peso=10 → abaixo do limiar de novo artigo",
+      "processed_at": "2026-12-31T15:47:54-03:00",
+      "run_id": null
+    },
+    "chg_1f09abbafa2359e3": {
+      "change_id": "chg_1f09abbafa2359e3",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-dou-edital-no-1-agu-enap-de-29-de-dezembro-de-2026-4da77ee9",
+      "selection_reason": "ato tipo=Edital órgão=dou peso=10 → sem valor editorial independente",
+      "processed_at": "2026-12-31T15:47:54-03:00",
+      "run_id": null
+    },
+    "chg_63774c884061669c": {
+      "change_id": "chg_63774c884061669c",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-dou-portaria-pgfn-mf-no-3-796-de-22-de-dezembro-de-2026-bb21fb3b",
+      "selection_reason": "ato tipo=Portaria órgão=dou peso=5 → sem valor editorial independente",
+      "processed_at": "2026-12-31T15:47:54-03:00",
+      "run_id": null
+    },
+    "chg_af19e0c713cf885b": {
+      "change_id": "chg_af19e0c713cf885b",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-dou-portaria-interministerial-mdic-mcti-no-211-de-22-de-dezembro-8b8b6757",
+      "selection_reason": "ato tipo=Portaria Interministerial órgão=dou peso=5 → sem valor editorial independente",
+      "processed_at": "2026-12-31T15:47:54-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -23128,19 +23188,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-12-12T04:02:25-03:00",
-      "dia": "2026-12-12",
-      "mudancas_novas": 33,
-      "novos_artigos": 1,
-      "artigos_atualizados": 0,
-      "ignoradas": 0,
-      "adiadas": 0,
-      "stale": 1,
-      "aguardando_curadoria": 156,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-12-13T04:00:56-03:00",
       "dia": "2026-12-13",
@@ -23775,6 +23822,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 229,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-31T15:47:54-03:00",
+      "dia": "2026-12-31",
+      "mudancas_novas": 44,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 6,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 236,
       "run_id": null,
       "bootstrap": false
     }
