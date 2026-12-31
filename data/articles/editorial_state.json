@@ -22493,6 +22493,26 @@
       "selection_reason": "ato tipo=Portaria órgão=mcti peso=10 → sem valor editorial independente",
       "processed_at": "2026-12-30T18:25:48-03:00",
       "run_id": null
+    },
+    "chg_1654fdea856cb3ca": {
+      "change_id": "chg_1654fdea856cb3ca",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-dou-resolucao-no-301-de-16-de-dezembro-de-2026-54cf10f4",
+      "selection_reason": "ato tipo=Resolução órgão=dou peso=8 → sem valor editorial independente",
+      "processed_at": "2026-12-30T23:46:02-03:00",
+      "run_id": null
+    },
+    "chg_06c979fb6754bb30": {
+      "change_id": "chg_06c979fb6754bb30",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "ato-dou-instrucao-normativa-sgd-mgi-no-541-de-22-de-dezembro-de-2026-24a7ab0a",
+      "selection_reason": "ato tipo=Instrução Normativa órgão=dou peso=6 → sem valor editorial independente",
+      "processed_at": "2026-12-30T23:46:02-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
@@ -22864,19 +22884,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-12-11T00:29:21-03:00",
-      "dia": "2026-12-11",
-      "mudancas_novas": 44,
-      "novos_artigos": 1,
-      "artigos_atualizados": 4,
-      "ignoradas": 5,
-      "adiadas": 1,
-      "stale": 0,
-      "aguardando_curadoria": 158,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-12-11T17:54:01-03:00",
       "dia": "2026-12-11",
@@ -23511,6 +23518,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 229,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2026-12-30T23:46:02-03:00",
+      "dia": "2026-12-30",
+      "mudancas_novas": 43,
+      "novos_artigos": 0,
+      "artigos_atualizados": 0,
+      "ignoradas": 2,
+      "adiadas": 0,
+      "stale": 0,
+      "aguardando_curadoria": 233,
       "run_id": null,
       "bootstrap": false
     }
