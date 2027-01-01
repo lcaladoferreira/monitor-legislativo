@@ -92,8 +92,16 @@ def _senado_documentos(resp, raiz):
         raise FonteIndisponivel(f"Legislação Federal do Senado: {resp.erro or resp.status}")
     dados = resp.json()
     try:
-        documentos = dados[raiz]["documentos"]["documento"]
-    except (KeyError, TypeError) as exc:
+        envelope = dados[raiz]
+        bloco = envelope["documentos"]
+        # A API oficial retorna documentos="" para a listagem de um ano
+        # ainda sem normas (observado em 01/01/2027, HTTP 200, versão 3).
+        # Não confundir com detalhe ausente nem com envelope inválido.
+        if (raiz == "ListaDocumento" and bloco == ""
+                and envelope.get("Metadados", {}).get("VersaoServico") == "3"):
+            return []
+        documentos = bloco["documento"]
+    except (KeyError, TypeError, AttributeError) as exc:
         raise FonteIndisponivel("formato inesperado da Legislação Federal") from exc
     if not isinstance(documentos, list):
         raise FonteIndisponivel("lista de atos não reconhecida")

@@ -42,6 +42,25 @@ class AlternateSourceTest(unittest.TestCase):
         self.assertEqual([call.args[0] for call in get.call_args_list],
                          [tse_dje.INDEX_PAGINA, tse_dje.INDEX])
 
+    def test_acervo_senado_ano_sem_documentos(self):
+        resposta = SimpleNamespace(ok=True, json=lambda: {
+            "ListaDocumento": {
+                "Metadados": {"VersaoServico": "3"},
+                "documentos": "",
+            }
+        })
+        self.assertEqual(planalto._senado_documentos(resposta, "ListaDocumento"), [])
+        for dados, raiz in [
+            ({"ListaDocumento": {"documentos": ""}}, "ListaDocumento"),
+            ({"ListaDocumento": {"Metadados": {"VersaoServico": "3"}}}, "ListaDocumento"),
+            ({"DetalheDocumento": {"Metadados": {"VersaoServico": "3"},
+                                   "documentos": ""}}, "DetalheDocumento"),
+        ]:
+            with self.subTest(dados=dados, raiz=raiz):
+                with self.assertRaises(planalto.FonteIndisponivel):
+                    planalto._senado_documentos(
+                        SimpleNamespace(ok=True, json=lambda: dados), raiz)
+
     def test_acervo_senado_exige_publicacao_original_no_dou(self):
         registro = {"id": "12", "identificacao": {"tipo": "LEI-n", "normaNome": "Lei de IA"},
                     "publicacoes": {"publicacao": [
