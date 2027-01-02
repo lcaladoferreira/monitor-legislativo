@@ -1,7 +1,7 @@
 {
   "meta": {
     "descricao": "Estado editorial: cada mudança do monitor e a ação editorial tomada (auditoria)",
-    "atualizado_em": "2027-01-01"
+    "atualizado_em": "2027-01-02"
   },
   "processadas": {
     "chg_6177a29f4d30a928": {
@@ -22933,21 +22933,39 @@
       "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
       "processed_at": "2027-01-01T05:21:29-03:00",
       "run_id": null
+    },
+    "chg_61af7461980891ed": {
+      "change_id": "chg_61af7461980891ed",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-212-2026-criminaliza-a-producao-e-a-disseminacao-de-conteudo-audiovis",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2027-01-02T00:33:19-03:00",
+      "run_id": null
+    },
+    "chg_c85e74c8a39390d4": {
+      "change_id": "chg_c85e74c8a39390d4",
+      "processed": true,
+      "editorial_action": "ignored",
+      "article_id": null,
+      "editorial_topic_id": "pl-19-2026-estabelece-condicoes-deveres-e-restricoes-ao-uso-de-oculos-i",
+      "selection_reason": "stale: candidato adiado há mais de 30 dias sem artigo",
+      "processed_at": "2027-01-02T00:33:19-03:00",
+      "run_id": null
+    },
+    "chg_8d795df9948f6efa": {
+      "change_id": "chg_8d795df9948f6efa",
+      "processed": true,
+      "editorial_action": "new_article",
+      "article_id": "art-altera-a-lei-no-9-394-de-20-de-dezembro-de-1996-para-dispor-",
+      "editorial_topic_id": "pl-6575-2026-altera-a-lei-no-9-394-de-20-de-dezembro-de-1996-para-dispor",
+      "selection_reason": "maior relevância editorial do dia | seleção: maior relevância editorial do dia",
+      "processed_at": "2027-01-02T00:33:19-03:00",
+      "run_id": null
     }
   },
   "pendentes": {
-    "chg_61af7461980891ed": {
-      "reason": "cota_diaria_atingida",
-      "since": "2026-12-02",
-      "editorial_topic_id": "pl-212-2026-criminaliza-a-producao-e-a-disseminacao-de-conteudo-audiovis",
-      "prioridade": 13
-    },
-    "chg_c85e74c8a39390d4": {
-      "reason": "cota_diaria_atingida",
-      "since": "2026-12-02",
-      "editorial_topic_id": "pl-19-2026-estabelece-condicoes-deveres-e-restricoes-ao-uso-de-oculos-i",
-      "prioridade": 12
-    },
     "chg_945b8d237bb5abde": {
       "reason": "cota_diaria_atingida",
       "since": "2026-12-03",
@@ -23146,12 +23164,6 @@
       "editorial_topic_id": "req-4712-2026-dispoe-sobre-o-desenvolvimento-o-fomento-e-o-uso-etico-e-res",
       "prioridade": 14
     },
-    "chg_8d795df9948f6efa": {
-      "reason": "sem_cota_no_dia",
-      "since": "2026-12-21",
-      "editorial_topic_id": "pl-6575-2026-altera-a-lei-no-9-394-de-20-de-dezembro-de-1996-para-dispor",
-      "prioridade": 17
-    },
     "chg_7a6ad79d9fb60265": {
       "reason": "sem_cota_no_dia",
       "since": "2026-12-21",
@@ -23304,19 +23316,6 @@
     }
   },
   "execucoes": [
-    {
-      "executado_em": "2026-12-15T02:07:46-03:00",
-      "dia": "2026-12-15",
-      "mudancas_novas": 32,
-      "novos_artigos": 1,
-      "artigos_atualizados": 2,
-      "ignoradas": 4,
-      "adiadas": 0,
-      "stale": 0,
-      "aguardando_curadoria": 159,
-      "run_id": null,
-      "bootstrap": false
-    },
     {
       "executado_em": "2026-12-15T22:14:13-03:00",
       "dia": "2026-12-15",
@@ -23951,6 +23950,19 @@
       "adiadas": 0,
       "stale": 0,
       "aguardando_curadoria": 238,
+      "run_id": null,
+      "bootstrap": false
+    },
+    {
+      "executado_em": "2027-01-02T00:33:19-03:00",
+      "dia": "2027-01-02",
+      "mudancas_novas": 34,
+      "novos_artigos": 1,
+      "artigos_atualizados": 0,
+      "ignoradas": 0,
+      "adiadas": 0,
+      "stale": 2,
+      "aguardando_curadoria": 246,
       "run_id": null,
       "bootstrap": false
     }
